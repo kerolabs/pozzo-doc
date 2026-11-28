@@ -23,7 +23,7 @@ La AV1 cubrió el descubrimiento del problema, la especificación de requisitos 
 Este glosario reúne los términos de metodología, diseño y desarrollo de software que se usan a lo largo del informe. Los términos propios del dominio de las juntas de ahorro (junta, pozo, turno, cabeza de junta, cobertura, historial de cumplimiento y los demás) se definen en la sección Ubiquitous Language y no se repiten aquí (ver Tabla 178).
 
 <table>
-  <caption>Glosario de términos del dominio de las juntas</caption>
+  <caption>Glosario de términos de metodología, diseño y desarrollo de software</caption>
   <colgroup><col width="28%"><col width="72%"></colgroup>
   <thead>
     <tr>
@@ -106,7 +106,7 @@ Este glosario reúne los términos de metodología, diseño y desarrollo de soft
     </tr>
     <tr>
       <td>Epic</td>
-      <td>Agrupación de User Stories que comparten un objetivo funcional. Pozzo define doce.</td>
+      <td>Agrupación de historias que comparten un objetivo. Pozzo define doce: nueve funcionales, una del landing page, una de los servicios RESTful y una de investigación técnica.</td>
     </tr>
     <tr>
       <td>EventStorming</td>
