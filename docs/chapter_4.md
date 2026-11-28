@@ -4976,6 +4976,67 @@ La integración de las ramas dejó dos fallas en la suite que se corrigieron den
   </tbody>
 </table>
 
+**Mobile Application Tests.** Al cierre del Sprint 2 la aplicación móvil solo tenía pruebas automatizadas del lector de comprobantes, con tres métodos, y ninguna de sus flujos. Después de la revisión de la AV2 se agregaron pruebas unitarias de los flujos principales (pozzo-mobile#40). Corren en la JVM sobre los view models, que coordinan cada pantalla, con los servicios reemplazados por repositorios en memoria que devuelven las respuestas y los errores que cada prueba necesita. La Tabla 168 resume las clases y lo que comprueban. La suite queda en 7 clases con 37 métodos, sin contar la prueba de ejemplo de la plantilla, y todos pasan sin fallas. El workflow `Tests` de GitHub Actions las ejecuta en cada pull request y en cada push a `develop` y `main` (<https://github.com/kerolabs/pozzo-mobile/pull/40>).
+
+<table>
+  <caption>Pruebas de los flujos principales de la aplicación móvil</caption>
+  <colgroup><col width="26%"><col width="20%"><col width="46%"><col width="8%"></colgroup>
+  <thead>
+    <tr>
+      <th>Clase</th>
+      <th>Flujo</th>
+      <th>Qué comprueba</th>
+      <th align="center">Métodos</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>RegisterContributionViewModelTest</code></td>
+      <td>Registro de aportes</td>
+      <td>Envía el comprobante tal como lo leyó la aplicación; un campo corregido a mano viaja con lo leído, para que la cabeza lo revise; un comprobante ilegible se completa a mano; el aporte se conserva si falla su imagen; un comprobante rechazado conserva los datos; un formulario incompleto no se envía; una fecha posterior al corte no coincide; el destinatario coincide sin tildes ni mayúsculas y con la parte que oculta la billetera</td>
+      <td align="center">8</td>
+    </tr>
+    <tr>
+      <td><code>ReviewViewModelTest</code></td>
+      <td>Revisión de comprobantes</td>
+      <td>Lista lo que espera revisión y lo que se puede volver a revisar; aprueba y rechaza con su nota; una decisión que el servicio rechaza no se muestra como tomada; volver a revisar devuelve el aporte a la lista</td>
+      <td align="center">5</td>
+    </tr>
+    <tr>
+      <td><code>AuctionViewModelTest</code></td>
+      <td>Subasta de turnos</td>
+      <td>Muestra la subasta del turno en curso; una oferta escrita con coma se envía como monto; avisa si la oferta es la mayor; una oferta bajo el mínimo muestra el motivo y conserva lo escrito; una oferta vacía no se envía; el cierre devuelve la subasta con su ganador, con la mayor oferta o con la elección de la cabeza; un cierre que falla deja la subasta abierta</td>
+      <td align="center">8</td>
+    </tr>
+    <tr>
+      <td><code>DeliverViewModelTest</code></td>
+      <td>Entrega del pozo y recuperación ante errores</td>
+      <td>Entrega el pozo y abre el siguiente turno; si la respuesta se pierde después de registrar la entrega, muestra la entrega y no un error; la entrega del último turno cierra el ciclo; una entrega que no se registró dice que el pozo sigue pendiente y se puede intentar de nuevo</td>
+      <td align="center">4</td>
+    </tr>
+    <tr>
+      <td><code>CashViewModelTest</code></td>
+      <td>Aporte en efectivo (US27)</td>
+      <td>Propone al único integrante que falta y lo que debe después de una subasta; el monto que debe se registra sin confirmación; un monto distinto viaja con la confirmación de la cabeza; un monto que el servicio rechaza muestra el motivo</td>
+      <td align="center">4</td>
+    </tr>
+    <tr>
+      <td><code>ApiCallTest</code></td>
+      <td>Errores de cada llamada a los servicios</td>
+      <td>Una respuesta correcta da su contenido; un error de los servicios conserva su código y su mensaje; una respuesta que no es de los servicios muestra un mensaje genérico; un error de validación dice qué campo falló; una conexión perdida pide intentarlo de nuevo</td>
+      <td align="center">5</td>
+    </tr>
+    <tr>
+      <td><code>ReceiptTextParserTest</code></td>
+      <td>Lectura del comprobante</td>
+      <td>Extrae el monto, la fecha, el destinatario y el número de operación del texto de comprobantes de Yape y Plin (existente desde el Sprint 1)</td>
+      <td align="center">3</td>
+    </tr>
+  </tbody>
+</table>
+
+Las pruebas tienen tres límites. No recorren las pantallas: el texto y los botones de cada una requieren pruebas instrumentadas en un dispositivo, que la aplicación todavía no tiene. No llaman a los servicios desplegados: su respuesta se simula, y la respuesta real la cubren las pruebas de aceptación de los servicios. Y no ejecutan la lectura con ML Kit, que necesita el celular: parten del texto o de los datos ya leídos.
+
 #### 4.2.2.6. Execution Evidence for Sprint Review
 
 En el Sprint 2 la aplicación móvil incorporó la gestión dinámica del ciclo de vida de la junta y las modalidades avanzadas de asignación de turnos. Se implementó la configuración y ejecución de subastas de turnos con ofertas en vivo bajo el pozo, el recálculo dinámico de las cuotas tras el descuento de la oferta ganadora, el intercambio de turnos no iniciados desde el calendario y el registro directo de aportes en efectivo. Asimismo, la aplicación sumó el flujo de deserción de integrantes con asignación de reemplazos en marcha, la entrega del pozo con comprobante de transferencia bancaria, la consulta de períodos anteriores y la apertura de un nuevo ciclo conservando las reglas de la junta. Por último, se integró la generación de enlaces públicos para compartir constancias de aportes verificables en la web sin exponer el comprobante original.
@@ -5006,7 +5067,7 @@ Las rutas parten de `https://api-kerolabs.duckdns.org/api/v1` y requieren el tok
 
 ![Swagger UI con los endpoints del Sprint 2](images/chapter_4/swagger_sprint2.png){width=85%}
 
-La Tabla 168 presenta los endpoints nuevos con el verbo HTTP, la sintaxis de la llamada, la acción con su enlace a la documentación desplegada, los parámetros y la respuesta exitosa.
+La Tabla 169 presenta los endpoints nuevos con el verbo HTTP, la sintaxis de la llamada, la acción con su enlace a la documentación desplegada, los parámetros y la respuesta exitosa.
 
 <table>
   <caption>Endpoints documentados en el Sprint 2</caption>
@@ -5126,7 +5187,7 @@ Las columnas y tablas nuevas las creó Hibernate al arrancar, sin variables de e
 
 #### 4.2.2.9. Team Collaboration Insights during Sprint
 
-Como en el Sprint 1, cada cambio se trabajó en su propia rama, entró a `develop` por pull request con el check `commit-policy` y llegó a `main` en pull requests de integración. La Tabla 169 muestra los commits de cada integrante por repositorio entre el 3 y el 12 de noviembre de 2026, sin contar los merges, y las Figuras 166 y 167 la pestaña Insights de los repositorios de los servicios y de la aplicación en ese período. El landing page no cambió en este Sprint.
+Como en el Sprint 1, cada cambio se trabajó en su propia rama, entró a `develop` por pull request con el check `commit-policy` y llegó a `main` en pull requests de integración. La Tabla 170 muestra los commits de cada integrante por repositorio entre el 3 y el 12 de noviembre de 2026, sin contar los merges, y las Figuras 166 y 167 la pestaña Insights de los repositorios de los servicios y de la aplicación en ese período. El landing page no cambió en este Sprint.
 
 <table>
   <caption>Commits de cada integrante por repositorio en el Sprint 2</caption>
@@ -5189,7 +5250,7 @@ Como en el Sprint 1, cada cambio se trabajó en su propia rama, entró a `develo
 
 ![Contribuciones al repositorio de la aplicación móvil en el Sprint 2](images/chapter_4/insights_sprint2_pozzo-mobile.png){width=65%}
 
-La aplicación móvil repartió su trabajo entre los cinco integrantes, como se propuso al cerrar el Sprint 1: Sanchez y Solis llevaron a `develop` la subasta de turnos, su cierre y el intercambio de turnos; Tirado, el retiro con deshacer, la deserción y el reemplazo; Flores, la entrega del pozo con su transferencia, los períodos anteriores y el nuevo ciclo; y Camargo, el enlace para compartir un aporte. Los servicios RESTful y las páginas de enlaces siguieron a cargo de Camargo, y en el informe participaron Camargo, Flores y Solis. La cantidad de commits no muestra el alcance de cada aporte, porque un commit puede ser una pantalla completa o una corrección de una línea. La Tabla 170 muestra en cambio qué pull request implementó cada integrante en cada producto, su tamaño y quién lo revisó e integró a `develop`.
+La aplicación móvil repartió su trabajo entre los cinco integrantes, como se propuso al cerrar el Sprint 1: Sanchez y Solis llevaron a `develop` la subasta de turnos, su cierre y el intercambio de turnos; Tirado, el retiro con deshacer, la deserción y el reemplazo; Flores, la entrega del pozo con su transferencia, los períodos anteriores y el nuevo ciclo; y Camargo, el enlace para compartir un aporte. Los servicios RESTful y las páginas de enlaces siguieron a cargo de Camargo, y en el informe participaron Camargo, Flores y Solis. La cantidad de commits no muestra el alcance de cada aporte, porque un commit puede ser una pantalla completa o una corrección de una línea. La Tabla 171 muestra en cambio qué pull request implementó cada integrante en cada producto, su tamaño y quién lo revisó e integró a `develop`.
 
 <table>
   <caption>Implementación y revisión por producto en el Sprint 2</caption>
@@ -5227,6 +5288,53 @@ La aplicación móvil repartió su trabajo entre los cinco integrantes, como se 
 
 La aplicación móvil fue el único producto donde la implementación se repartió y donde cada cambio lo revisó alguien distinto de su autor. La parte de la propuesta que no se cumplió es repartir también los servicios: siguieron a cargo de un integrante y sin revisión de otro.
 
+Para el trabajo pendiente, la Tabla 172 reparte cada flujo a quien lo implementó en la aplicación durante el Sprint 2, según sus pull requests. Cada integrante lleva su flujo también a los servicios, con sus escenarios de aceptación, y la revisión se hace en parejas, para que ningún pull request lo integre su propio autor.
+
+<table>
+  <caption>Distribución de las funcionalidades y pruebas pendientes</caption>
+  <colgroup><col width="20%"><col width="32%"><col width="28%"><col width="20%"></colgroup>
+  <thead>
+    <tr>
+      <th>Integrante</th>
+      <th>Funcionalidad</th>
+      <th>Pruebas</th>
+      <th>Revisa</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Camargo Briceño, Joseph Julius</td>
+      <td>Revisión de comprobantes, planes de la junta e historial por rol; despliegue de los servicios</td>
+      <td>Escenarios de aceptación de sus historias</td>
+      <td>Los pull requests de servicios de los demás integrantes</td>
+    </tr>
+    <tr>
+      <td>Flores Pinchi, Jose Fernando</td>
+      <td>Entrega del pozo, nuevo ciclo y aporte en efectivo (US27), en la aplicación y en los servicios; segunda ronda de validación</td>
+      <td>Pruebas de la aplicación de esos flujos y de los errores de cada llamada (pozzo-mobile#40); escenarios de aceptación del efectivo (pozzo-backend#75)</td>
+      <td>Los pull requests de Tirado</td>
+    </tr>
+    <tr>
+      <td>Sanchez Benavente, Leonardo Matias</td>
+      <td>Ofertas de la subasta, en la aplicación y en los servicios</td>
+      <td>Pruebas de la aplicación y escenarios de aceptación de las ofertas</td>
+      <td>Los pull requests de Solis</td>
+    </tr>
+    <tr>
+      <td>Solis Campos, Estefano Sebastian</td>
+      <td>Cierre de la subasta e intercambio de turnos, en la aplicación y en los servicios</td>
+      <td>Pruebas de la aplicación y escenarios de aceptación del cierre y del intercambio</td>
+      <td>Los pull requests de Sanchez</td>
+    </tr>
+    <tr>
+      <td>Tirado Carrera, Gabriela Luciana</td>
+      <td>Deserción y reemplazo, en la aplicación y en los servicios; la espera al iniciar la junta (problema 9)</td>
+      <td>Pruebas de la aplicación y escenarios de aceptación de la deserción y el reemplazo</td>
+      <td>Los pull requests de Flores</td>
+    </tr>
+  </tbody>
+</table>
+
 
 
 ## 4.3. Validation Interviews
@@ -5241,7 +5349,7 @@ La entrevista dura unos treinta minutos y se realiza de forma presencial o por v
 
 La sesión se estructura en cinco momentos: saludo y consentimiento; preguntas de contexto para situar a la persona y su junta actual; las tareas guiadas, que son el centro de la entrevista; las preguntas posteriores, que recogen lo que la persona entendió y lo que le faltó; y el cierre. Durante las tareas el entrevistador no guía ni corrige: solo enuncia la tarea y pide a la persona que piense en voz alta. Si la persona se bloquea más de un minuto, se anota el bloqueo y se da la pista mínima para continuar.
 
-De cada tarea se registran cuatro datos: el resultado, cuánto tardó, en qué pantalla dudó y qué dijo mientras la hacía. El resultado distingue cinco casos: completada al primer intento, sin ayuda; completada con una indicación del entrevistador; completada en parte, cuando no cumple todo el criterio de éxito, con la anotación de si hubo un error antes; no completada; y no realizada, cuando la persona no llegó a intentarla o la respuesta la dio el entrevistador. El tiempo se mide sobre la grabación, desde que el entrevistador termina de enunciar la tarea hasta que la persona la da por resuelta, e incluye las esperas del sistema, como la llegada del código SMS. La Tabla 171 reúne las tareas de cada segmento, la pantalla en la que ocurren, las historias de usuario que ejercitan, lo que cada una valida y el criterio con el que se considera superada. Entre las dieciséis cubren las nueve épicas funcionales del Product Backlog (EP01 a EP09) y el landing page (EP10). Las otras dos épicas, EP11 y EP12, agrupan las Technical Stories y las Spike Stories, que no se validan con usuarios.
+De cada tarea se registran cuatro datos: el resultado, cuánto tardó, en qué pantalla dudó y qué dijo mientras la hacía. El resultado distingue cinco casos: completada al primer intento, sin ayuda; completada con una indicación del entrevistador; completada en parte, cuando no cumple todo el criterio de éxito, con la anotación de si hubo un error antes; no completada; y no realizada, cuando la persona no llegó a intentarla o la respuesta la dio el entrevistador. El tiempo se mide sobre la grabación, desde que el entrevistador termina de enunciar la tarea hasta que la persona la da por resuelta, e incluye las esperas del sistema, como la llegada del código SMS. La Tabla 173 reúne las tareas de cada segmento, la pantalla en la que ocurren, las historias de usuario que ejercitan, lo que cada una valida y el criterio con el que se considera superada. Entre las dieciséis cubren las nueve épicas funcionales del Product Backlog (EP01 a EP09) y el landing page (EP10). Las otras dos épicas, EP11 y EP12, agrupan las Technical Stories y las Spike Stories, que no se validan con usuarios.
 
 <table>
   <caption>Tareas de validación por segmento</caption>
@@ -5424,7 +5532,7 @@ Al cerrar se agradece la participación, se pregunta si la persona quiere añadi
 
 - **Primera entrevista**
 
-La Tabla 172 presenta la ficha de la entrevista de validación a Lionel Chávez.
+La Tabla 174 presenta la ficha de la entrevista de validación a Lionel Chávez.
 
 <table>
   <caption>Ficha de la entrevista de validación a Lionel Chávez</caption>
@@ -5470,7 +5578,7 @@ La Tabla 172 presenta la ficha de la entrevista de validación a Lionel Chávez.
     </tr>
     <tr>
       <td><b>Resultado de las tareas</b></td>
-      <td>Tres al primer intento: crear la junta, invitar, y repartir los turnos e iniciar. Dos con una indicación del entrevistador: resolver el comprobante que no coincidía y leer el estado del pozo. La entrega del pozo, en parte y después de un error. Averiguar los recordatorios no se completó, y el cierre de la junta no se realizó (ver Tabla 173).</td>
+      <td>Tres al primer intento: crear la junta, invitar, y repartir los turnos e iniciar. Dos con una indicación del entrevistador: resolver el comprobante que no coincidía y leer el estado del pozo. La entrega del pozo, en parte y después de un error. Averiguar los recordatorios no se completó, y el cierre de la junta no se realizó (ver Tabla 175).</td>
     </tr>
     <tr>
       <td><b>Observaciones</b></td>
@@ -5483,7 +5591,7 @@ La Figura 168 muestra la captura de la entrevista a Lionel Chávez.
 
 ![Captura de la entrevista de validación a Lionel Chávez](images/chapter_4/validacion_lionel_chavez.png){width=90%}
 
-Lionel es el único entrevistado del segmento de cabezas de junta. Administra la suya con una hoja a mano, que es el escenario que describió el Capítulo II, y recorrió una junta desde su creación hasta la entrega del primer pozo. Las tareas de configuración (crear, invitar, repartir los turnos e iniciar) las resolvió al primer intento. Las que tocan el dinero necesitaron más: al comprobante que no coincidía lo identificó solo, pero decidió después de una explicación, y la entrega del pozo falló al primer intento. Dos observaciones suyas se recogen como problemas en la evaluación heurística: el error que devolvió la entrega y la espera sin indicador al iniciar la junta. La Tabla 173 detalla el resultado de cada tarea.
+Lionel es el único entrevistado del segmento de cabezas de junta. Administra la suya con una hoja a mano, que es el escenario que describió el Capítulo II, y recorrió una junta desde su creación hasta la entrega del primer pozo. Las tareas de configuración (crear, invitar, repartir los turnos e iniciar) las resolvió al primer intento. Las que tocan el dinero necesitaron más: al comprobante que no coincidía lo identificó solo, pero decidió después de una explicación, y la entrega del pozo falló al primer intento. Dos observaciones suyas se recogen como problemas en la evaluación heurística: el error que devolvió la entrega y la espera sin indicador al iniciar la junta. La Tabla 175 detalla el resultado de cada tarea.
 
 <table>
   <caption>Resultados por tarea de la entrevista a Lionel Chávez</caption>
@@ -5571,7 +5679,7 @@ Lionel es el único entrevistado del segmento de cabezas de junta. Administra la
 
 - **Primera entrevista**
 
-La Tabla 174 presenta la ficha de la entrevista de validación a Elizabeth Díaz.
+La Tabla 176 presenta la ficha de la entrevista de validación a Elizabeth Díaz.
 
 <table>
   <caption>Ficha de la entrevista de validación a Elizabeth Díaz</caption>
@@ -5617,7 +5725,7 @@ La Tabla 174 presenta la ficha de la entrevista de validación a Elizabeth Díaz
     </tr>
     <tr>
       <td><b>Resultado de las tareas</b></td>
-      <td>Cuatro al primer intento: registrar el aporte, comprobar que quedó validado, explicar dónde queda su dinero y consultar su historial. Tres con una indicación del entrevistador: entrar, unirse a la junta y decir cuánto recibirá. Compartir su historial, en parte (ver Tabla 175).</td>
+      <td>Cuatro al primer intento: registrar el aporte, comprobar que quedó validado, explicar dónde queda su dinero y consultar su historial. Tres con una indicación del entrevistador: entrar, unirse a la junta y decir cuánto recibirá. Compartir su historial, en parte (ver Tabla 177).</td>
     </tr>
     <tr>
       <td><b>Observaciones</b></td>
@@ -5630,7 +5738,7 @@ La Figura 169 muestra la captura de la entrevista a Elizabeth Díaz.
 
 ![Captura de la entrevista de validación a Elizabeth Díaz](images/chapter_4/validacion_elizabeth_diaz.png){width=90%}
 
-Elizabeth resolvió sola las tareas de su aporte y de su historial, y necesitó indicaciones al entrar y al buscar cuánto recibiría (ver Tabla 175). Lo relevante de su sesión no está en lo que le costó, sino en lo que preguntó al final: si los campos que la aplicación lee del comprobante se pueden corregir a mano, qué impide que alguien escriba un monto que el comprobante no dice. La pregunta la planteó ella, sin que se le sugiriera, y es la que origina el problema de mayor severidad que añadió esta ronda de entrevistas.
+Elizabeth resolvió sola las tareas de su aporte y de su historial, y necesitó indicaciones al entrar y al buscar cuánto recibiría (ver Tabla 177). Lo relevante de su sesión no está en lo que le costó, sino en lo que preguntó al final: si los campos que la aplicación lee del comprobante se pueden corregir a mano, qué impide que alguien escriba un monto que el comprobante no dice. La pregunta la planteó ella, sin que se le sugiriera, y es la que origina el problema de mayor severidad que añadió esta ronda de entrevistas.
 
 <table>
   <caption>Resultados por tarea de la entrevista a Elizabeth Díaz</caption>
@@ -5716,7 +5824,7 @@ Elizabeth resolvió sola las tareas de su aporte y de su historial, y necesitó 
 
 - **Segunda entrevista**
 
-La Tabla 176 presenta la ficha de la entrevista de validación a Mariana López.
+La Tabla 178 presenta la ficha de la entrevista de validación a Mariana López.
 
 <table>
   <caption>Ficha de la entrevista de validación a Mariana López</caption>
@@ -5762,7 +5870,7 @@ La Tabla 176 presenta la ficha de la entrevista de validación a Mariana López.
     </tr>
     <tr>
       <td><b>Resultado de las tareas</b></td>
-      <td>Una al primer intento: registrar el aporte. Cuatro con una indicación del entrevistador: entrar, unirse a la junta, comprobar que su aporte quedó validado y consultar su historial. Decir cuándo cobra, en parte. Explicar dónde queda su dinero y compartir su historial no se realizaron, porque la respuesta la dio el entrevistador (ver Tabla 177).</td>
+      <td>Una al primer intento: registrar el aporte. Cuatro con una indicación del entrevistador: entrar, unirse a la junta, comprobar que su aporte quedó validado y consultar su historial. Decir cuándo cobra, en parte. Explicar dónde queda su dinero y compartir su historial no se realizaron, porque la respuesta la dio el entrevistador (ver Tabla 179).</td>
     </tr>
     <tr>
       <td><b>Observaciones</b></td>
@@ -5775,7 +5883,7 @@ La Figura 170 muestra la captura de la entrevista a Mariana López.
 
 ![Captura de la entrevista de validación a Mariana López](images/chapter_4/validacion_mariana_lopez.png){width=90%}
 
-Mariana resolvió sola el registro de su aporte, y en el resto necesitó indicaciones o la respuesta la dio el entrevistador, que en esta sesión intervino más que en las otras (ver Tabla 177). Su sesión aporta el contraste sobre el ingreso sin contraseña: donde Elizabeth lo vio más seguro que una contraseña, Mariana esperaba un PIN o una verificación en dos pasos. Las dos reacciones son legítimas, y la diferencia sugiere que la pantalla de ingreso no explica que el código SMS ya cumple esa función. También fue quien expresó con más claridad el valor de la lectura automática del comprobante, que no esperaba.
+Mariana resolvió sola el registro de su aporte, y en el resto necesitó indicaciones o la respuesta la dio el entrevistador, que en esta sesión intervino más que en las otras (ver Tabla 179). Su sesión aporta el contraste sobre el ingreso sin contraseña: donde Elizabeth lo vio más seguro que una contraseña, Mariana esperaba un PIN o una verificación en dos pasos. Las dos reacciones son legítimas, y la diferencia sugiere que la pantalla de ingreso no explica que el código SMS ya cumple esa función. También fue quien expresó con más claridad el valor de la lectura automática del comprobante, que no esperaba.
 
 <table>
   <caption>Resultados por tarea de la entrevista a Mariana López</caption>
@@ -5864,7 +5972,7 @@ El resultado muestra también un límite del método. El protocolo de la secció
 
 ### 4.3.3. Evaluaciones según heurísticas
 
-El equipo realizó una evaluación heurística del producto construido. Es una inspección hecha por el propio equipo, sin usuarios, en la que cada integrante recorre las tareas de la Tabla 171 buscando dónde la interfaz incumple un principio de usabilidad. No sustituye a las entrevistas, porque un equipo no puede sorprenderse con su propio producto, pero encuentra antes los problemas que no hace falta un usuario para detectar. Los hallazgos se contrastaron con las diez heurísticas de Nielsen [@nielsen1994heuristics], las mismas con las que se justificaron los principios de diseño del Capítulo III. La Tabla 178 presenta la cabecera de la evaluación.
+El equipo realizó una evaluación heurística del producto construido. Es una inspección hecha por el propio equipo, sin usuarios, en la que cada integrante recorre las tareas de la Tabla 173 buscando dónde la interfaz incumple un principio de usabilidad. No sustituye a las entrevistas, porque un equipo no puede sorprenderse con su propio producto, pero encuentra antes los problemas que no hace falta un usuario para detectar. Los hallazgos se contrastaron con las diez heurísticas de Nielsen [@nielsen1994heuristics], las mismas con las que se justificaron los principios de diseño del Capítulo III. La Tabla 180 presenta la cabecera de la evaluación.
 
 <table>
   <caption>Cabecera de la evaluación heurística</caption>
@@ -5906,7 +6014,7 @@ El equipo realizó una evaluación heurística del producto construido. Es una i
     </tr>
     <tr>
       <td><b>Alcance</b></td>
-      <td>Las dieciséis tareas de la Tabla 171, que cubren el ingreso, la creación de la junta, la invitación, el reparto de turnos, el registro y la revisión del aporte, el estado del pozo, el calendario de turnos, el historial, los avisos, la entrega del pozo, el cierre del ciclo y el historial de cumplimiento. Quedan fuera las funcionalidades del Sprint 2 que tampoco entraron en las entrevistas: la subasta de turnos, la deserción y el reemplazo, el intercambio de turnos, el integrante sin la aplicación, el aporte en efectivo y los períodos anteriores (ver la sección 4.3.1)</td>
+      <td>Las dieciséis tareas de la Tabla 173, que cubren el ingreso, la creación de la junta, la invitación, el reparto de turnos, el registro y la revisión del aporte, el estado del pozo, el calendario de turnos, el historial, los avisos, la entrega del pozo, el cierre del ciclo y el historial de cumplimiento. Quedan fuera las funcionalidades del Sprint 2 que tampoco entraron en las entrevistas: la subasta de turnos, la deserción y el reemplazo, el intercambio de turnos, el integrante sin la aplicación, el aporte en efectivo y los períodos anteriores (ver la sección 4.3.1)</td>
     </tr>
     <tr>
       <td><b>Fecha de la inspección</b></td>
@@ -5923,7 +6031,7 @@ El equipo realizó una evaluación heurística del producto construido. Es una i
   </tbody>
 </table>
 
-Cada problema se puntúa con la escala de severidad de Nielsen, que combina la frecuencia con la que ocurre, el impacto que tiene cuando ocurre y la persistencia con la que vuelve a aparecer. La Tabla 179 presenta la escala y lo que significa cada grado para este producto.
+Cada problema se puntúa con la escala de severidad de Nielsen, que combina la frecuencia con la que ocurre, el impacto que tiene cuando ocurre y la persistencia con la que vuelve a aparecer. La Tabla 181 presenta la escala y lo que significa cada grado para este producto.
 
 <table>
   <caption>Escala de severidad de los problemas de usabilidad</caption>
@@ -5964,7 +6072,7 @@ Cada problema se puntúa con la escala de severidad de Nielsen, que combina la f
   </tbody>
 </table>
 
-La inspección del equipo del 10 de noviembre encontró nueve problemas y las tres entrevistas del 12 de noviembre añadieron cuatro más, ninguno catastrófico. La Tabla 180 recoge los trece ordenados por severidad, con la heurística que incumplen, la pantalla donde aparecen, el origen del hallazgo, la corrección propuesta y su estado al 27 de noviembre. Las pantallas referidas son las de las Figuras 146, 147 y 148 para la aplicación móvil y la Figura 155 para el landing page.
+La inspección del equipo del 10 de noviembre encontró nueve problemas y las tres entrevistas del 12 de noviembre añadieron cuatro más, ninguno catastrófico. La Tabla 182 recoge los trece ordenados por severidad, con la heurística que incumplen, la pantalla donde aparecen, el origen del hallazgo, la corrección propuesta y su estado al 27 de noviembre. Las pantallas referidas son las de las Figuras 146, 147 y 148 para la aplicación móvil y la Figura 155 para el landing page.
 
 <table>
   <caption>Problemas encontrados en la evaluación heurística</caption>
@@ -6127,7 +6235,7 @@ El video About-the-Product presenta Pozzo a las personas que podrían usarlo: el
 
 ![Cuadro del video About-the-Product de Pozzo](images/chapter_4/about_the_product_video.png){width=85%}
 
-Las escenas de la aplicación salen de las grabaciones de las entrevistas de validación de la sección 4.3.2. Lo que se ve en el celular es lo que hicieron Lionel Chávez, Elizabeth Díaz y Mariana López al usar Pozzo por primera vez, sin indicaciones del entrevistador sobre cómo funcionaba. Las tres personas aceptaron aparecer en el video con su nombre y sus palabras. De las grabaciones se dejaron fuera las partes que mostraban números de celular, la lista de contactos, la galería de fotos y datos de terceros que aparecían en un comprobante. La música de fondo es original y no usa obras de terceros. La Tabla 181 resume las partes del video.
+Las escenas de la aplicación salen de las grabaciones de las entrevistas de validación de la sección 4.3.2. Lo que se ve en el celular es lo que hicieron Lionel Chávez, Elizabeth Díaz y Mariana López al usar Pozzo por primera vez, sin indicaciones del entrevistador sobre cómo funcionaba. Las tres personas aceptaron aparecer en el video con su nombre y sus palabras. De las grabaciones se dejaron fuera las partes que mostraban números de celular, la lista de contactos, la galería de fotos y datos de terceros que aparecían en un comprobante. La música de fondo es original y no usa obras de terceros. La Tabla 183 resume las partes del video.
 
 <table>
   <caption>Contenido del video About-the-Product</caption>
@@ -6179,7 +6287,7 @@ El video About-the-Team presenta al equipo de Kerolabs: una presentación breve 
 
 ![Cuadro del video About-the-Team de Kerolabs](images/chapter_4/about_the_team_video.png){width=85%}
 
-Cada integrante grabó su testimonio por separado, ante cámara, a partir de un guion común en tres partes: las actividades que realizó en el proyecto, el conocimiento nuevo que adquirió y aplicó, que sustenta el logro del ABET – EAC – Student Outcome 7, y las competencias que desarrolló. Lo que cuenta cada uno corresponde a su fila en el cuadro de Student Outcome. La Tabla 182 resume las partes del video.
+Cada integrante grabó su testimonio por separado, ante cámara, a partir de un guion común en tres partes: las actividades que realizó en el proyecto, el conocimiento nuevo que adquirió y aplicó, que sustenta el logro del ABET – EAC – Student Outcome 7, y las competencias que desarrolló. Lo que cuenta cada uno corresponde a su fila en el cuadro de Student Outcome. La Tabla 184 resume las partes del video.
 
 <table>
   <caption>Contenido del video About-the-Team</caption>
