@@ -5470,6 +5470,16 @@ La Tabla 174 relaciona cada historia con sus tareas, su responsable y su estado.
       <td>Done</td>
     </tr>
     <tr>
+      <td></td>
+      <td></td>
+      <td>T94</td>
+      <td>Pozo con el monto recibido</td>
+      <td>Servicios: sumar al pozo lo que entregó cada integrante y no lo que debía, para que un monto en efectivo menor, ya confirmado, no aumente el pozo ni lo que recibe quien cobra (pozzo-backend#77).</td>
+      <td>Sin estimar</td>
+      <td>Camargo Briceño, Joseph Julius</td>
+      <td>Done</td>
+    </tr>
+    <tr>
       <td>SP03</td>
       <td>Investigar los enlaces de invitación que abren la aplicación</td>
       <td>T81</td>
@@ -5550,7 +5560,7 @@ La Tabla 174 relaciona cada historia con sus tareas, su responsable y su estado.
       <td>Done</td>
     </tr>
     <tr>
-      <td>[[PENDIENTE: historia]]</td>
+      <td>Planes</td>
       <td>Planes de la junta</td>
       <td>T89</td>
       <td>Plan gratuito y plan de pago</td>
@@ -5574,10 +5584,10 @@ La Tabla 174 relaciona cada historia con sus tareas, su responsable y su estado.
       <td>Aplicación en Flutter</td>
       <td>T91</td>
       <td>Aplicación multiplataforma</td>
-      <td>Aplicación en Flutter: inicialización del proyecto y de su integración continua (pozzo-mobile-flutter#1 y #2). [[PENDIENTE: pantallas y flujos implementados]]</td>
+      <td>Aplicación en Flutter: inicialización del proyecto y de su integración continua (pozzo-mobile-flutter#1 y #2); los flujos de los cinco bounded contexts contra los servicios desplegados (#3); compartir la invitación y el aporte, y un solo pedido del código SMS (#4); el efectivo con monto distinto (#5); los enlaces de invitación que abren la aplicación, los aportes revisados y la firma del release (#6 y #8).</td>
       <td>Sin estimar</td>
-      <td>[[PENDIENTE: responsables]]</td>
-      <td>In Progress</td>
+      <td>Sanchez Benavente, Leonardo Matias; Tirado Carrera, Gabriela Luciana; Camargo Briceño, Joseph Julius</td>
+      <td>Done</td>
     </tr>
     <tr>
       <td>Informe</td>
@@ -5594,10 +5604,10 @@ La Tabla 174 relaciona cada historia con sus tareas, su responsable y su estado.
       <td></td>
       <td>T93</td>
       <td>Release y despliegue</td>
-      <td>Llevar <code>develop</code> a <code>main</code> y desplegar en Oracle Cloud las versiones <code>v0.2.3</code> a <code>v0.2.7</code> de los servicios (pozzo-backend#68, #70, #72, #74 y #76) y las versiones <code>v0.2.1</code>, <code>v0.3.0</code> y <code>v0.3.1</code> de la aplicación (pozzo-mobile#33, #38 y #41).</td>
+      <td>Llevar <code>develop</code> a <code>main</code> y desplegar en Oracle Cloud las versiones <code>v0.2.3</code> a <code>v0.2.8</code> de los servicios (pozzo-backend#68, #70, #72, #74, #76 y #78); marcar las versiones <code>v0.2.1</code> a <code>v0.3.2</code> de la aplicación en Kotlin (pozzo-mobile#33, #38, #41 y #43) y <code>v1.0.0</code> y <code>v1.0.1</code> de la aplicación en Flutter (pozzo-mobile-flutter#7 y #9); y distribuir las dos aplicaciones con Firebase App Distribution.</td>
       <td>Sin estimar</td>
       <td>Camargo Briceño, Joseph Julius; Flores Pinchi, Jose Fernando</td>
-      <td>In Progress</td>
+      <td>Done</td>
     </tr>
   </tbody>
 </table>
@@ -5606,7 +5616,7 @@ La Tabla 174 relaciona cada historia con sus tareas, su responsable y su estado.
 
 En el Sprint 3 cada cambio se trabajó en su propia rama, entró a `develop` por pull request con los checks en verde y llegó a `main` en un pull request de release. Las tablas siguientes listan los commits de cada repositorio, sin contar los merges.
 
-**Servicios RESTful.** La Tabla 175 lista los 5 commits de `kerolabs/pozzo-backend`, con la rama en la que se hicieron.
+**Servicios RESTful.** La Tabla 175 lista los 6 commits de `kerolabs/pozzo-backend`, con la rama en la que se hicieron.
 
 <table>
   <caption>Commits de implementación de pozzo-backend en el Sprint 3</caption>
@@ -5622,6 +5632,14 @@ En el Sprint 3 cada cambio se trabajó en su propia rama, entró a `develop` por
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td>kerolabs/pozzo-backend</td>
+      <td>fix/pot-counts-received-amount</td>
+      <td><a href="https://github.com/kerolabs/pozzo-backend/commit/42437c8">42437c8</a></td>
+      <td>fix(contributions): add to the pot what a member put in</td>
+      <td>US27 adds a cash contribution to the pot, but the pot summed what each member owed, so a confirmed S/ 250 for S/ 300 owed showed S/ 300 gathered. Each expected contribution now keeps the amount of the contribution that settled it; the pot gathered, what is missing and what the collector receives use it. Rows settled before count what was owed.</td>
+      <td>28/11/2026</td>
+    </tr>
     <tr>
       <td>kerolabs/pozzo-backend</td>
       <td>fix/minor-validation-problems</td>
@@ -5665,7 +5683,7 @@ En el Sprint 3 cada cambio se trabajó en su propia rama, entró a `develop` por
   </tbody>
 </table>
 
-**Aplicación móvil en Kotlin.** La Tabla 176 lista los 14 commits de `kerolabs/pozzo-mobile`.
+**Aplicación móvil en Kotlin.** La Tabla 176 lista los 15 commits de `kerolabs/pozzo-mobile`.
 
 <table>
   <caption>Commits de implementación de pozzo-mobile en el Sprint 3</caption>
@@ -5681,6 +5699,14 @@ En el Sprint 3 cada cambio se trabajó en su propia rama, entró a `develop` por
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td>kerolabs/pozzo-mobile</td>
+      <td>chore/version-0.3.2</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile/commit/f5384cf">f5384cf</a></td>
+      <td>chore: version 0.3.2 of the application</td>
+      <td>Firebase App Distribution needs a higher versionCode than the build it already has (1, from v0.3.0), and the version name now follows the tags of the repository.</td>
+      <td>28/11/2026</td>
+    </tr>
     <tr>
       <td>kerolabs/pozzo-mobile</td>
       <td>feature/cash-and-app-links</td>
@@ -5796,7 +5822,7 @@ En el Sprint 3 cada cambio se trabajó en su propia rama, entró a `develop` por
   </tbody>
 </table>
 
-**Landing page y páginas públicas.** Las Tabla 177 y Tabla 178 listan los commits del landing page y de las páginas que abren los enlaces que comparte Pozzo.
+**Landing page y páginas públicas.** La Tabla 177 y la Tabla 178 listan los commits del landing page y de las páginas que abren los enlaces que comparte Pozzo.
 
 <table>
   <caption>Commits de implementación de pozzo-landing-page en el Sprint 3</caption>
@@ -5839,6 +5865,14 @@ En el Sprint 3 cada cambio se trabajó en su propia rama, entró a `develop` por
   <tbody>
     <tr>
       <td>kerolabs/kerolabs.github.io</td>
+      <td>feature/flutter-app-links</td>
+      <td><a href="https://github.com/kerolabs/kerolabs.github.io/commit/7f0a788">7f0a788</a></td>
+      <td>feat: let the Flutter app open the invitation links</td>
+      <td>The Flutter app is signed with the same key as the Android app and claims kerolabs.github.io/unirme too, so Android needs its package in assetlinks.json to verify the link.</td>
+      <td>28/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/kerolabs.github.io</td>
       <td>feature/app-links</td>
       <td><a href="https://github.com/kerolabs/kerolabs.github.io/commit/b1a06fe">b1a06fe</a></td>
       <td>feat: let invitation links open the installed app</td>
@@ -5856,7 +5890,7 @@ En el Sprint 3 cada cambio se trabajó en su propia rama, entró a `develop` por
   </tbody>
 </table>
 
-**Aplicación en Flutter.** La versión multiplataforma de Pozzo está en `kerolabs/pozzo-mobile-flutter`, creado en este Sprint. La Tabla 179 lista sus commits hasta ahora. [[PENDIENTE: commits de las pantallas de Flutter cuando se integren a develop]]
+**Aplicación en Flutter.** La versión multiplataforma de Pozzo está en `kerolabs/pozzo-mobile-flutter`, creado en este Sprint. Sigue la estructura del ejemplo del curso: <code>lib/core</code> con lo que comparten las funcionalidades y una carpeta por bounded context con sus cuatro capas, con http para los servicios, get_it para la inyección de dependencias y sqflite para la copia local. Consume los mismos servicios desplegados que la aplicación en Kotlin y deja fuera las notificaciones push y la lectura del comprobante en el celular: los avisos se leen en la pestaña Avisos y el integrante escribe los datos de su comprobante. La Tabla 179 lista sus 20 commits.
 
 <table>
   <caption>Commits de implementación de pozzo-mobile-flutter en el Sprint 3</caption>
@@ -5872,6 +5906,142 @@ En el Sprint 3 cada cambio se trabajó en su propia rama, entró a `develop` por
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>fix/open-invitation-links</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/972643d">972643d</a></td>
+      <td>chore: version 1.0.1 of the application</td>
+      <td></td>
+      <td>28/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>fix/open-invitation-links</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/4b42e96">4b42e96</a></td>
+      <td>fix: open the invitation link when the app starts with it</td>
+      <td>The state read the session status on first use, after the session had already loaded, so it never saw the change to signed in and the pending invitation was not opened on a cold start.</td>
+      <td>28/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>feature/invitation-app-links</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/fd63c58">fd63c58</a></td>
+      <td>chore: version 1.0.0 of the application</td>
+      <td></td>
+      <td>28/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>feature/invitation-app-links</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/cad992f">cad992f</a></td>
+      <td>build: sign the release with the Pozzo upload key</td>
+      <td>The release build used the debug key. It now reads the keystore from android/key.properties, which git ignores, and falls back to the debug key without it.</td>
+      <td>28/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>feature/invitation-app-links</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/75ad54b">75ad54b</a></td>
+      <td>fix(contributions): show only the reviewed contributions under Aportes revisados</td>
+      <td>The menu item opened the same list as Revisar aportes, which only shows the reviewed ones below the pending ones and says nothing when there are none.</td>
+      <td>28/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>feature/invitation-app-links</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/3a02486">3a02486</a></td>
+      <td>feat(savings-groups): open the invitation links in the app</td>
+      <td>A link to kerolabs.github.io/unirme/?c=CODE opens the app on the invitation, as the Android app does: the code waits for a session when there is none, and links that arrive while the app is open are taken too.</td>
+      <td>28/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>fix/cash-confirmed-difference</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/87651f9">87651f9</a></td>
+      <td>fix(contributions): send the confirmed cash difference to the service</td>
+      <td>The cash page asked the organizer to confirm an amount other than what the member owes, but the request never said so and the service answered AMOUNT_MISMATCH. The confirmation now travels to the request as differenceConfirmed, as US27 asks.</td>
+      <td>28/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>feature/flutter-functional-parity</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/9276eb1">9276eb1</a></td>
+      <td>feat(contributions): enable native contribution sharing</td>
+      <td></td>
+      <td>28/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>feature/flutter-functional-parity</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/4321c79">4321c79</a></td>
+      <td>feat(savings-groups): enable native invitation sharing</td>
+      <td></td>
+      <td>28/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>feature/flutter-functional-parity</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/b756552">b756552</a></td>
+      <td>test(iam): cover phone authentication states</td>
+      <td></td>
+      <td>28/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>feature/flutter-functional-parity</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/fceb3bb">fceb3bb</a></td>
+      <td>fix(iam): prevent duplicate SMS code requests</td>
+      <td></td>
+      <td>28/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>feature/flutter-views</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/0a3bc16">0a3bc16</a></td>
+      <td>feat: open the groups or the welcome according to the session</td>
+      <td></td>
+      <td>28/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>feature/flutter-views</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/9590a90">9590a90</a></td>
+      <td>feat(compliance-history): port the history and the notices</td>
+      <td></td>
+      <td>28/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>feature/flutter-views</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/f71a8ac">f71a8ac</a></td>
+      <td>feat(contributions): port the pot, the contributions, the reviews and the auctions</td>
+      <td></td>
+      <td>28/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>feature/flutter-views</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/6946764">6946764</a></td>
+      <td>feat(savings-groups): port the groups, invitations, members and turns</td>
+      <td></td>
+      <td>28/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>feature/flutter-views</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/1193a66">1193a66</a></td>
+      <td>feat(iam): port the access with the phone, the recovery and the profile</td>
+      <td></td>
+      <td>28/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>feature/flutter-views</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/3cbb978">3cbb978</a></td>
+      <td>feat(core): add the HTTP client, local database, formats and shared widgets</td>
+      <td></td>
+      <td>28/11/2026</td>
+    </tr>
     <tr>
       <td>kerolabs/pozzo-mobile-flutter</td>
       <td>docs/standalone-readme</td>
@@ -5901,7 +6071,7 @@ En el Sprint 3 cada cambio se trabajó en su propia rama, entró a `develop` por
 
 #### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
-**Servicios RESTful.** La suite creció con cada pull request del Sprint. Se agregaron una clase y 13 métodos de pruebas unitarias y siete escenarios de aceptación, con lo que la suite llega a 17 clases de pruebas unitarias con 113 métodos, 3 clases de integración con 15 métodos y 82 escenarios de aceptación. La Tabla 180 indica qué cambió. El workflow `Tests` de GitHub Actions las ejecuta en cada pull request y en cada push a `develop` y `main`.
+**Servicios RESTful.** La suite creció con cada pull request del Sprint. Se agregaron una clase y 15 métodos de pruebas unitarias y siete escenarios de aceptación, con lo que la suite llega a 17 clases de pruebas unitarias con 115 métodos, 3 clases de integración con 15 métodos y 82 escenarios de aceptación. La Tabla 180 indica qué cambió. El workflow `Tests` de GitHub Actions las ejecuta en cada pull request y en cada push a `develop` y `main`.
 
 <table>
   <caption>Pruebas de los servicios agregadas en el Sprint 3</caption>
@@ -5926,8 +6096,8 @@ En el Sprint 3 cada cambio se trabajó en su propia rama, entró a `develop` por
     </tr>
     <tr>
       <td><code>PeriodTest</code></td>
-      <td>2 métodos</td>
-      <td>Volver a revisar un aporte aprobado hace que el integrante vuelva a deber el período, y nada se deshace una vez entregado el pozo (pozzo-backend#71)</td>
+      <td>4 métodos</td>
+      <td>Volver a revisar un aporte aprobado hace que el integrante vuelva a deber el período, y nada se deshace una vez entregado el pozo (pozzo-backend#71); el pozo suma lo que entregó un integrante cuando difiere de lo que debía, también en lo que recibe quien cobra, y lo descuenta si el aporte vuelve a revisión (#77)</td>
     </tr>
     <tr>
       <td><code>SavingsGroupTest</code></td>
@@ -5942,14 +6112,14 @@ En el Sprint 3 cada cambio se trabajó en su propia rama, entró a `develop` por
     <tr>
       <td><code>ts05-contributions-and-receipts.feature</code></td>
       <td>4 escenarios</td>
-      <td>Volver a revisar una aprobación, el comprobante corregido a mano, y el monto en efectivo distinto sin y con confirmación (pozzo-backend#71 y #75)</td>
+      <td>Volver a revisar una aprobación, el comprobante corregido a mano, y el monto en efectivo distinto sin y con confirmación, que el pozo suma tal como se recibió (pozzo-backend#71, #75 y #77)</td>
     </tr>
   </tbody>
 </table>
 
 **Aplicación móvil en Kotlin.** La aplicación cerró el Sprint 2 sin pruebas de sus flujos. En este Sprint se agregaron 34 pruebas unitarias de los view models del registro y la revisión de aportes, la subasta, la entrega del pozo, el efectivo y los errores de cada llamada (pozzo-mobile#40), descritas en la sección 4.2.2.5 junto con sus límites. Las 37 pruebas de la aplicación pasan, y el workflow `Tests` las ejecuta en cada pull request.
 
-**Aplicación en Flutter.** [[PENDIENTE: pruebas de la aplicación en Flutter]]
+**Aplicación en Flutter.** Tiene 17 pruebas que se ejecutan con <code>flutter test</code>: la pantalla de bienvenida, los formatos de montos, celulares y códigos de invitación y la coincidencia del destinatario de un comprobante (5); los estados del ingreso con el celular, entre ellos que no se pida dos veces el código SMS (7); el monto en efectivo distinto, que se envía con la confirmación de la cabeza de junta (2); y el código de un enlace de invitación (3). El workflow <code>Flutter</code> ejecuta <code>flutter analyze</code> y <code>flutter test</code> en cada pull request, con la versión 3.47.7 fijada. Los flujos de la junta, del pozo y de la revisión no tienen pruebas automatizadas en esta versión; se recorrieron a mano en el emulador el 28 de noviembre, contra los servicios desplegados.
 
 #### 4.2.3.6. Execution Evidence for Sprint Review
 
@@ -5994,11 +6164,13 @@ En este Sprint se documentaron con OpenAPI tres endpoints nuevos, con lo que los
 
 #### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
-El despliegue no cambió de infraestructura: los servicios siguen en la instancia de Oracle Cloud, y el workflow `Deploy` los publica en cada push a `main`. En este Sprint llegaron a producción las versiones `v0.2.3` (historial compartido por junta), `v0.2.4` (planes de la junta), `v0.2.5` (volver a revisar y comprobantes corregidos a mano) y `v0.2.6` (desde cuándo espera un aporte en revisión) y `v0.2.7` (efectivo con un monto distinto confirmado, US27). La aplicación en Kotlin quedó marcada como `v0.2.1`, `v0.3.0` y `v0.3.1`, esta última con el monto distinto de US27 y las pruebas unitarias de sus flujos principales, y el landing page y las páginas públicas se publicaron en GitHub Pages con sus correcciones. [[PENDIENTE: distribución de la aplicación en Flutter]]
+El despliegue no cambió de infraestructura: los servicios siguen en la instancia de Oracle Cloud, y el workflow `Deploy` los publica en cada push a `main`. En este Sprint llegaron a producción las versiones `v0.2.3` (historial compartido por junta), `v0.2.4` (planes de la junta), `v0.2.5` (volver a revisar y comprobantes corregidos a mano), `v0.2.6` (desde cuándo espera un aporte en revisión), `v0.2.7` (efectivo con un monto distinto confirmado, US27) y `v0.2.8` (el pozo suma lo que entregó cada integrante). La aplicación en Kotlin quedó marcada como `v0.2.1`, `v0.3.0`, `v0.3.1`, con el monto distinto de US27 y las pruebas de sus flujos principales, y `v0.3.2`, la que se distribuye; la aplicación en Flutter, como `v1.0.0` y `v1.0.1`. El landing page y las páginas públicas se publicaron en GitHub Pages con sus correcciones.
+
+Las dos aplicaciones se distribuyen con Firebase App Distribution, en el proyecto `kerolabs-pozzo`: Pozzo 0.3.2 (`pe.kerolabs.pozzo`) y Pozzo Flutter 1.0.1 (`pe.kerolabs.pozzo.flutter`). Las dos se firman con la misma llave, y el archivo `assetlinks.json` de las páginas públicas autoriza a ambas a abrir los enlaces de invitación (kerolabs.github.io#13). Quien prueba una aplicación recibe la invitación desde la consola de Firebase y la instala sin pasar por una tienda.
 
 #### 4.2.3.9. Team Collaboration Insights during Sprint
 
-La Tabla 182 muestra los commits de cada integrante por repositorio desde el inicio del Sprint 3, sin contar los merges. Se actualiza al cierre del Sprint, cuando se integre la aplicación en Flutter. [[PENDIENTE: capturas de la pestaña Insights de los repositorios en el Sprint 3]]
+La Tabla 182 muestra los commits de cada integrante por repositorio desde el inicio del Sprint 3, sin contar los merges. [[PENDIENTE: capturas de la pestaña Insights de los repositorios en el Sprint 3]]
 
 <table>
   <caption>Commits de cada integrante por repositorio en el Sprint 3</caption>
@@ -6018,11 +6190,11 @@ La Tabla 182 muestra los commits de cada integrante por repositorio desde el ini
     <tr>
       <td>Camargo Briceño, Joseph Julius</td>
       <td>1</td>
-      <td>2</td>
-      <td>4</td>
-      <td>8</td>
       <td>3</td>
-      <td>0</td>
+      <td>5</td>
+      <td>9</td>
+      <td>10</td>
+      <td>4</td>
     </tr>
     <tr>
       <td>Flores Pinchi, Jose Fernando</td>
@@ -6039,7 +6211,7 @@ La Tabla 182 muestra los commits de cada integrante por repositorio desde el ini
       <td>0</td>
       <td>0</td>
       <td>0</td>
-      <td>0</td>
+      <td>6</td>
       <td>0</td>
     </tr>
     <tr>
@@ -6057,7 +6229,7 @@ La Tabla 182 muestra los commits de cada integrante por repositorio desde el ini
       <td>0</td>
       <td>0</td>
       <td>0</td>
-      <td>0</td>
+      <td>4</td>
       <td>0</td>
     </tr>
   </tbody>
@@ -6078,33 +6250,33 @@ La Tabla 183 muestra qué implementó cada integrante en cada producto y quién 
   <tbody>
     <tr>
       <td>Servicios RESTful</td>
-      <td>Camargo: historial compartido por junta, planes de la junta, volver a revisar y comprobantes corregidos a mano, y desde cuándo espera un aporte en revisión (pozzo-backend#67, #69, #71 y #73). Flores: monto en efectivo confirmado (#75).</td>
+      <td>Camargo: historial compartido por junta, planes de la junta, volver a revisar y comprobantes corregidos a mano, desde cuándo espera un aporte en revisión y el pozo con el monto recibido (pozzo-backend#67, #69, #71, #73 y #77). Flores: monto en efectivo confirmado (#75).</td>
       <td>Los pull requests de Camargo los integró su autor. El de Flores pasó la suite completa en GitHub Actions y lo integró su autor.</td>
     </tr>
     <tr>
       <td>Aplicación en Kotlin</td>
-      <td>Camargo: integrantes con su turno, color por rol, historial por rol, planes, revisión y comprobantes, problemas menores, efectivo y enlaces que abren la aplicación (pozzo-mobile#30 a #32 y #34 a #37). Flores: envío de la confirmación del efectivo y pruebas unitarias (#39 y #40).</td>
+      <td>Camargo: integrantes con su turno, color por rol, historial por rol, planes, revisión y comprobantes, problemas menores, efectivo, enlaces que abren la aplicación y la versión que se distribuye (pozzo-mobile#30 a #32, #34 a #37 y #42). Flores: envío de la confirmación del efectivo y pruebas unitarias (#39 y #40).</td>
       <td>Los pull requests los integró su propio autor; los de Flores pasaron el workflow de pruebas.</td>
     </tr>
     <tr>
       <td>Aplicación en Flutter</td>
-      <td>[[PENDIENTE: integrantes que implementan la aplicación en Flutter]]</td>
-      <td>[[PENDIENTE: revisión]]</td>
+      <td>Sanchez: el núcleo (cliente HTTP, base de datos local, formatos y componentes) y los flujos de los cinco bounded contexts (pozzo-mobile-flutter#3). Tirado: compartir la invitación y el aporte, un solo pedido del código SMS y las pruebas del ingreso (#4). Camargo: la estructura inicial y la integración continua (#1 y #2), el efectivo con monto distinto (#5), los enlaces de invitación, los aportes revisados y la firma del release (#6 y #8).</td>
+      <td>Tirado abrió e integró el pull request con los commits de Sanchez (#3), así que esa integración la hizo otra integrante; el suyo (#4) y los de Camargo los integró su autor, después de pasar <code>flutter analyze</code> y <code>flutter test</code> en GitHub Actions.</td>
     </tr>
     <tr>
       <td>Landing page y páginas públicas</td>
-      <td>Camargo: etiqueta del conmutador de tema, historial compartido por junta y enlaces que abren la aplicación (pozzo-landing-page#13, kerolabs.github.io#9 y #11).</td>
+      <td>Camargo: etiqueta del conmutador de tema, historial compartido por junta y enlaces que abren las dos aplicaciones (pozzo-landing-page#13, kerolabs.github.io#9, #11 y #13).</td>
       <td>Sin revisión de otro integrante.</td>
     </tr>
     <tr>
       <td>Informe</td>
-      <td>Flores: correcciones de la revisión de la AV2 y sección del Sprint 3 (pozzo-doc#109). [[PENDIENTE: aportes de los demás integrantes al informe de la TB2]]</td>
+      <td>Flores: correcciones de la revisión de la AV2 y sección del Sprint 3 (pozzo-doc#109 y #110). Camargo: remisiones de las tablas, la aplicación en Flutter en el informe, lo construido al cierre del Sprint 3 y la sección Video App Validation (pozzo-doc#111 y #112). [[PENDIENTE: aportes de los demás integrantes al informe de la TB2]]</td>
       <td>Integrado por su autor.</td>
     </tr>
   </tbody>
 </table>
 
-[[PENDIENTE: cómo se cumplió en el Sprint 3 la distribución de las funcionalidades y pruebas pendientes de la sección 4.2.2.9]]
+La distribución de la Tabla 172 se cumplió en parte. Camargo llevó la revisión de comprobantes, los planes de la junta, el historial por rol y el despliegue de los servicios. Flores llevó el aporte en efectivo a los servicios y a la aplicación con sus escenarios de aceptación, y escribió las pruebas de la aplicación (pozzo-backend#75, pozzo-mobile#39 y #40). Sanchez y Tirado dedicaron el Sprint a la aplicación en Flutter, que no estaba en la tabla, en lugar de llevar las ofertas de la subasta y la deserción a los servicios. [[PENDIENTE: aportes de Solis en el Sprint 3]] La revisión en parejas tampoco se cumplió: los pull requests de los servicios y de la aplicación en Kotlin los integró su propio autor, y solo en Flutter el trabajo de un integrante lo integró otra.
 
 <!-- pdf:desde av2 -->
 
