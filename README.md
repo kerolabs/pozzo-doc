@@ -362,7 +362,8 @@ El informe se elabora en el repositorio `pozzo-doc` de la organización Kerolabs
   - [4.3.2. Registro de Entrevistas](docs/chapter_4.md#432-registro-de-entrevistas)
   - [4.3.3. Evaluaciones según heurísticas](docs/chapter_4.md#433-evaluaciones-según-heurísticas)
 - [4.4. Video About-the-Product](docs/chapter_4.md#44-video-about-the-product)
-- [4.5. Video About-the-Team](docs/chapter_4.md#45-video-about-the-team)
+- [4.5. Video App Validation](docs/chapter_4.md#45-video-app-validation)
+- [4.6. Video About-the-Team](docs/chapter_4.md#46-video-about-the-team)
 
 ### [Conclusiones y recomendaciones](docs/closing.md#conclusiones-y-recomendaciones)
 - [Conclusiones](docs/closing.md#conclusiones)
