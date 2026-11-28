@@ -392,7 +392,7 @@ El Sprint 1 cubre la entrega TB1. Reúne las historias que se implementaron en �
     </tr>
     <tr>
       <td>Sprint 1 Goal</td>
-      <td><b>Our focus is on</b> que la cabeza de junta cree su junta en Pozzo, invite a los integrantes con un código o un enlace, asigne los turnos e inicie la junta, y que todos vean el mismo estado del pozo, junto con un landing page que explique Pozzo a quien no lo conoce. <b>We believe it delivers</b> un registro único y compartido de quién está en la junta y cuándo cobra cada uno <b>to</b> las cabezas de junta y los participantes. <b>This will be confirmed when</b> una cabeza de junta cree una junta desde la aplicación, al menos tres integrantes se unan con la invitación y todos vean el mismo calendario de turnos y el mismo estado del pozo.</td>
+      <td><b>Nuestro enfoque está en</b> que la cabeza de junta cree su junta en Pozzo, invite a los integrantes con un código o un enlace, asigne los turnos e inicie la junta, y que todos vean el mismo estado del pozo, junto con un landing page que explique Pozzo a quien no lo conoce. <b>Creemos que esto entrega</b> un registro único y compartido de quién está en la junta y cuándo cobra cada uno <b>a</b> las cabezas de junta y los participantes. <b>Lo confirmaremos cuando</b> una cabeza de junta cree una junta desde la aplicación, al menos tres integrantes se unan con la invitación y todos vean el mismo calendario de turnos y el mismo estado del pozo.</td>
     </tr>
     <tr>
       <td>Sprint 1 Velocity</td>
@@ -3942,7 +3942,7 @@ El Sprint 2 cubre la entrega AV2. Reúne las historias que permiten que una junt
     </tr>
     <tr>
       <td>Sprint 2 Goal</td>
-      <td><b>Our focus is on</b> que una junta complete su ciclo entero en Pozzo aunque cambie en el camino: que sus turnos puedan subastarse, que un integrante que deserta pueda reemplazarse, que quien no tenía la aplicación pueda registrarse sin perder su historial, y que la cabeza entregue el pozo con su comprobante y abra un nuevo ciclo al terminar. <b>We believe it delivers</b> un registro que acompaña a la junta tal como se practica, con subastas, cambios y reemplazos, <b>to</b> las cabezas de junta y los participantes. <b>This will be confirmed when</b> una junta de prueba complete su ciclo desde la aplicación con al menos un turno subastado y una deserción reemplazada, y cada integrante vea en su historial lo que ocurrió.</td>
+      <td><b>Nuestro enfoque está en</b> que una junta complete su ciclo entero en Pozzo aunque cambie en el camino: que sus turnos puedan subastarse, que un integrante que deserta pueda reemplazarse, que quien no tenía la aplicación pueda registrarse sin perder su historial, y que la cabeza entregue el pozo con su comprobante y abra un nuevo ciclo al terminar. <b>Creemos que esto entrega</b> un registro que acompaña a la junta tal como se practica, con subastas, cambios y reemplazos, <b>a</b> las cabezas de junta y los participantes. <b>Lo confirmaremos cuando</b> una junta de prueba complete su ciclo desde la aplicación con al menos un turno subastado y una deserción reemplazada, y cada integrante vea en su historial lo que ocurrió.</td>
     </tr>
     <tr>
       <td>Sprint 2 Velocity</td>
