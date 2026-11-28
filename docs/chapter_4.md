@@ -7224,7 +7224,19 @@ Las escenas de la aplicación salen de las grabaciones de las entrevistas de val
   </tbody>
 </table>
 
-## 4.5. Video About-the-Team
+## 4.5. Video App Validation
+
+El video App Validation registra la prueba de Pozzo con usuarios que instalan la aplicación desde Firebase App Distribution, sin pasar por una tienda. Las dos aplicaciones están publicadas en el proyecto `kerolabs-pozzo`: Pozzo 0.3.2, la aplicación nativa en Kotlin, y Pozzo Flutter 1.0.1, la versión multiplataforma. Cada participante recibe la invitación por correo desde la consola de Firebase, instala la aplicación en su propio celular y realiza con su cuenta las tareas de la guía de Diseño de Entrevistas. Lo que encuentra se registra con el formato de evaluación de User Experience según heurísticas que propone el curso, el mismo de la sección Evaluaciones según heurísticas.
+
+[[PENDIENTE: participantes, fecha, celular y aplicación que usó cada uno]]
+
+[[PENDIENTE: duración del video, URL en el OneDrive del docente y cuadro del video]]
+
+[[PENDIENTE: tabla con las partes del video y su tiempo, como la del video About-the-Product]]
+
+[[PENDIENTE: problemas encontrados, con su heurística y su severidad, y cómo se atendieron]]
+
+## 4.6. Video About-the-Team
 
 El video About-the-Team presenta al equipo de Kerolabs: una presentación breve del equipo y del producto, y el testimonio de cada integrante sobre las actividades que realizó, cómo alcanzó el Student Outcome del curso y las competencias que desarrolló. Dura 6 minutos y 54 segundos y está publicado en YouTube: <https://youtu.be/AYqgVLGH8mo>. La Figura 172 muestra un cuadro del video.
 
