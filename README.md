@@ -356,6 +356,7 @@ El informe se elabora en el repositorio `pozzo-doc` de la organización Kerolabs
 - [4.2. Landing Page & Mobile Application Implementation](docs/chapter_4.md#42-landing-page--mobile-application-implementation)
   - [4.2.1. Sprint 1](docs/chapter_4.md#421-sprint-1)
   - [4.2.2. Sprint 2](docs/chapter_4.md#422-sprint-2)
+  - [4.2.3. Sprint 3](docs/chapter_4.md#423-sprint-3)
 - [4.3. Validation Interviews](docs/chapter_4.md#43-validation-interviews)
   - [4.3.1. Diseño de Entrevistas](docs/chapter_4.md#431-diseño-de-entrevistas)
   - [4.3.2. Registro de Entrevistas](docs/chapter_4.md#432-registro-de-entrevistas)
