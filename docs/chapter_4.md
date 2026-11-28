@@ -5231,7 +5231,7 @@ La aplicación móvil fue el único producto donde la implementación se reparti
 
 ## 4.3. Validation Interviews
 
-Las entrevistas del Capítulo II sirvieron para descubrir el problema: cómo se administran hoy las juntas y dónde duele. Estas sirven para lo contrario, comprobar si lo construido en el Sprint 1 resuelve ese dolor. Se entrevista a los mismos dos segmentos, cabezas de junta y participantes, pero ahora con el producto delante: el landing page publicado y la aplicación móvil instalada en un celular Android. La diferencia de método es que el peso no está en lo que la persona dice, sino en lo que hace: cada entrevista incluye tareas que el entrevistado intenta completar sin ayuda mientras el entrevistador observa dónde duda, dónde se equivoca y qué entiende de lo que ve.
+Las entrevistas del Capítulo II sirvieron para descubrir el problema: cómo se administran hoy las juntas y dónde duele. Estas sirven para lo contrario, comprobar si lo construido en los Sprints 1 y 2 resuelve ese dolor. Se entrevista a los mismos dos segmentos, cabezas de junta y participantes, pero ahora con el producto delante: el landing page publicado y la aplicación móvil instalada en un celular Android. La diferencia de método es que el peso no está en lo que la persona dice, sino en lo que hace: cada entrevista incluye tareas que el entrevistado intenta completar sin ayuda mientras el entrevistador observa dónde duda, dónde se equivoca y qué entiende de lo que ve.
 
 ### 4.3.1. Diseño de Entrevistas
 
@@ -5241,7 +5241,7 @@ La entrevista dura unos treinta minutos y se realiza de forma presencial o por v
 
 La sesión se estructura en cinco momentos: saludo y consentimiento; preguntas de contexto para situar a la persona y su junta actual; las tareas guiadas, que son el centro de la entrevista; las preguntas posteriores, que recogen lo que la persona entendió y lo que le faltó; y el cierre. Durante las tareas el entrevistador no guía ni corrige: solo enuncia la tarea y pide a la persona que piense en voz alta. Si la persona se bloquea más de un minuto, se anota el bloqueo y se da la pista mínima para continuar.
 
-De cada tarea se registran cuatro datos: si la completó sin ayuda, con ayuda o no la completó; cuánto tardó; en qué pantalla dudó; y qué dijo mientras la hacía. La Tabla 169 reúne las tareas de cada segmento, la pantalla en la que ocurren, las historias de usuario que ejercitan, lo que cada una valida y el criterio con el que se considera superada. Entre las dieciséis cubren las nueve épicas funcionales del Product Backlog (EP01 a EP09) y el landing page (EP10). Las otras dos épicas, EP11 y EP12, agrupan las Technical Stories y las Spike Stories, que no se validan con usuarios.
+De cada tarea se registran cuatro datos: el resultado, cuánto tardó, en qué pantalla dudó y qué dijo mientras la hacía. El resultado distingue cinco casos: completada al primer intento, sin ayuda; completada con una indicación del entrevistador; completada en parte, cuando no cumple todo el criterio de éxito, con la anotación de si hubo un error antes; no completada; y no realizada, cuando la persona no llegó a intentarla o la respuesta la dio el entrevistador. El tiempo se mide sobre la grabación, desde que el entrevistador termina de enunciar la tarea hasta que la persona la da por resuelta, e incluye las esperas del sistema, como la llegada del código SMS. La Tabla 169 reúne las tareas de cada segmento, la pantalla en la que ocurren, las historias de usuario que ejercitan, lo que cada una valida y el criterio con el que se considera superada. Entre las dieciséis cubren las nueve épicas funcionales del Product Backlog (EP01 a EP09) y el landing page (EP10). Las otras dos épicas, EP11 y EP12, agrupan las Technical Stories y las Spike Stories, que no se validan con usuarios.
 
 <table>
   <caption>Tareas de validación por segmento</caption>
@@ -5374,6 +5374,8 @@ De cada tarea se registran cuatro datos: si la completó sin ayuda, con ayuda o 
   </tbody>
 </table>
 
+Las tareas cubren lo construido en el Sprint 1 y tres historias del Sprint 2: la consulta de los aportes (US28), la entrega del pozo (US36) y el cierre de la junta (US39). El resto del Sprint 2 quedó fuera de la validación de la AV2: la subasta de turnos (US19 a US21), la deserción y el reemplazo (US38), el intercambio de turnos (US18), el integrante sin la aplicación (US14), el retiro antes de iniciar (US15), el aporte en efectivo (US27) y los períodos anteriores (US32). La guía de tareas se diseñó sobre el alcance del Sprint 1 y no se amplió con estas funcionalidades antes de las sesiones del 12 de noviembre, cuando ya estaban en la aplicación. Además, varias necesitan una junta con más integrantes con cuenta, una subasta abierta o períodos ya cerrados, que no se podían preparar dentro de una sesión de veinte minutos con la cuenta de prueba de cada entrevistado. La consecuencia es que su usabilidad no tiene evidencia con usuarios: solo la sostienen los escenarios de aceptación de los servicios y la inspección del equipo de la sección 4.3.3. Una siguiente ronda de validación debe incluir al menos tres tareas para la cabeza de junta (configurar la subasta y cerrarla, registrar una deserción con su reemplazo e intercambiar dos turnos) y una para el participante (ofertar en la subasta del turno).
+
 **Preguntas de contexto (ambos segmentos)**
 
 -   ¿Cuál es su nombre completo?
@@ -5468,7 +5470,7 @@ La Tabla 170 presenta la ficha de la entrevista de validación a Lionel Chávez.
     </tr>
     <tr>
       <td><b>Resultado de las tareas</b></td>
-      <td>Las ocho completadas. Siete sin ayuda: crear la junta, invitar, repartir los turnos e iniciar, resolver el comprobante que no coincidía, leer el estado del pozo, averiguar qué hace la aplicación con quien no ha aportado y cerrar el ciclo. La entrega del pozo se completó al segundo intento: el primero devolvió un error.</td>
+      <td>Tres al primer intento: crear la junta, invitar, y repartir los turnos e iniciar. Dos con una indicación del entrevistador: resolver el comprobante que no coincidía y leer el estado del pozo. La entrega del pozo, en parte y después de un error. Averiguar los recordatorios no se completó, y el cierre de la junta no se realizó (ver {{TAB:Resultados por tarea de la entrevista a Lionel Chávez}}).</td>
     </tr>
     <tr>
       <td><b>Observaciones</b></td>
@@ -5481,7 +5483,89 @@ La Figura 168 muestra la captura de la entrevista a Lionel Chávez.
 
 ![Captura de la entrevista de validación a Lionel Chávez](images/chapter_4/validacion_lionel_chavez.png){width=90%}
 
-Lionel es el único entrevistado del segmento de cabezas de junta y el único que recorrió el ciclo entero, desde crear la junta hasta cerrarla. Administra la suya con una hoja a mano, que es el escenario que describió el Capítulo II, y completó las ocho tareas sin que el entrevistador interviniera. Dos observaciones suyas se recogen como problemas en la evaluación heurística: el error que devolvió el primer intento de registrar la entrega del pozo y la espera sin indicador al iniciar la junta.
+Lionel es el único entrevistado del segmento de cabezas de junta. Administra la suya con una hoja a mano, que es el escenario que describió el Capítulo II, y recorrió una junta desde su creación hasta la entrega del primer pozo. Las tareas de configuración (crear, invitar, repartir los turnos e iniciar) las resolvió al primer intento. Las que tocan el dinero necesitaron más: al comprobante que no coincidía lo identificó solo, pero decidió después de una explicación, y la entrega del pozo falló al primer intento. Dos observaciones suyas se recogen como problemas en la evaluación heurística: el error que devolvió la entrega y la espera sin indicador al iniciar la junta. La {{TAB:Resultados por tarea de la entrevista a Lionel Chávez}} detalla el resultado de cada tarea.
+
+<table>
+  <caption>Resultados por tarea de la entrevista a Lionel Chávez</caption>
+  <colgroup><col width="4%"><col width="20%"><col width="15%"><col width="9%"><col width="14%"><col width="38%"></colgroup>
+  <thead>
+    <tr>
+      <th>N.º</th>
+      <th>Tarea</th>
+      <th>Resultado</th>
+      <th>Tiempo</th>
+      <th>Pantalla de duda</th>
+      <th>Observación</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Crear una junta</td>
+      <td>Al primer intento</td>
+      <td>65 s</td>
+      <td>Nueva junta</td>
+      <td>Confirmó con el entrevistador la periodicidad, la fecha del primer aporte y el destino, sin preguntar qué significaba ningún campo. Para acortar la sesión, el entrevistador dictó otros valores que los de la tarea: dos integrantes, S/ 15.40 y corte el día 30.</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Conseguir que un integrante se una</td>
+      <td>Al primer intento</td>
+      <td>10 s</td>
+      <td>Ninguna</td>
+      <td>Al terminar de crear la junta ya había notado el código de invitación («con código de invitación lo pueden entrar directamente»), y lo envió por chat.</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Repartir los turnos e iniciar la junta</td>
+      <td>Al primer intento</td>
+      <td>61 s</td>
+      <td>Iniciar junta</td>
+      <td>Eligió el sorteo entre las tres opciones. Al iniciar, esperó sin saber si la acción avanzaba (problema 9).</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Resolver un comprobante que no coincide</td>
+      <td>Con indicación</td>
+      <td>30 s</td>
+      <td>Revisar aporte</td>
+      <td>Identificó solo, en 30 segundos, que el destinatario no coincidía, y preguntó por qué. El entrevistador le explicó la lectura del comprobante y le recordó que la decisión era suya; recién entonces lo aprobó.</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Decir cuánto falta para el pozo y quién no aportó</td>
+      <td>Con indicación</td>
+      <td>4 s</td>
+      <td>Ninguna</td>
+      <td>Respondió «faltan 15.40» y quién estaba pendiente en 4 segundos, dentro del criterio de quince segundos, pero la pregunta ya le indicó que la respuesta estaba en el estado del pozo.</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Averiguar cómo se avisa a quien no aportó</td>
+      <td>No completada</td>
+      <td>No aplica</td>
+      <td>Detalle del integrante</td>
+      <td>El entrevistador le sugirió tocar al integrante pendiente, y vio que no tenía aportes. No llegó a la pantalla de avisos ni dijo cuándo se envían los recordatorios.</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Entregar el pozo y adjuntar la transferencia</td>
+      <td>En parte, después de un error</td>
+      <td>70 s</td>
+      <td>Entregar el pozo</td>
+      <td>Encontró solo el botón para entregar el pozo. El primer intento de marcarlo como entregado devolvió un error (problema 4) y el segundo funcionó. No adjuntó el comprobante de la transferencia.</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>Cerrar la junta al entregar el último turno</td>
+      <td>No realizada</td>
+      <td>No aplica</td>
+      <td>Ninguna</td>
+      <td>La junta de prueba tenía dos turnos y solo se entregó el primero, así que la sesión terminó con el segundo período abierto.</td>
+    </tr>
+  </tbody>
+</table>
+
 
 **Segmento 2: Participantes de junta**
 
@@ -5533,7 +5617,7 @@ La Tabla 171 presenta la ficha de la entrevista de validación a Elizabeth Díaz
     </tr>
     <tr>
       <td><b>Resultado de las tareas</b></td>
-      <td>Las ocho completadas sin ayuda: entrar con el código de invitación, unirse a la junta, registrar el aporte, leer el calendario de turnos, comprobar que su aporte quedó validado, explicar dónde queda su dinero, consultar su historial de cumplimiento y compartirlo.</td>
+      <td>Cuatro al primer intento: registrar el aporte, comprobar que quedó validado, explicar dónde queda su dinero y consultar su historial. Tres con una indicación del entrevistador: entrar, unirse a la junta y decir cuánto recibirá. Compartir su historial, en parte (ver {{TAB:Resultados por tarea de la entrevista a Elizabeth Díaz}}).</td>
     </tr>
     <tr>
       <td><b>Observaciones</b></td>
@@ -5546,7 +5630,89 @@ La Figura 169 muestra la captura de la entrevista a Elizabeth Díaz.
 
 ![Captura de la entrevista de validación a Elizabeth Díaz](images/chapter_4/validacion_elizabeth_diaz.png){width=90%}
 
-Elizabeth completó las ocho tareas sin ayuda y sin preguntar una sola vez dónde tocar. Lo relevante de su sesión no está en lo que le costó, sino en lo que preguntó al final: si los campos que la aplicación lee del comprobante se pueden corregir a mano, qué impide que alguien escriba un monto que el comprobante no dice. La pregunta la planteó ella, sin que se le sugiriera, y es la que origina el problema de mayor severidad que añadió esta ronda de entrevistas.
+Elizabeth resolvió sola las tareas de su aporte y de su historial, y necesitó indicaciones al entrar y al buscar cuánto recibiría (ver {{TAB:Resultados por tarea de la entrevista a Elizabeth Díaz}}). Lo relevante de su sesión no está en lo que le costó, sino en lo que preguntó al final: si los campos que la aplicación lee del comprobante se pueden corregir a mano, qué impide que alguien escriba un monto que el comprobante no dice. La pregunta la planteó ella, sin que se le sugiriera, y es la que origina el problema de mayor severidad que añadió esta ronda de entrevistas.
+
+<table>
+  <caption>Resultados por tarea de la entrevista a Elizabeth Díaz</caption>
+  <colgroup><col width="4%"><col width="20%"><col width="15%"><col width="9%"><col width="14%"><col width="38%"></colgroup>
+  <thead>
+    <tr>
+      <th>N.º</th>
+      <th>Tarea</th>
+      <th>Resultado</th>
+      <th>Tiempo</th>
+      <th>Pantalla de duda</th>
+      <th>Observación</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Entrar a Pozzo con su número de celular</td>
+      <td>Con indicación</td>
+      <td>61 s</td>
+      <td>Bienvenida</td>
+      <td>El entrevistador le indicó entrar con el código de invitación. La aplicación le pidió su número y el código SMS, y los completó sola. El tiempo incluye la espera del SMS.</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Unirse a una junta con el código</td>
+      <td>Con indicación</td>
+      <td>30 s</td>
+      <td>Unirme con un código</td>
+      <td>Ingresó el código que le envió el entrevistador, revisó los datos de la junta y preguntó si «Unirme a la junta» era el paso correcto antes de tocarlo.</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Registrar el aporte con su comprobante</td>
+      <td>Al primer intento</td>
+      <td>22 s</td>
+      <td>Revisa los datos</td>
+      <td>Identificó al destinatario y subió el comprobante sin ayuda. El comprobante de prueba era de otro monto, y la corrección de los datos se la indicó el entrevistador.</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Decir cuándo cobra y cuánto recibirá</td>
+      <td>Con indicación</td>
+      <td>19 s</td>
+      <td>Reglas</td>
+      <td>Encontró sola el turno y la fecha en el calendario de turnos. El monto lo ubicó en «Pozo por turno» después de que el entrevistador repitió la pregunta.</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Comprobar si su aporte quedó validado</td>
+      <td>Al primer intento</td>
+      <td>19 s</td>
+      <td>Ninguna</td>
+      <td>Entró a la junta, señaló la etiqueta de validado junto a su nombre y abrió su comprobante.</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Explicar dónde queda su dinero</td>
+      <td>Al primer intento</td>
+      <td>4 s</td>
+      <td>Ninguna</td>
+      <td>«En la cuenta del destinatario».</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Consultar su historial de cumplimiento</td>
+      <td>Al primer intento</td>
+      <td>15 s</td>
+      <td>Ninguna</td>
+      <td>Leyó que sus aportes eran puntuales al 100 % y cuántos tenía registrados.</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>Demostrar a alguien de fuera que cumple</td>
+      <td>En parte</td>
+      <td>5 s</td>
+      <td>Ninguna</td>
+      <td>Encontró «Compartir mi historial» y dijo que lo enviaría como enlace. Qué vería quien lo recibe lo explicó el entrevistador.</td>
+    </tr>
+  </tbody>
+</table>
+
 
 - **Segunda entrevista**
 
@@ -5596,7 +5762,7 @@ La Tabla 172 presenta la ficha de la entrevista de validación a Mariana López.
     </tr>
     <tr>
       <td><b>Resultado de las tareas</b></td>
-      <td>Las ocho completadas sin ayuda. Para el calendario de turnos abrió el menú de los tres puntos de la junta; el resto lo resolvió desde la pantalla en la que estaba.</td>
+      <td>Una al primer intento: registrar el aporte. Cuatro con una indicación del entrevistador: entrar, unirse a la junta, comprobar que su aporte quedó validado y consultar su historial. Decir cuándo cobra, en parte. Explicar dónde queda su dinero y compartir su historial no se realizaron, porque la respuesta la dio el entrevistador (ver {{TAB:Resultados por tarea de la entrevista a Mariana López}}).</td>
     </tr>
     <tr>
       <td><b>Observaciones</b></td>
@@ -5609,7 +5775,92 @@ La Figura 170 muestra la captura de la entrevista a Mariana López.
 
 ![Captura de la entrevista de validación a Mariana López](images/chapter_4/validacion_mariana_lopez.png){width=90%}
 
-Mariana completó las ocho tareas sin ayuda. Su sesión aporta el contraste sobre el ingreso sin contraseña: donde Elizabeth lo vio más seguro que una contraseña, Mariana esperaba un PIN o una verificación en dos pasos. Las dos reacciones son legítimas, y la diferencia sugiere que la pantalla de ingreso no explica que el código SMS ya cumple esa función. También fue quien expresó con más claridad el valor de la lectura automática del comprobante, que no esperaba.
+Mariana resolvió sola el registro de su aporte, y en el resto necesitó indicaciones o la respuesta la dio el entrevistador, que en esta sesión intervino más que en las otras (ver {{TAB:Resultados por tarea de la entrevista a Mariana López}}). Su sesión aporta el contraste sobre el ingreso sin contraseña: donde Elizabeth lo vio más seguro que una contraseña, Mariana esperaba un PIN o una verificación en dos pasos. Las dos reacciones son legítimas, y la diferencia sugiere que la pantalla de ingreso no explica que el código SMS ya cumple esa función. También fue quien expresó con más claridad el valor de la lectura automática del comprobante, que no esperaba.
+
+<table>
+  <caption>Resultados por tarea de la entrevista a Mariana López</caption>
+  <colgroup><col width="4%"><col width="20%"><col width="15%"><col width="9%"><col width="14%"><col width="38%"></colgroup>
+  <thead>
+    <tr>
+      <th>N.º</th>
+      <th>Tarea</th>
+      <th>Resultado</th>
+      <th>Tiempo</th>
+      <th>Pantalla de duda</th>
+      <th>Observación</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Entrar a Pozzo con su número de celular</td>
+      <td>Con indicación</td>
+      <td>53 s</td>
+      <td>Bienvenida</td>
+      <td>El entrevistador le pidió usar el código de invitación. Completó sola el número y el código SMS. El tiempo incluye la espera del SMS.</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Unirse a una junta con el código</td>
+      <td>Con indicación</td>
+      <td>33 s</td>
+      <td>Unirme con un código</td>
+      <td>Buscó la junta con el código que le envió el entrevistador, revisó sus datos y se unió.</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Registrar el aporte con su comprobante</td>
+      <td>Al primer intento</td>
+      <td>43 s</td>
+      <td>Revisa los datos</td>
+      <td>Fue del estado del pozo a registrar su aporte, identificó a quién transferir y subió el comprobante. La corrección del destinatario se la indicó el entrevistador.</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Decir cuándo cobra y cuánto recibirá</td>
+      <td>En parte</td>
+      <td>21 s</td>
+      <td>Junta</td>
+      <td>Encontró el calendario en el menú de los tres puntos de la junta y dijo la fecha de su turno. No dijo cuánto recibiría.</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Comprobar si su aporte quedó validado</td>
+      <td>Con indicación</td>
+      <td>15 s</td>
+      <td>Mis juntas</td>
+      <td>El entrevistador le indicó seleccionarse dentro de la junta, y ahí leyó que sus aportes estaban registrados y a tiempo.</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Explicar dónde queda su dinero</td>
+      <td>No realizada</td>
+      <td>No aplica</td>
+      <td>Ninguna</td>
+      <td>La pregunta y la respuesta las dijo el entrevistador.</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Consultar su historial de cumplimiento</td>
+      <td>Con indicación</td>
+      <td>15 s</td>
+      <td>Ninguna</td>
+      <td>El entrevistador le sugirió el historial; ella leyó los aportes puntuales y vio la opción de compartirlo.</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>Demostrar a alguien de fuera que cumple</td>
+      <td>No realizada</td>
+      <td>No aplica</td>
+      <td>Ninguna</td>
+      <td>Había visto la opción de compartir antes de la pregunta, pero la respuesta la dio el entrevistador y no generó el enlace.</td>
+    </tr>
+  </tbody>
+</table>
+
+Entre las tres sesiones, de las veinticuatro tareas, ocho se completaron al primer intento y sin ayuda, nueve con una indicación del entrevistador y tres en parte, una de ellas después de un error. Una no se completó y tres no se realizaron. La única tarea con un tiempo como criterio, leer el estado del pozo en menos de quince segundos, se resolvió en cuatro, aunque la pregunta ya señalaba la pantalla.
+
+El resultado muestra también un límite del método. El protocolo de la sección 4.3.1 pide que el entrevistador solo enuncie la tarea, pero en la práctica dio indicaciones en nueve tareas y respondió él mismo en dos. Las indicaciones sobre el código de invitación eran parte de la preparación, porque cada participante debía entrar a la junta de prueba, pero las demás reducen la evidencia de que la persona habría encontrado sola el camino. En la siguiente ronda conviene enunciar cada tarea como un objetivo, sin nombrar la pantalla, y esperar el minuto que fija el protocolo antes de dar una pista.
 
 ### 4.3.3. Evaluaciones según heurísticas
 
@@ -5655,11 +5906,19 @@ El equipo realizó una evaluación heurística del producto construido. Es una i
     </tr>
     <tr>
       <td><b>Alcance</b></td>
-      <td>Las dieciséis tareas de la Tabla 169, que cubren el ingreso, la creación de la junta, la invitación, el reparto de turnos, el registro y la revisión del aporte, el estado del pozo, el calendario de turnos, el historial, los avisos, la entrega del pozo, el cierre del ciclo y el historial de cumplimiento. Quedan fuera la subasta del turno y la deserción de un integrante, que el Sprint 1 dejó para el siguiente por no tener endpoint en los servicios</td>
+      <td>Las dieciséis tareas de la Tabla 169, que cubren el ingreso, la creación de la junta, la invitación, el reparto de turnos, el registro y la revisión del aporte, el estado del pozo, el calendario de turnos, el historial, los avisos, la entrega del pozo, el cierre del ciclo y el historial de cumplimiento. Quedan fuera las funcionalidades del Sprint 2 que tampoco entraron en las entrevistas: la subasta de turnos, la deserción y el reemplazo, el intercambio de turnos, el integrante sin la aplicación, el aporte en efectivo y los períodos anteriores (ver la sección 4.3.1)</td>
     </tr>
     <tr>
-      <td><b>Fecha</b></td>
-      <td>10 de noviembre de 2026</td>
+      <td><b>Fecha de la inspección</b></td>
+      <td>10 de noviembre de 2026, con los nueve problemas que encontró el equipo</td>
+    </tr>
+    <tr>
+      <td><b>Actualización del registro</b></td>
+      <td>12 de noviembre de 2026, con los cuatro problemas que encontraron las entrevistas de ese día. La columna Origen indica de dónde salió cada uno</td>
+    </tr>
+    <tr>
+      <td><b>Seguimiento</b></td>
+      <td>27 de noviembre de 2026, con el estado de cada problema después de las correcciones del Sprint 3</td>
     </tr>
   </tbody>
 </table>
@@ -5695,7 +5954,7 @@ Cada problema se puntúa con la escala de severidad de Nielsen, que combina la f
     <tr>
       <td>3</td>
       <td>Mayor</td>
-      <td>La persona no completa la tarea o la completa mal. Prioridad alta en el Sprint 2</td>
+      <td>La persona no completa la tarea o la completa mal. Prioridad alta en el Sprint siguiente</td>
     </tr>
     <tr>
       <td>4</td>
@@ -5705,11 +5964,11 @@ Cada problema se puntúa con la escala de severidad de Nielsen, que combina la f
   </tbody>
 </table>
 
-La inspección del equipo encontró nueve problemas y las tres entrevistas de validación añadieron cuatro más, ninguno catastrófico. La Tabla 175 recoge los trece ordenados por severidad, con la heurística que incumplen, la pantalla donde aparecen, el origen del hallazgo y la corrección propuesta. Las pantallas referidas son las de las Figuras 146, 147 y 148 para la aplicación móvil y la Figura 155 para el landing page.
+La inspección del equipo del 10 de noviembre encontró nueve problemas y las tres entrevistas del 12 de noviembre añadieron cuatro más, ninguno catastrófico. La Tabla 175 recoge los trece ordenados por severidad, con la heurística que incumplen, la pantalla donde aparecen, el origen del hallazgo, la corrección propuesta y su estado al 27 de noviembre. Las pantallas referidas son las de las Figuras 146, 147 y 148 para la aplicación móvil y la Figura 155 para el landing page.
 
 <table>
   <caption>Problemas encontrados en la evaluación heurística</caption>
-  <colgroup><col width="4%"><col width="25%"><col width="11%"><col width="16%"><col width="7%"><col width="9%"><col width="28%"></colgroup>
+  <colgroup><col width="4%"><col width="21%"><col width="9%"><col width="13%"><col width="7%"><col width="8%"><col width="20%"><col width="18%"></colgroup>
   <thead>
     <tr>
       <th>N.º</th>
@@ -5719,6 +5978,7 @@ La inspección del equipo encontró nueve problemas y las tres entrevistas de va
       <th>Severidad</th>
       <th>Origen</th>
       <th>Corrección propuesta</th>
+      <th>Estado</th>
     </tr>
   </thead>
   <tbody>
@@ -5730,6 +5990,7 @@ La inspección del equipo encontró nueve problemas y las tres entrevistas de va
       <td>3</td>
       <td>Inspección</td>
       <td>Igualar el peso de ambas acciones y pedir una confirmación corta al aprobar un aporte con diferencias</td>
+      <td>Corregido en el Sprint 3: aprobar y rechazar tienen el mismo peso y aprobar pide confirmar (pozzo-mobile#35)</td>
     </tr>
     <tr>
       <td>2</td>
@@ -5739,6 +6000,7 @@ La inspección del equipo encontró nueve problemas y las tres entrevistas de va
       <td>3</td>
       <td>Inspección</td>
       <td>Permitir revertir la decisión mientras el período siga abierto y dejar constancia del cambio en el historial</td>
+      <td>Corregido en el Sprint 3: «Volver a revisar» mientras el pozo no se entregue (pozzo-backend#71, pozzo-mobile#35)</td>
     </tr>
     <tr>
       <td>3</td>
@@ -5748,6 +6010,7 @@ La inspección del equipo encontró nueve problemas y las tres entrevistas de va
       <td>3</td>
       <td>Entrevista</td>
       <td>Dejar como solo lectura lo que la aplicación leyó y, si la persona necesita corregirlo, marcar el aporte como corregido a mano para que la cabeza lo revise</td>
+      <td>Corregido en el Sprint 3: se guarda lo leído y un campo corregido envía el aporte a revisión (pozzo-backend#71, pozzo-mobile#35)</td>
     </tr>
     <tr>
       <td>4</td>
@@ -5757,6 +6020,7 @@ La inspección del equipo encontró nueve problemas y las tres entrevistas de va
       <td>3</td>
       <td>Entrevista</td>
       <td>Decir en el mensaje qué falló y si la entrega quedó registrada, y reintentar sin que la cabeza tenga que repetir la acción a ciegas</td>
+      <td>Corregido en el Sprint 3: ante un error, la aplicación consulta si la entrega quedó registrada (pozzo-mobile#35)</td>
     </tr>
     <tr>
       <td>5</td>
@@ -5766,6 +6030,7 @@ La inspección del equipo encontró nueve problemas y las tres entrevistas de va
       <td>2</td>
       <td>Inspección</td>
       <td>Mostrar el destino de los aportes como tercer requisito de la lista, con su estado, igual que los otros dos</td>
+      <td>Corregido en el Sprint 3 (pozzo-mobile#36)</td>
     </tr>
     <tr>
       <td>6</td>
@@ -5775,6 +6040,7 @@ La inspección del equipo encontró nueve problemas y las tres entrevistas de va
       <td>2</td>
       <td>Inspección</td>
       <td>Repartir la leyenda en dos filas o permitir que se desplace, de modo que todos los estados se lean en pantallas de 360 px</td>
+      <td>Corregido en el Sprint 3: la leyenda pasa a la línea siguiente (pozzo-mobile#32)</td>
     </tr>
     <tr>
       <td>7</td>
@@ -5784,6 +6050,7 @@ La inspección del equipo encontró nueve problemas y las tres entrevistas de va
       <td>2</td>
       <td>Inspección</td>
       <td>Añadir al estado quién lo tiene que revisar y desde qué fecha, como ya se hace con la fecha de corte</td>
+      <td>Corregido en el Sprint 3: indica quién debe revisar y desde cuándo (pozzo-backend#73, pozzo-mobile#36)</td>
     </tr>
     <tr>
       <td>8</td>
@@ -5793,6 +6060,7 @@ La inspección del equipo encontró nueve problemas y las tres entrevistas de va
       <td>2</td>
       <td>Inspección</td>
       <td>Separar los avisos que piden acción, con una llamada a la acción propia, de los que solo informan</td>
+      <td>Corregido en el Sprint 3 (pozzo-mobile#36)</td>
     </tr>
     <tr>
       <td>9</td>
@@ -5802,6 +6070,7 @@ La inspección del equipo encontró nueve problemas y las tres entrevistas de va
       <td>2</td>
       <td>Entrevista</td>
       <td>Mostrar el progreso mientras se inicia la junta y bloquear el botón hasta que termine</td>
+      <td>Pendiente: el botón muestra que carga, pero la espera sigue siendo larga</td>
     </tr>
     <tr>
       <td>10</td>
@@ -5811,6 +6080,7 @@ La inspección del equipo encontró nueve problemas y las tres entrevistas de va
       <td>1</td>
       <td>Inspección</td>
       <td>Mostrar en la tarjeta el mismo conteo que el detalle</td>
+      <td>Corregido en el Sprint 3 (pozzo-mobile#36)</td>
     </tr>
     <tr>
       <td>11</td>
@@ -5820,6 +6090,7 @@ La inspección del equipo encontró nueve problemas y las tres entrevistas de va
       <td>1</td>
       <td>Inspección</td>
       <td>Indicar los nueve dígitos esperados y validar la longitud antes de habilitar «Enviar código»</td>
+      <td>Corregido en el Sprint 3 (pozzo-mobile#36)</td>
     </tr>
     <tr>
       <td>12</td>
@@ -5829,6 +6100,7 @@ La inspección del equipo encontró nueve problemas y las tres entrevistas de va
       <td>1</td>
       <td>Inspección</td>
       <td>Etiquetar el conmutador de tema igual que el de idioma, o añadirle una etiqueta accesible</td>
+      <td>Corregido en el Sprint 3 (pozzo-landing-page#13)</td>
     </tr>
     <tr>
       <td>13</td>
@@ -5838,13 +6110,14 @@ La inspección del equipo encontró nueve problemas y las tres entrevistas de va
       <td>1</td>
       <td>Entrevista</td>
       <td>Proponer por defecto el número de celular de la cuenta como destino de los aportes, y dejar cambiarlo</td>
+      <td>Corregido en el Sprint 3 (pozzo-mobile#36)</td>
     </tr>
   </tbody>
 </table>
 
-Cuatro de los trece problemas son de severidad mayor y los cuatro están en el recorrido del dinero: las dos decisiones de la pantalla de revisión, que no se pueden deshacer y cuya acción de aprobar pesa más que la de rechazar; la posibilidad de reescribir a mano lo que la aplicación leyó del comprobante; y el error que devolvió el primer intento de registrar la entrega del pozo. Los cuatro entran al Sprint Backlog del Sprint 3, porque son los puntos donde una persona podría equivocarse con consecuencias sobre el dinero del grupo. Los nueve restantes, de severidad menor y cosmética, se atienden junto a las historias del bounded context al que pertenecen.
+Cuatro de los trece problemas son de severidad mayor y los cuatro están en el recorrido del dinero: las dos decisiones de la pantalla de revisión, que no se pueden deshacer y cuya acción de aprobar pesa más que la de rechazar; la posibilidad de reescribir a mano lo que la aplicación leyó del comprobante; y el error que devolvió el primer intento de registrar la entrega del pozo. Los cuatro entraron al Sprint Backlog del Sprint 3, porque son los puntos donde una persona podría equivocarse con consecuencias sobre el dinero del grupo, y los cuatro quedaron corregidos. Al 27 de noviembre, doce de los trece problemas están corregidos; sigue pendiente la espera al iniciar la junta. Las correcciones no se volvieron a probar con usuarios: su verificación queda para la siguiente ronda de entrevistas.
 
-Las entrevistas confirmaron además tres decisiones del Capítulo III. El lenguaje de la interfaz usa los términos del Ubiquitous Language: preguntado por si aporte, pozo, turno y fecha de corte significan en la aplicación lo mismo que en su junta, el entrevistado del primer segmento respondió que son los términos que el grupo ya usa. El aviso de que Pozzo no recibe ni retiene el dinero se entendió: las tres personas respondieron sin dudar que el dinero va a la cuenta de quien cobra el turno. Y las veinticuatro tareas de las tres sesiones se completaron, veintitrés de ellas sin ayuda del entrevistador.
+Las entrevistas respaldan además dos decisiones del Capítulo III. El lenguaje de la interfaz usa los términos del Ubiquitous Language: preguntado por si aporte, pozo, turno y fecha de corte significan en la aplicación lo mismo que en su junta, el entrevistado del primer segmento respondió que son los términos que el grupo ya usa. El aviso de que Pozzo no recibe ni retiene el dinero se entendió en la sesión donde la pregunta llegó a la participante: Elizabeth respondió sin dudar que el dinero queda en la cuenta del destinatario. En la sesión de Mariana la respuesta la dio el entrevistador, de modo que esa decisión queda respaldada por una sola respuesta.
 
 Un punto quedó dividido y no se recoge como problema porque las dos reacciones fueron legítimas: el ingreso sin contraseña. Una participante lo consideró más seguro que una contraseña, porque el código llega solo a su celular; otra esperaba un PIN o una verificación en dos pasos. La diferencia sugiere que la pantalla de ingreso no explica que el código SMS ya cumple la función de segundo factor.
 
