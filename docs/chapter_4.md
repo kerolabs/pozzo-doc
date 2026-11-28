@@ -54,7 +54,7 @@ El equipo trabaja con las herramientas de la Tabla 135, agrupadas por la activid
       <td><a href="https://www.figma.com/design/8KoGtoEQuWzHgtOih3hTgF/">figma.com</a></td>
     </tr>
     <tr>
-      <td rowspan="6">Software Development</td>
+      <td rowspan="7">Software Development</td>
       <td>Git</td>
       <td>Control de versiones local de todos los repositorios.</td>
       <td><a href="https://git-scm.com/downloads">git-scm.com/downloads</a></td>
@@ -63,6 +63,11 @@ El equipo trabaja con las herramientas de la Tabla 135, agrupadas por la activid
       <td>Android Studio</td>
       <td>Desarrollo de la aplicación móvil en Kotlin con Jetpack Compose, emulador de pruebas y generación del APK firmado.</td>
       <td><a href="https://developer.android.com/studio">developer.android.com/studio</a></td>
+    </tr>
+    <tr>
+      <td>Flutter SDK</td>
+      <td>Desarrollo de la versión multiplataforma en Dart, con la versión 3.47.7 que fija la integración continua; se prueba en el mismo emulador de Android Studio.</td>
+      <td><a href="https://docs.flutter.dev/get-started">docs.flutter.dev/get-started</a></td>
     </tr>
     <tr>
       <td>IntelliJ IDEA</td>
@@ -186,6 +191,11 @@ El código de Pozzo se versiona con Git y se aloja en GitHub, en la organizació
       <td>Aplicación Android en Kotlin con Jetpack Compose.</td>
     </tr>
     <tr>
+      <td>Mobile Application (multiplataforma)</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter">kerolabs/pozzo-mobile-flutter</a></td>
+      <td>Versión multiplataforma de la aplicación en Flutter.</td>
+    </tr>
+    <tr>
       <td>Páginas públicas de enlaces</td>
       <td><a href="https://github.com/kerolabs/kerolabs.github.io">kerolabs/kerolabs.github.io</a></td>
       <td>Páginas que abren los enlaces de invitación a una junta y de historial compartido.</td>
@@ -276,6 +286,11 @@ Todo el código de Pozzo se escribe en inglés: nombres de clases, funciones, va
   </thead>
   <tbody>
     <tr>
+      <td>Dart (aplicación en Flutter)</td>
+      <td>Effective Dart [@dart2026effective]</td>
+      <td>Clases y widgets en UpperCamelCase; funciones, variables y constantes en lowerCamelCase; archivos en snake_case. <code>lib/core</code> guarda lo que comparten las funcionalidades y cada bounded context tiene su carpeta en <code>lib/features</code> con las capas <code>domain</code>, <code>application</code>, <code>infrastructure</code> y <code>presentation</code>. Las pantallas terminan en <code>Page</code>, sus view models en <code>ViewModel</code> y los casos de uso en <code>UseCase</code>.</td>
+    </tr>
+    <tr>
       <td>Kotlin (aplicación móvil)</td>
       <td>Kotlin Coding Conventions [@kotlin2026conventions] y Android Kotlin Style Guide [@android2026kotlinstyle]</td>
       <td>Clases y composables en PascalCase; funciones y propiedades en camelCase; constantes en UPPER_SNAKE_CASE. Un paquete por bounded context dentro de <code>features</code>, con las capas <code>domain</code>, <code>application</code>, <code>infrastructure</code> y <code>presentation</code>. Las pantallas terminan en <code>Screen</code>, sus view models en <code>ViewModel</code> y los casos de uso en <code>UseCase</code>.</td>
@@ -331,6 +346,8 @@ El estado de los despliegues, los recursos de la instancia y el log en vivo de l
 **Base de datos y almacenamiento.** PostgreSQL corre en Supabase, con un esquema por bounded context, y los servicios se conectan por el session pooler. Supabase Storage guarda las fotos de perfil en un bucket público y las imágenes de los comprobantes en uno privado, que solo se leen con enlaces firmados que vencen a los quince minutos.
 
 **Mobile Application.** La aplicación tiene dos variantes. `cloud`, la predeterminada, apunta a los servicios desplegados; `local` apunta a los servicios corriendo en el computador del integrante y se instala aparte, para que las dos convivan en el mismo celular. El APK de entrega se genera en Android Studio con la variante `cloudRelease`, firmado con la llave de la aplicación, que se guarda fuera del repositorio. El proyecto de Firebase `kerolabs-pozzo` provee las notificaciones push y, para la entrega final, la distribución de la aplicación a quienes la prueban mediante Firebase App Distribution.
+
+**Mobile Application (multiplataforma).** La versión en Flutter apunta a los servicios desplegados. Su APK se genera con `flutter build apk --release`, firmado con la misma llave que la aplicación en Kotlin; la ruta del almacén de llaves y sus claves van en `android/key.properties`, que no se versiona. Se distribuye con Firebase App Distribution como una segunda aplicación del proyecto `kerolabs-pozzo`, con el paquete `pe.kerolabs.pozzo.flutter`.
 
 El diagrama de despliegue del C4 Model resume dónde corre cada contenedor de la solución (ver Figura 142):
 

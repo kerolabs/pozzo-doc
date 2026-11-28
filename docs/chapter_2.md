@@ -83,7 +83,7 @@ La Tabla 9 presenta el Competitive Analysis Landscape de Pozzo y sus competidore
     </tr>
     <tr>
       <td><b>Canales de distribución</b></td>
-      <td>Aplicación móvil nativa (Android/iOS), version multiplataforma (PWA) y enlaces por WhatsApp.</td>
+      <td>Aplicación móvil nativa para Android, versión multiplataforma en Flutter y enlaces por WhatsApp.</td>
       <td>Google Play Store y Apple App Store.</td>
       <td>Sitio web oficial (moneypool.mx) y app en Google Play / App Store.</td>
       <td>Sitio web oficial (splitwise.com) y app en Google Play / App Store.</td>
@@ -232,7 +232,7 @@ Para que una junta adopte la solución, todo el grupo debe poder utilizarla sin 
 
 * Permitir el ingreso mediante un enlace de invitación distribuido por WhatsApp, facilitando que los participantes consulten el calendario en pocos segundos.
 * Diseñar un flujo de registro mínimo que requiera únicamente nombre y número de celular, priorizando la facilidad de uso sobre la carga de datos.
-* Disponer de una versión multiplataforma (PWA) junto a la app móvil, permitiendo consultar turnos y subir vouchers sin exigir una descarga obligatoria a quienes tengan limitaciones de almacenamiento.
+* Disponer de una versión multiplataforma en Flutter junto a la aplicación nativa para Android, de modo que la junta no dependa del sistema operativo del celular de cada integrante.
 * Presentar una interfaz gráfica limpia y visual que permita entender de un vistazo el avance de la junta, accesible para usuarios con poca experiencia digital.
 
 #### Estrategia 3: Cobranza despersonalizada y transparencia de recaudación
@@ -2919,7 +2919,7 @@ Las Technical Stories describen los servicios RESTful de desarrollo propio que s
 
 Las Spike Stories cubren la investigación necesaria antes de implementar las historias con mayor incertidumbre técnica. La primera corresponde al feature de aprendizaje autónomo del proyecto: la lectura automática de comprobantes, que ninguna herramienta del curso resuelve y que sostiene la hipótesis principal de Pozzo.
 
-**Contexto común.** La solución de Pozzo se compone de una aplicación móvil nativa para Android, una versión multiplataforma, un backend de servicios RESTful de desarrollo propio con enfoque Domain-Driven Design y un landing page estático. Ninguno de los tres spikes tiene precedente en el curso: la lectura de texto en imágenes, el envío de notificaciones con la aplicación cerrada y la apertura de la aplicación desde un enlace externo dependen de bibliotecas y servicios de terceros cuya selección debe justificarse y documentarse.
+**Contexto común.** La solución de Pozzo se compone de una aplicación móvil nativa para Android, una versión multiplataforma en Flutter, un backend de servicios RESTful de desarrollo propio con enfoque Domain-Driven Design y un landing page estático. Ninguno de los tres spikes tiene precedente en el curso: la lectura de texto en imágenes, el envío de notificaciones con la aplicación cerrada y la apertura de la aplicación desde un enlace externo dependen de bibliotecas y servicios de terceros cuya selección debe justificarse y documentarse.
 
 **Definition of Done común a los tres spikes.** El prototipo queda registrado en una rama del repositorio; el informe de hallazgos se comparte y revisa en una reunión del equipo o sesión de refinamiento del backlog; los hallazgos se usan para crear o refinar las historias de implementación; y el spike está limitado a entre 8 y 16 horas y se completa dentro del sprint en que se planifica (ver Tablas 77 a 79).
 
