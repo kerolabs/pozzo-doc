@@ -5577,7 +5577,7 @@ La Tabla 174 relaciona cada historia con sus tareas, su responsable y su estado.
       <td></td>
       <td>T93</td>
       <td>Release y despliegue</td>
-      <td>Llevar <code>develop</code> a <code>main</code> y desplegar en Oracle Cloud las versiones <code>v0.2.3</code> a <code>v0.2.6</code> de los servicios (pozzo-backend#68, #70, #72 y #74) y las versiones <code>v0.2.1</code> y <code>v0.3.0</code> de la aplicación (pozzo-mobile#33 y #38). [[PENDIENTE: release de US27 y de las pruebas (pozzo-backend#76, pozzo-mobile#41)]]</td>
+      <td>Llevar <code>develop</code> a <code>main</code> y desplegar en Oracle Cloud las versiones <code>v0.2.3</code> a <code>v0.2.7</code> de los servicios (pozzo-backend#68, #70, #72, #74 y #76) y las versiones <code>v0.2.1</code>, <code>v0.3.0</code> y <code>v0.3.1</code> de la aplicación (pozzo-mobile#33, #38 y #41).</td>
       <td>Sin estimar</td>
       <td>Camargo Briceño, Joseph Julius; Flores Pinchi, Jose Fernando</td>
       <td>In Progress</td>
@@ -5977,7 +5977,7 @@ En este Sprint se documentaron con OpenAPI tres endpoints nuevos, con lo que los
 
 #### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
-El despliegue no cambió de infraestructura: los servicios siguen en la instancia de Oracle Cloud, y el workflow `Deploy` los publica en cada push a `main`. En este Sprint llegaron a producción las versiones `v0.2.3` (historial compartido por junta), `v0.2.4` (planes de la junta), `v0.2.5` (volver a revisar y comprobantes corregidos a mano) y `v0.2.6` (desde cuándo espera un aporte en revisión). La aplicación en Kotlin quedó marcada como `v0.2.1` y `v0.3.0`, y el landing page y las páginas públicas se publicaron en GitHub Pages con sus correcciones. [[PENDIENTE: versión de los servicios y de la aplicación con US27 y las pruebas (pozzo-backend#76, pozzo-mobile#41)]] [[PENDIENTE: distribución de la aplicación en Flutter]]
+El despliegue no cambió de infraestructura: los servicios siguen en la instancia de Oracle Cloud, y el workflow `Deploy` los publica en cada push a `main`. En este Sprint llegaron a producción las versiones `v0.2.3` (historial compartido por junta), `v0.2.4` (planes de la junta), `v0.2.5` (volver a revisar y comprobantes corregidos a mano) y `v0.2.6` (desde cuándo espera un aporte en revisión) y `v0.2.7` (efectivo con un monto distinto confirmado, US27). La aplicación en Kotlin quedó marcada como `v0.2.1`, `v0.3.0` y `v0.3.1`, esta última con el monto distinto de US27 y las pruebas unitarias de sus flujos principales, y el landing page y las páginas públicas se publicaron en GitHub Pages con sus correcciones. [[PENDIENTE: distribución de la aplicación en Flutter]]
 
 #### 4.2.3.9. Team Collaboration Insights during Sprint
 
