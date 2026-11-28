@@ -342,7 +342,9 @@ El diagrama de despliegue del C4 Model resume dónde corre cada contenedor de la
 
 #### 4.2.1.1. Sprint Planning 1
 
-El Sprint 1 cubre la entrega TB1. Reúne las historias que se implementaron en él: las del landing page, de la creación de la junta, de las invitaciones, de los turnos y del estado del pozo, junto con las del acceso con el código SMS, el registro y la validación de aportes, los recordatorios y avisos, y el historial de cumplimiento, además de las Spike Stories de lectura de comprobantes y de notificaciones push. La reunión de Sprint Planning se realizó el 1 de octubre de 2026 por Discord con los cinco integrantes: el equipo acordó el Sprint Goal, redactado con la plantilla de Scrum.org que recomienda el enunciado, y repartió el liderazgo de cada aspecto del Sprint. La Tabla 139 resume la planificación.
+El Sprint 1 cubre la entrega TB1. Al cierre de la AV1, el 18 de septiembre de 2026, el Product Backlog se repartió en cuatro sprints de 55, 67, 47 y 30 Story Points, y el Sprint 1 recibió las historias del landing page, de la creación de la junta, de las invitaciones, de los turnos y del estado del pozo, junto con la Spike Story de lectura de comprobantes. La reunión de Sprint Planning se realizó el 1 de octubre de 2026 por Discord con los cinco integrantes: el equipo confirmó ese alcance de 55 Story Points, acordó el Sprint Goal, redactado con la plantilla de Scrum.org que recomienda el enunciado, y repartió el liderazgo de cada aspecto del Sprint. La Tabla 139 resume la planificación y separa el alcance comprometido del completado.
+
+Durante el Sprint se incorporaron 24 historias que el reparto original asignaba a los Sprints 2, 3 y 4, con 86 Story Points: el acceso con el código SMS, el registro y la validación de aportes, los recordatorios y avisos, el historial de cumplimiento, la cobertura de un aporte y la Spike Story de notificaciones push. Se implementaron junto con el flujo principal de la junta, y al cierre del Sprint estaban desplegados y conectados a la aplicación. Por eso el Sprint 1 terminó con 141 Story Points completados frente a los 55 comprometidos, y el Product Backlog del Capítulo II registra cada historia en el Sprint en que se completó. La Tabla 140 lista las historias incorporadas y el Sprint al que estaban asignadas.
 
 <table>
   <caption>Resumen del Sprint Planning 1</caption>
@@ -392,22 +394,187 @@ El Sprint 1 cubre la entrega TB1. Reúne las historias que se implementaron en �
     </tr>
     <tr>
       <td>Sprint 1 Goal</td>
-      <td><b>Our focus is on</b> que la cabeza de junta cree su junta en Pozzo, invite a los integrantes con un código o un enlace, asigne los turnos e inicie la junta, y que todos vean el mismo estado del pozo, junto con un landing page que explique Pozzo a quien no lo conoce. <b>We believe it delivers</b> un registro único y compartido de quién está en la junta y cuándo cobra cada uno <b>to</b> las cabezas de junta y los participantes. <b>This will be confirmed when</b> una cabeza de junta cree una junta desde la aplicación, al menos tres integrantes se unan con la invitación y todos vean el mismo calendario de turnos y el mismo estado del pozo.</td>
+      <td><b>Nuestro enfoque está en</b> que la cabeza de junta cree su junta en Pozzo, invite a los integrantes con un código o un enlace, asigne los turnos e inicie la junta, y que todos vean el mismo estado del pozo, junto con un landing page que explique Pozzo a quien no lo conoce. <b>Creemos que esto entrega</b> un registro único y compartido de quién está en la junta y cuándo cobra cada uno <b>a</b> las cabezas de junta y los participantes. <b>Lo confirmaremos cuando</b> una cabeza de junta cree una junta desde la aplicación, al menos tres integrantes se unan con la invitación y todos vean el mismo calendario de turnos y el mismo estado del pozo.</td>
     </tr>
     <tr>
       <td>Sprint 1 Velocity</td>
-      <td>141 Story Points, los de las historias completadas en el Sprint 1.</td>
+      <td>Comprometidos: 55 Story Points, la capacidad que el equipo asignó al Sprint 1 al repartir el backlog y confirmó en la reunión. Completados: 141 Story Points, los 55 comprometidos y 86 de historias incorporadas durante el Sprint.</td>
     </tr>
     <tr>
       <td>Sum of Story Points</td>
-      <td>141 Story Points: 34 User Stories, 6 Technical Stories y las Spike Stories SP01 y SP02.</td>
+      <td>Comprometidos: 55 Story Points en 14 User Stories, las Technical Stories TS02 y TS03 y la Spike Story SP01. Completados: 141 Story Points en 34 User Stories, 6 Technical Stories y las Spike Stories SP01 y SP02.</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <caption>Historias incorporadas durante el Sprint 1</caption>
+  <colgroup><col width="14%"><col width="56%"><col width="14%"><col width="16%"></colgroup>
+  <thead>
+    <tr>
+      <th>Id</th>
+      <th>Historia</th>
+      <th align="center">Story Points</th>
+      <th align="center">Sprint asignado en la AV1</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>US01</td>
+      <td>Ingresar con el número de celular</td>
+      <td align="center">2</td>
+      <td align="center">Sprint 2</td>
+    </tr>
+    <tr>
+      <td>US02</td>
+      <td>Verificar el código SMS</td>
+      <td align="center">2</td>
+      <td align="center">Sprint 2</td>
+    </tr>
+    <tr>
+      <td>US03</td>
+      <td>Completar el registro</td>
+      <td align="center">2</td>
+      <td align="center">Sprint 2</td>
+    </tr>
+    <tr>
+      <td>US04</td>
+      <td>Mantener la sesión en el dispositivo</td>
+      <td align="center">2</td>
+      <td align="center">Sprint 2</td>
+    </tr>
+    <tr>
+      <td>US05</td>
+      <td>Administrar mi perfil</td>
+      <td align="center">3</td>
+      <td align="center">Sprint 3</td>
+    </tr>
+    <tr>
+      <td>US06</td>
+      <td>Elegir el tema visual</td>
+      <td align="center">1</td>
+      <td align="center">Sprint 4</td>
+    </tr>
+    <tr>
+      <td>US09</td>
+      <td>Consultar y ajustar las reglas de la junta</td>
+      <td align="center">2</td>
+      <td align="center">Sprint 3</td>
+    </tr>
+    <tr>
+      <td>US23</td>
+      <td>Registrar mi aporte con el comprobante</td>
+      <td align="center">5</td>
+      <td align="center">Sprint 2</td>
+    </tr>
+    <tr>
+      <td>US24</td>
+      <td>Revisar los datos leídos del comprobante</td>
+      <td align="center">5</td>
+      <td align="center">Sprint 2</td>
+    </tr>
+    <tr>
+      <td>US25</td>
+      <td>Validación automática del aporte</td>
+      <td align="center">8</td>
+      <td align="center">Sprint 2</td>
+    </tr>
+    <tr>
+      <td>US26</td>
+      <td>Revisar un aporte con inconsistencia</td>
+      <td align="center">3</td>
+      <td align="center">Sprint 2</td>
+    </tr>
+    <tr>
+      <td>US30</td>
+      <td>Saber si mi pozo estará completo</td>
+      <td align="center">2</td>
+      <td align="center">Sprint 2</td>
+    </tr>
+    <tr>
+      <td>US31</td>
+      <td>Consultar la junta sin conexión</td>
+      <td align="center">5</td>
+      <td align="center">Sprint 3</td>
+    </tr>
+    <tr>
+      <td>US34</td>
+      <td>Configurar los recordatorios de la junta</td>
+      <td align="center">2</td>
+      <td align="center">Sprint 3</td>
+    </tr>
+    <tr>
+      <td>US35</td>
+      <td>Recibir avisos de los hechos de la junta</td>
+      <td align="center">3</td>
+      <td align="center">Sprint 3</td>
+    </tr>
+    <tr>
+      <td>US37</td>
+      <td>Registrar la cobertura de un aporte</td>
+      <td align="center">3</td>
+      <td align="center">Sprint 4</td>
+    </tr>
+    <tr>
+      <td>US40</td>
+      <td>Consultar mi historial de cumplimiento</td>
+      <td align="center">3</td>
+      <td align="center">Sprint 3</td>
+    </tr>
+    <tr>
+      <td>US41</td>
+      <td>Compartir mi historial</td>
+      <td align="center">2</td>
+      <td align="center">Sprint 4</td>
+    </tr>
+    <tr>
+      <td>US42</td>
+      <td>Ver el historial de quien se une a mi junta</td>
+      <td align="center">2</td>
+      <td align="center">Sprint 3</td>
+    </tr>
+    <tr>
+      <td>TS01</td>
+      <td>Servicio de autenticación por SMS</td>
+      <td align="center">5</td>
+      <td align="center">Sprint 2</td>
+    </tr>
+    <tr>
+      <td>TS05</td>
+      <td>Servicio de aportes y comprobantes</td>
+      <td align="center">8</td>
+      <td align="center">Sprint 2</td>
+    </tr>
+    <tr>
+      <td>TS07</td>
+      <td>Servicio de recordatorios y notificaciones</td>
+      <td align="center">8</td>
+      <td align="center">Sprint 3</td>
+    </tr>
+    <tr>
+      <td>TS08</td>
+      <td>Servicio de historial de cumplimiento</td>
+      <td align="center">3</td>
+      <td align="center">Sprint 3</td>
+    </tr>
+    <tr>
+      <td>SP02</td>
+      <td>Investigar las notificaciones push y la programación de recordatorios</td>
+      <td align="center">5</td>
+      <td align="center">Sprint 2</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td><b>Total incorporado</b></td>
+      <td align="center"><b>86</b></td>
+      <td></td>
     </tr>
   </tbody>
 </table>
 
 #### 4.2.1.2. Aspect Leaders and Collaborators
 
-Los aspectos del Sprint 1 son los productos que entrega la TB1 y el informe que los documenta: el landing page, el diseño de la interfaz del Capítulo III, la aplicación móvil, los servicios RESTful con su despliegue, y el informe con su formato APA. Cada aspecto tiene un líder, que responde por su avance y su calidad, y colaboradores que trabajan en él. La matriz se acordó en la reunión de Sprint Planning (ver Tabla 140).
+Los aspectos del Sprint 1 son los productos que entrega la TB1 y el informe que los documenta: el landing page, el diseño de la interfaz del Capítulo III, la aplicación móvil, los servicios RESTful con su despliegue, y el informe con su formato APA. Cada aspecto tiene un líder, que responde por su avance y su calidad, y colaboradores que trabajan en él. La matriz se acordó en la reunión de Sprint Planning (ver Tabla 141).
 
 <table>
   <caption>Leadership-and-Collaboration Matrix del Sprint 1</caption>
@@ -478,7 +645,7 @@ El objetivo del Sprint 1 es que una cabeza de junta pueda crear su junta, invita
 
 ![Tablero del Product Backlog con la lista del Sprint 1 en Trello](images/closing/product_backlog_trello.png){width=90%}
 
-La Tabla 141 relaciona cada historia del Sprint con las tareas en que se descompuso, su responsable y su estado. Las tareas se obtuvieron de los commits y pull requests de cada repositorio. El equipo no estimó horas por tarea; su estimación está en los Story Points de cada historia.
+La Tabla 142 relaciona cada historia del Sprint con las tareas en que se descompuso, su responsable y su estado. Las tareas se obtuvieron de los commits y pull requests de cada repositorio. El equipo no estimó horas por tarea; su estimación está en los Story Points de cada historia.
 
 <table>
   <caption>Sprint Backlog del Sprint 1</caption>
@@ -1003,7 +1170,7 @@ La Tabla 141 relaciona cada historia del Sprint con las tareas en que se descomp
 
 En el Sprint 1 se implementaron los cuatro productos de la entrega: el landing page, las páginas públicas que abren los enlaces de invitación y de historial compartido, los servicios RESTful y la aplicación móvil. El landing page quedó publicado en GitHub Pages; los servicios RESTful, con sus cinco bounded contexts, quedaron desplegados en Oracle Cloud con su documentación OpenAPI; y la aplicación móvil cubre las historias del Sprint. Las tablas siguientes relacionan, por repositorio, los commits de implementación integrados en `develop`. Los commits de pruebas se presentan en la sección de Testing Suite Evidence.
 
-**Landing Page.** La Tabla 142 lista los 14 commits de `kerolabs/pozzo-landing-page`.
+**Landing Page.** La Tabla 143 lista los 14 commits de `kerolabs/pozzo-landing-page`.
 
 <table>
   <caption>Commits de implementación de pozzo-landing-page</caption>
@@ -1134,7 +1301,7 @@ En el Sprint 1 se implementaron los cuatro productos de la entrega: el landing p
   </tbody>
 </table>
 
-**Páginas públicas de los enlaces.** La Tabla 143 lista los 9 commits de `kerolabs/kerolabs.github.io`.
+**Páginas públicas de los enlaces.** La Tabla 144 lista los 9 commits de `kerolabs/kerolabs.github.io`.
 
 <table>
   <caption>Commits de implementación de kerolabs.github.io</caption>
@@ -1225,7 +1392,7 @@ En el Sprint 1 se implementaron los cuatro productos de la entrega: el landing p
   </tbody>
 </table>
 
-**Servicios RESTful.** La Tabla 144 lista los 98 commits de `kerolabs/pozzo-backend`.
+**Servicios RESTful.** La Tabla 145 lista los 98 commits de `kerolabs/pozzo-backend`.
 
 <table>
   <caption>Commits de implementación de pozzo-backend</caption>
@@ -2028,7 +2195,7 @@ En el Sprint 1 se implementaron los cuatro productos de la entrega: el landing p
   </tbody>
 </table>
 
-**Aplicación móvil.** La Tabla 145 lista los 41 commits de `kerolabs/pozzo-mobile`.
+**Aplicación móvil.** La Tabla 146 lista los 41 commits de `kerolabs/pozzo-mobile`.
 
 <table>
   <caption>Commits de implementación de pozzo-mobile</caption>
@@ -2385,7 +2552,7 @@ Las pruebas están en el repositorio de los servicios, en la carpeta `src/test`:
 
 La aplicación móvil, en cambio, solo tiene por ahora pruebas unitarias del lector de comprobantes. Es la carencia más común en el desarrollo Android: un estudio sobre 2965 aplicaciones Android de código abierto y una encuesta a sus desarrolladores encontró poca adopción de pruebas automatizadas, pocas herramientas en uso y baja cobertura de código y de API [@mahmud2025androidtesting]. Ampliar las pruebas de la aplicación queda para el siguiente Sprint.
 
-**Unit Tests.** Prueban las reglas del dominio sin Spring ni base de datos: los aggregates, los value objects y los domain services de los cinco bounded contexts. La Tabla 146 indica la clase y los comportamientos que verifica cada clase de prueba.
+**Unit Tests.** Prueban las reglas del dominio sin Spring ni base de datos: los aggregates, los value objects y los domain services de los cinco bounded contexts. La Tabla 147 indica la clase y los comportamientos que verifica cada clase de prueba.
 
 <table>
   <caption>Pruebas unitarias del dominio</caption>
@@ -2471,7 +2638,7 @@ La aplicación móvil, en cambio, solo tiene por ahora pruebas unitarias del lec
   </tbody>
 </table>
 
-**Integration Tests.** Prueban que las capas y los bounded contexts funcionen juntos: la seguridad, los controllers, la persistencia en PostgreSQL y los eventos que llevan un aporte de Contributions a Compliance History y a Notifications después de confirmar la transacción. La Tabla 147 los detalla.
+**Integration Tests.** Prueban que las capas y los bounded contexts funcionen juntos: la seguridad, los controllers, la persistencia en PostgreSQL y los eventos que llevan un aporte de Contributions a Compliance History y a Notifications después de confirmar la transacción. La Tabla 148 los detalla.
 
 <table>
   <caption>Pruebas de integración del API REST</caption>
@@ -2507,7 +2674,7 @@ La aplicación móvil, en cambio, solo tiene por ahora pruebas unitarias del lec
   </tbody>
 </table>
 
-**Acceptance Tests.** Siguen el enfoque BDD: cada Technical Story tiene un archivo `.feature` en `src/test/resources/features`, con su identificador en el nombre, y sus escenarios repiten los criterios de aceptación de la historia en Gherkin, en inglés, como lo fija la guía de estilo. Los archivos Steps están en Java, en el paquete `pe.kerolabs.pozzo.acceptance`: una clase por grupo de historias y `CommonSteps` con los pasos que comparten, como crear la cuenta de un integrante o comprobar el código de la respuesta. La Tabla 148 relaciona cada archivo con su Technical Story y su clase de Steps.
+**Acceptance Tests.** Siguen el enfoque BDD: cada Technical Story tiene un archivo `.feature` en `src/test/resources/features`, con su identificador en el nombre, y sus escenarios repiten los criterios de aceptación de la historia en Gherkin, en inglés, como lo fija la guía de estilo. Los archivos Steps están en Java, en el paquete `pe.kerolabs.pozzo.acceptance`: una clase por grupo de historias y `CommonSteps` con los pasos que comparten, como crear la cuenta de un integrante o comprobar el código de la respuesta. La Tabla 149 relaciona cada archivo con su Technical Story y su clase de Steps.
 
 <table>
   <caption>Archivos .feature de las pruebas de aceptación</caption>
@@ -2996,7 +3163,7 @@ La Figura 144 muestra el reporte de Cucumber de una ejecución local, con los 52
 
 ![Ejecución del workflow Tests en GitHub Actions](images/chapter_4/tests_workflow_run.png){width=90%}
 
-La Tabla 149 relaciona los commits de los avances en Testing de este Sprint.
+La Tabla 150 relaciona los commits de los avances en Testing de este Sprint.
 
 <table>
   <caption>Commits de las pruebas de los servicios RESTful</caption>
@@ -3099,7 +3266,7 @@ La documentación está desplegada junto con los servicios: Swagger UI en <https
 
 ![Swagger UI de los servicios RESTful desplegados](images/chapter_4/swagger_overview.png){width=85%}
 
-Las rutas parten de `https://api-kerolabs.duckdns.org/api/v1` y todas requieren el token Bearer, salvo las marcadas como públicas. Las Tablas 150 a 154 presentan los endpoints de cada bounded context: el verbo HTTP, la sintaxis de la llamada, la acción con su enlace a la documentación desplegada, los parámetros y la respuesta exitosa. Los errores de cada operación están en la documentación desplegada.
+Las rutas parten de `https://api-kerolabs.duckdns.org/api/v1` y todas requieren el token Bearer, salvo las marcadas como públicas. Las Tablas 151 a 155 presentan los endpoints de cada bounded context: el verbo HTTP, la sintaxis de la llamada, la acción con su enlace a la documentación desplegada, los parámetros y la respuesta exitosa. Los errores de cada operación están en la documentación desplegada.
 
 <table>
   <caption>Endpoints documentados de Identity &amp; Access</caption>
@@ -3559,7 +3726,7 @@ Las rutas parten de `https://api-kerolabs.duckdns.org/api/v1` y todas requieren 
   </tbody>
 </table>
 
-La Tabla 155 muestra un ejemplo de respuesta de los recursos principales, tomado de la junta de muestra con la que se probó la documentación y reducido a los campos que explican cada recurso. La documentación desplegada tiene el esquema completo de cada uno.
+La Tabla 156 muestra un ejemplo de respuesta de los recursos principales, tomado de la junta de muestra con la que se probó la documentación y reducido a los campos que explican cada recurso. La documentación desplegada tiene el esquema completo de cada uno.
 
 <table>
   <caption>Ejemplos de respuesta de los recursos principales</caption>
@@ -3668,7 +3835,7 @@ Con los tres aportes, el estado del pozo muestra S/ 600 reunidos de S/ 800, que 
 
 ![Estado del pozo desde Swagger UI](images/chapter_4/swagger_period_status.png){width=80%}
 
-La documentación se escribió junto con cada controller, en el mismo commit que agrega sus endpoints, de modo que ningún endpoint quedó sin documentar en el historial. La Tabla 156 relaciona los commits de los servicios RESTful que agregaron o cambiaron la documentación OpenAPI en este Sprint.
+La documentación se escribió junto con cada controller, en el mismo commit que agrega sus endpoints, de modo que ningún endpoint quedó sin documentar en el historial. La Tabla 157 relaciona los commits de los servicios RESTful que agregaron o cambiaron la documentación OpenAPI en este Sprint.
 
 <table>
   <caption>Commits de la documentación de los servicios RESTful</caption>
@@ -3817,7 +3984,7 @@ En el Sprint 1 se desplegaron los cuatro productos digitales. Cada uno se public
 
 #### 4.2.1.9. Team Collaboration Insights during Sprint
 
-La implementación se organizó con GitFlow en cada repositorio: cada cambio se trabajó en una rama `feature/*`, `fix/*`, `docs/*` o `ci/*`, entró a `develop` por pull request con el check `commit-policy` y llegó a `main` en un pull request de integración. La Tabla 157 muestra los commits de cada integrante por repositorio durante el Sprint, y las Figuras 157 a 159 la pestaña Insights de los tres repositorios de código.
+La implementación se organizó con GitFlow en cada repositorio: cada cambio se trabajó en una rama `feature/*`, `fix/*`, `docs/*` o `ci/*`, entró a `develop` por pull request con el check `commit-policy` y llegó a `main` en un pull request de integración. La Tabla 158 muestra los commits de cada integrante por repositorio durante el Sprint, y las Figuras 157 a 159 la pestaña Insights de los tres repositorios de código.
 
 <table>
   <caption>Commits de cada integrante por repositorio en el Sprint 1</caption>
@@ -3892,7 +4059,7 @@ El enunciado pide que todos participen en la implementación de cada producto, y
 
 #### 4.2.2.1. Sprint Planning 2
 
-El Sprint 2 cubre la entrega AV2. Reúne las historias que permiten que una junta complete su ciclo aunque cambie en el camino: la subasta de turnos, la deserción de un integrante y su reemplazo, el integrante sin la aplicación que luego se registra, la entrega del pozo con su comprobante, el cierre del ciclo y la apertura de uno nuevo, el aporte en efectivo, la consulta de aportes y de períodos anteriores, y los recordatorios por atraso. El enunciado pide para esta entrega los servicios RESTful desplegados al 100 % con su documentación, de modo que el Sprint termina el backend y lleva sus funcionalidades a la aplicación. La reunión de Sprint Planning se realizó el 3 de noviembre de 2026 por Discord con los cinco integrantes. La Tabla 158 resume la planificación.
+El Sprint 2 cubre la entrega AV2. Reúne las historias que permiten que una junta complete su ciclo aunque cambie en el camino: la subasta de turnos, la deserción de un integrante y su reemplazo, el integrante sin la aplicación que luego se registra, la entrega del pozo con su comprobante, el cierre del ciclo y la apertura de uno nuevo, el aporte en efectivo, la consulta de aportes y de períodos anteriores, y los recordatorios por atraso. El enunciado pide para esta entrega los servicios RESTful desplegados al 100 % con su documentación, de modo que el Sprint termina el backend y lleva sus funcionalidades a la aplicación. La reunión de Sprint Planning se realizó el 3 de noviembre de 2026 por Discord con los cinco integrantes. La Tabla 159 resume la planificación.
 
 <table>
   <caption>Resumen del Sprint Planning 2</caption>
@@ -3942,22 +4109,22 @@ El Sprint 2 cubre la entrega AV2. Reúne las historias que permiten que una junt
     </tr>
     <tr>
       <td>Sprint 2 Goal</td>
-      <td><b>Our focus is on</b> que una junta complete su ciclo entero en Pozzo aunque cambie en el camino: que sus turnos puedan subastarse, que un integrante que deserta pueda reemplazarse, que quien no tenía la aplicación pueda registrarse sin perder su historial, y que la cabeza entregue el pozo con su comprobante y abra un nuevo ciclo al terminar. <b>We believe it delivers</b> un registro que acompaña a la junta tal como se practica, con subastas, cambios y reemplazos, <b>to</b> las cabezas de junta y los participantes. <b>This will be confirmed when</b> una junta de prueba complete su ciclo desde la aplicación con al menos un turno subastado y una deserción reemplazada, y cada integrante vea en su historial lo que ocurrió.</td>
+      <td><b>Nuestro enfoque está en</b> que una junta complete su ciclo entero en Pozzo aunque cambie en el camino: que sus turnos puedan subastarse, que un integrante que deserta pueda reemplazarse, que quien no tenía la aplicación pueda registrarse sin perder su historial, y que la cabeza entregue el pozo con su comprobante y abra un nuevo ciclo al terminar. <b>Creemos que esto entrega</b> un registro que acompaña a la junta tal como se practica, con subastas, cambios y reemplazos, <b>a</b> las cabezas de junta y los participantes. <b>Lo confirmaremos cuando</b> una junta de prueba complete su ciclo desde la aplicación con al menos un turno subastado y una deserción reemplazada, y cada integrante vea en su historial lo que ocurrió.</td>
     </tr>
     <tr>
       <td>Sprint 2 Velocity</td>
-      <td>58 Story Points planificados, los de las historias de la lista del Sprint 2.</td>
+      <td>Planificados: 58 Story Points, los de las historias de la lista del Sprint 2. Completados: 51 Story Points. US27 (2 Story Points) quedó en curso y SP03 (5 Story Points) no se inició; las dos pasan al Sprint 3.</td>
     </tr>
     <tr>
       <td>Sum of Story Points</td>
-      <td>58 Story Points: 12 User Stories, las Technical Stories TS04 y TS06 y la Spike Story SP03.</td>
+      <td>Planificados: 58 Story Points en 12 User Stories, las Technical Stories TS04 y TS06 y la Spike Story SP03. Completados: 51 Story Points en 11 User Stories y las Technical Stories TS04 y TS06.</td>
     </tr>
   </tbody>
 </table>
 
 #### 4.2.2.2. Aspect Leaders and Collaborators
 
-Los aspectos del Sprint 2 son los productos que entrega la AV2 y el informe que los documenta: los servicios RESTful con su despliegue y su documentación, la aplicación móvil, el landing page y las páginas públicas de los enlaces, los videos de la entrega y el informe con su formato APA. La matriz se acordó en la reunión de Sprint Planning: Camargo lidera los servicios y la aplicación, cuya implementación reparte entre los demás integrantes, y Flores lidera los videos y el informe (ver Tabla 159).
+Los aspectos del Sprint 2 son los productos que entrega la AV2 y el informe que los documenta: los servicios RESTful con su despliegue y su documentación, la aplicación móvil, el landing page y las páginas públicas de los enlaces, los videos de la entrega y el informe con su formato APA. La matriz se acordó en la reunión de Sprint Planning: Camargo lidera los servicios y la aplicación, cuya implementación reparte entre los demás integrantes, y Flores lidera los videos y el informe (ver Tabla 160).
 
 <table>
   <caption>Leadership-and-Collaboration Matrix del Sprint 2</caption>
@@ -4026,9 +4193,9 @@ Los aspectos del Sprint 2 son los productos que entrega la AV2 y el informe que 
 
 El objetivo del Sprint 2 es que una junta complete su ciclo en Pozzo aunque cambie en el camino, con subastas, deserciones, reemplazos e integrantes que se registran después. El Sprint se organiza en la lista "Sprint 2 (AV2) - 58 SP" del tablero de Trello: <https://trello.com/b/fRocSVZA/pozzo-product-backlog>.
 
-La Tabla 160 relaciona cada historia con sus tareas, su responsable y su estado. Como en el Sprint 1, las tareas de los servicios se obtuvieron de sus pull requests y no se estimaron en horas. Dos tareas completan escenarios de historias del Sprint 1 que necesitaban un endpoint nuevo: el intercambio de turnos de US18 y la desactivación de los recordatorios ya programados de US34.
+La Tabla 161 relaciona cada historia con sus tareas, su responsable y su estado. Como en el Sprint 1, las tareas de los servicios se obtuvieron de sus pull requests y no se estimaron en horas. Dos tareas completan escenarios de historias del Sprint 1 que necesitaban un endpoint nuevo: el intercambio de turnos de US18 (T54) y la desactivación de los recordatorios ya programados de US34 (T67). Son trabajo incorporado durante el Sprint y no suman Story Points, porque sus historias ya se contaron en el Sprint 1.
 
-Las tareas de la aplicación se repartieron entre los cinco integrantes, y cada uno llevó la suya a `develop` en un pull request propio de `kerolabs/pozzo-mobile`; el intercambio de turnos en el calendario entró junto con el cierre de la subasta. Al cierre del Sprint quedan dos tareas abiertas. En el registro en efectivo (T61) falta pedir confirmación cuando el monto difiere del esperado: la aplicación propone lo que debe el integrante y los servicios rechazan un monto distinto. La investigación de Android App Links (T78) no se inició.
+Las tareas de la aplicación se repartieron entre los cinco integrantes, y cada uno llevó la suya a `develop` en un pull request propio de `kerolabs/pozzo-mobile`; el intercambio de turnos en el calendario entró junto con el cierre de la subasta. Al cierre del Sprint quedan dos tareas abiertas, y con ellas dos historias sin completar. En el registro en efectivo (T61) falta pedir confirmación cuando el monto difiere del esperado: la aplicación propone lo que debe el integrante y los servicios rechazan un monto distinto, lo que contradice el criterio de aceptación de US27. Por eso US27 se mantiene pendiente hasta que la aplicación y el servicio cumplan juntos ese criterio. La investigación de Android App Links (T78) no se inició, de modo que SP03 tampoco se completó. Las dos historias, con 7 Story Points, pasan al Sprint 3.
 
 <table>
   <caption>Sprint Backlog del Sprint 2</caption>
@@ -4301,7 +4468,7 @@ Las tareas de la aplicación se repartieron entre los cinco integrantes, y cada 
       <td></td>
       <td>T76</td>
       <td>Pruebas que no se ejecutaban</td>
-      <td>Devolver la anotación <code>@Test</code> a cinco pruebas de dominio y quitar imports repetidos que dejó la integración de las ramas (pozzo-backend#57 y #58).</td>
+      <td>Devolver la anotación <code>&#64;Test</code> a cinco pruebas de dominio y quitar imports repetidos que dejó la integración de las ramas (pozzo-backend#57 y #58).</td>
       <td>Sin estimar</td>
       <td>Camargo Briceño, Joseph Julius</td>
       <td>Done</td>
@@ -4333,7 +4500,7 @@ Las tareas de la aplicación se repartieron entre los cinco integrantes, y cada 
 
 En el Sprint 2 se completaron los servicios RESTful: cada historia que necesitaba un endpoint nuevo se implementó en su propia rama, entró a `develop` por pull request con las pruebas en verde y llegó a `main` en dos pull requests de integración, desplegados en Oracle Cloud como la versión `v0.2.0`. Al probar la aplicación contra esos servicios aparecieron tres fallas, que se corrigieron con su prueba y se desplegaron como `v0.2.1` y `v0.2.2`: los enlaces firmados de las imágenes de comprobantes y transferencias no abrían, el estado del período no decía cuánto debía cada integrante después del descuento de una subasta, y los períodos de un ciclo fallaban después de un reemplazo. Se sumaron además la página pública que abre el enlace de un aporte compartido y, en la aplicación móvil, las pantallas de las historias del Sprint.
 
-**Servicios RESTful.** La Tabla 161 lista los 17 commits de `kerolabs/pozzo-backend` del Sprint, con la rama en la que se hicieron.
+**Servicios RESTful.** La Tabla 162 lista los 17 commits de `kerolabs/pozzo-backend` del Sprint, con la rama en la que se hicieron.
 
 <table>
   <caption>Commits de implementación de pozzo-backend en el Sprint 2</caption>
@@ -4442,7 +4609,7 @@ En el Sprint 2 se completaron los servicios RESTful: cada historia que necesitab
       <td>fix/missing-test-annotations</td>
       <td><a href="https://github.com/kerolabs/pozzo-backend/commit/2b16ab1">2b16ab1</a></td>
       <td>test: run the domain tests that lost their annotation</td>
-      <td>Resolving the conflicts between the Sprint 2 branches kept the shared <code>@Test</code> line outside the conflict and attached it to only one of the two new methods, so five tests compiled but never ran. All five pass.</td>
+      <td>Resolving the conflicts between the Sprint 2 branches kept the shared <code>&#64;Test</code> line outside the conflict and attached it to only one of the two new methods, so five tests compiled but never ran. All five pass.</td>
       <td>10/11/2026</td>
     </tr>
     <tr>
@@ -4488,7 +4655,7 @@ En el Sprint 2 se completaron los servicios RESTful: cada historia que necesitab
   </tbody>
 </table>
 
-**Páginas públicas de los enlaces.** La Tabla 162 muestra el commit de `kerolabs/kerolabs.github.io` que agrega la página del aporte compartido.
+**Páginas públicas de los enlaces.** La Tabla 163 muestra el commit de `kerolabs/kerolabs.github.io` que agrega la página del aporte compartido.
 
 <table>
   <caption>Commits de implementación de kerolabs.github.io en el Sprint 2</caption>
@@ -4515,7 +4682,7 @@ En el Sprint 2 se completaron los servicios RESTful: cada historia que necesitab
   </tbody>
 </table>
 
-**Aplicación móvil.** La Tabla 163 lista los 16 commits de `kerolabs/pozzo-mobile` del Sprint, con la rama en la que se hicieron. Cada integrante llevó su parte a `develop` en un pull request propio (pozzo-mobile#24 a #28) y la aplicación llegó a `main` en pozzo-mobile#29. La tabla no incluye los dos merges de `develop` con los que se resolvieron los conflictos entre las ramas de la subasta y de la entrega del pozo.
+**Aplicación móvil.** La Tabla 164 lista los 16 commits de `kerolabs/pozzo-mobile` del Sprint, con la rama en la que se hicieron. Cada integrante llevó su parte a `develop` en un pull request propio (pozzo-mobile#24 a #28) y la aplicación llegó a `main` en pozzo-mobile#29. La tabla no incluye los dos merges de `develop` con los que se resolvieron los conflictos entre las ramas de la subasta y de la entrega del pozo.
 
 <table>
   <caption>Commits de implementación de pozzo-mobile en el Sprint 2</caption>
@@ -4666,7 +4833,7 @@ En el Sprint 2 se completaron los servicios RESTful: cada historia que necesitab
 
 En este Sprint la suite de los servicios creció con cada historia: cada pull request agregó las pruebas unitarias de las reglas nuevas del dominio y los escenarios de aceptación de su Technical Story. Se sumaron dos clases y 28 métodos de pruebas unitarias y 23 escenarios de aceptación, con lo que la suite llega a 16 clases de pruebas unitarias con 100 métodos, 3 clases de integración con 15 métodos y 75 escenarios de aceptación. Quedan cubiertos los dos criterios que el Sprint 1 había dejado sin escenario: la subasta de turnos de TS04 y la deserción de TS06. Las herramientas y la forma de ejecución no cambiaron: JUnit 6, AssertJ y Cucumber, con PostgreSQL 16 en Testcontainers, y el workflow `Tests` de GitHub Actions las corre en cada pull request y en cada push a `develop` y `main`. En `main`, tras la versión `v0.2.2`, corrió las 221 pruebas sin fallas: <https://github.com/kerolabs/pozzo-backend/actions/runs/42982329670>.
 
-**Unit Tests.** La Tabla 164 indica las clases de prueba que cambiaron en el Sprint y los comportamientos que agregaron.
+**Unit Tests.** La Tabla 165 indica las clases de prueba que cambiaron en el Sprint y los comportamientos que agregaron.
 
 <table>
   <caption>Pruebas unitarias agregadas en el Sprint 2</caption>
@@ -4717,7 +4884,7 @@ En este Sprint la suite de los servicios creció con cada historia: cada pull re
   </tbody>
 </table>
 
-**Acceptance Tests.** La Tabla 165 lista los escenarios que se agregaron a cada archivo `.feature`. Los archivos completos están en <https://github.com/kerolabs/pozzo-backend/tree/develop/src/test/resources/features>.
+**Acceptance Tests.** La Tabla 166 lista los escenarios que se agregaron a cada archivo `.feature`. Los archivos completos están en <https://github.com/kerolabs/pozzo-backend/tree/develop/src/test/resources/features>.
 
 <table>
   <caption>Escenarios de aceptación agregados en el Sprint 2</caption>
@@ -4758,7 +4925,7 @@ En este Sprint la suite de los servicios creció con cada historia: cada pull re
   </tbody>
 </table>
 
-La integración de las ramas dejó dos fallas en la suite que se corrigieron dentro del Sprint. Al resolver los conflictos, cinco métodos de prueba perdieron la anotación `@Test` y compilaban sin ejecutarse; se detectaron al revisar los métodos sin anotación y se corrigieron en un pull request propio. Además, los tres escenarios de subasta fallaron en GitHub Actions porque el paso que inicia la junta no guardaba el ciclo; el error estaba en el paso y no en los servicios, y se corrigió antes de cerrar la versión. La Tabla 166 relaciona los commits que solo tocan las pruebas.
+La integración de las ramas dejó dos fallas en la suite que se corrigieron dentro del Sprint. Al resolver los conflictos, cinco métodos de prueba perdieron la anotación `@Test` y compilaban sin ejecutarse; se detectaron al revisar los métodos sin anotación y se corrigieron en un pull request propio. Además, los tres escenarios de subasta fallaron en GitHub Actions porque el paso que inicia la junta no guardaba el ciclo; el error estaba en el paso y no en los servicios, y se corrigió antes de cerrar la versión. La Tabla 167 relaciona los commits que solo tocan las pruebas.
 
 <table>
   <caption>Commits de las pruebas de los servicios RESTful en el Sprint 2</caption>
@@ -4795,7 +4962,7 @@ La integración de las ramas dejó dos fallas en la suite que se corrigieron den
       <td>fix/missing-test-annotations</td>
       <td><a href="https://github.com/kerolabs/pozzo-backend/commit/2b16ab1">2b16ab1</a></td>
       <td>test: run the domain tests that lost their annotation</td>
-      <td>Resolving the conflicts between the Sprint 2 branches kept the shared <code>@Test</code> line outside the conflict and attached it to only one of the two new methods, so five tests compiled but never ran. All five pass.</td>
+      <td>Resolving the conflicts between the Sprint 2 branches kept the shared <code>&#64;Test</code> line outside the conflict and attached it to only one of the two new methods, so five tests compiled but never ran. All five pass.</td>
       <td>10/11/2026</td>
     </tr>
     <tr>
@@ -4808,6 +4975,67 @@ La integración de las ramas dejó dos fallas en la suite que se corrigieron den
     </tr>
   </tbody>
 </table>
+
+**Mobile Application Tests.** Al cierre del Sprint 2 la aplicación móvil solo tenía pruebas automatizadas del lector de comprobantes, con tres métodos, y ninguna de sus flujos. Después de la revisión de la AV2 se agregaron pruebas unitarias de los flujos principales (pozzo-mobile#40). Corren en la JVM sobre los view models, que coordinan cada pantalla, con los servicios reemplazados por repositorios en memoria que devuelven las respuestas y los errores que cada prueba necesita. La Tabla 168 resume las clases y lo que comprueban. La suite queda en 7 clases con 37 métodos, sin contar la prueba de ejemplo de la plantilla, y todos pasan sin fallas. El workflow `Tests` de GitHub Actions las ejecuta en cada pull request y en cada push a `develop` y `main` (<https://github.com/kerolabs/pozzo-mobile/pull/40>).
+
+<table>
+  <caption>Pruebas de los flujos principales de la aplicación móvil</caption>
+  <colgroup><col width="26%"><col width="20%"><col width="46%"><col width="8%"></colgroup>
+  <thead>
+    <tr>
+      <th>Clase</th>
+      <th>Flujo</th>
+      <th>Qué comprueba</th>
+      <th align="center">Métodos</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>RegisterContributionViewModelTest</code></td>
+      <td>Registro de aportes</td>
+      <td>Envía el comprobante tal como lo leyó la aplicación; un campo corregido a mano viaja con lo leído, para que la cabeza lo revise; un comprobante ilegible se completa a mano; el aporte se conserva si falla su imagen; un comprobante rechazado conserva los datos; un formulario incompleto no se envía; una fecha posterior al corte no coincide; el destinatario coincide sin tildes ni mayúsculas y con la parte que oculta la billetera</td>
+      <td align="center">8</td>
+    </tr>
+    <tr>
+      <td><code>ReviewViewModelTest</code></td>
+      <td>Revisión de comprobantes</td>
+      <td>Lista lo que espera revisión y lo que se puede volver a revisar; aprueba y rechaza con su nota; una decisión que el servicio rechaza no se muestra como tomada; volver a revisar devuelve el aporte a la lista</td>
+      <td align="center">5</td>
+    </tr>
+    <tr>
+      <td><code>AuctionViewModelTest</code></td>
+      <td>Subasta de turnos</td>
+      <td>Muestra la subasta del turno en curso; una oferta escrita con coma se envía como monto; avisa si la oferta es la mayor; una oferta bajo el mínimo muestra el motivo y conserva lo escrito; una oferta vacía no se envía; el cierre devuelve la subasta con su ganador, con la mayor oferta o con la elección de la cabeza; un cierre que falla deja la subasta abierta</td>
+      <td align="center">8</td>
+    </tr>
+    <tr>
+      <td><code>DeliverViewModelTest</code></td>
+      <td>Entrega del pozo y recuperación ante errores</td>
+      <td>Entrega el pozo y abre el siguiente turno; si la respuesta se pierde después de registrar la entrega, muestra la entrega y no un error; la entrega del último turno cierra el ciclo; una entrega que no se registró dice que el pozo sigue pendiente y se puede intentar de nuevo</td>
+      <td align="center">4</td>
+    </tr>
+    <tr>
+      <td><code>CashViewModelTest</code></td>
+      <td>Aporte en efectivo (US27)</td>
+      <td>Propone al único integrante que falta y lo que debe después de una subasta; el monto que debe se registra sin confirmación; un monto distinto viaja con la confirmación de la cabeza; un monto que el servicio rechaza muestra el motivo</td>
+      <td align="center">4</td>
+    </tr>
+    <tr>
+      <td><code>ApiCallTest</code></td>
+      <td>Errores de cada llamada a los servicios</td>
+      <td>Una respuesta correcta da su contenido; un error de los servicios conserva su código y su mensaje; una respuesta que no es de los servicios muestra un mensaje genérico; un error de validación dice qué campo falló; una conexión perdida pide intentarlo de nuevo</td>
+      <td align="center">5</td>
+    </tr>
+    <tr>
+      <td><code>ReceiptTextParserTest</code></td>
+      <td>Lectura del comprobante</td>
+      <td>Extrae el monto, la fecha, el destinatario y el número de operación del texto de comprobantes de Yape y Plin (existente desde el Sprint 1)</td>
+      <td align="center">3</td>
+    </tr>
+  </tbody>
+</table>
+
+Las pruebas tienen tres límites. No recorren las pantallas: el texto y los botones de cada una requieren pruebas instrumentadas en un dispositivo, que la aplicación todavía no tiene. No llaman a los servicios desplegados: su respuesta se simula, y la respuesta real la cubren las pruebas de aceptación de los servicios. Y no ejecutan la lectura con ML Kit, que necesita el celular: parten del texto o de los datos ya leídos.
 
 #### 4.2.2.6. Execution Evidence for Sprint Review
 
@@ -4839,7 +5067,7 @@ Las rutas parten de `https://api-kerolabs.duckdns.org/api/v1` y requieren el tok
 
 ![Swagger UI con los endpoints del Sprint 2](images/chapter_4/swagger_sprint2.png){width=85%}
 
-La Tabla 167 presenta los endpoints nuevos con el verbo HTTP, la sintaxis de la llamada, la acción con su enlace a la documentación desplegada, los parámetros y la respuesta exitosa.
+La Tabla 169 presenta los endpoints nuevos con el verbo HTTP, la sintaxis de la llamada, la acción con su enlace a la documentación desplegada, los parámetros y la respuesta exitosa.
 
 <table>
   <caption>Endpoints documentados en el Sprint 2</caption>
@@ -4959,7 +5187,7 @@ Las columnas y tablas nuevas las creó Hibernate al arrancar, sin variables de e
 
 #### 4.2.2.9. Team Collaboration Insights during Sprint
 
-Como en el Sprint 1, cada cambio se trabajó en su propia rama, entró a `develop` por pull request con el check `commit-policy` y llegó a `main` en pull requests de integración. La Tabla 168 muestra los commits de cada integrante por repositorio entre el 3 y el 12 de noviembre de 2026, sin contar los merges, y las Figuras 166 y 167 la pestaña Insights de los repositorios de los servicios y de la aplicación en ese período. El landing page no cambió en este Sprint.
+Como en el Sprint 1, cada cambio se trabajó en su propia rama, entró a `develop` por pull request con el check `commit-policy` y llegó a `main` en pull requests de integración. La Tabla 170 muestra los commits de cada integrante por repositorio entre el 3 y el 12 de noviembre de 2026, sin contar los merges, y las Figuras 166 y 167 la pestaña Insights de los repositorios de los servicios y de la aplicación en ese período. El landing page no cambió en este Sprint.
 
 <table>
   <caption>Commits de cada integrante por repositorio en el Sprint 2</caption>
@@ -5022,13 +5250,96 @@ Como en el Sprint 1, cada cambio se trabajó en su propia rama, entró a `develo
 
 ![Contribuciones al repositorio de la aplicación móvil en el Sprint 2](images/chapter_4/insights_sprint2_pozzo-mobile.png){width=65%}
 
-La aplicación móvil repartió su trabajo entre los cinco integrantes, como se propuso al cerrar el Sprint 1: Sanchez y Solis llevaron a `develop` la subasta de turnos, su cierre y el intercambio de turnos; Tirado, el retiro con deshacer, la deserción y el reemplazo; Flores, la entrega del pozo con su transferencia, los períodos anteriores y el nuevo ciclo; y Camargo, el enlace para compartir un aporte. Los servicios RESTful y las páginas de enlaces siguieron a cargo de Camargo, y en el informe participaron Camargo, Flores y Solis. La parte de la propuesta que no se cumplió es repartir también los servicios; para el Sprint 3 se propone que cada integrante implemente en los servicios las historias que lleve en la aplicación, con sus escenarios de aceptación.
+La aplicación móvil repartió su trabajo entre los cinco integrantes, como se propuso al cerrar el Sprint 1: Sanchez y Solis llevaron a `develop` la subasta de turnos, su cierre y el intercambio de turnos; Tirado, el retiro con deshacer, la deserción y el reemplazo; Flores, la entrega del pozo con su transferencia, los períodos anteriores y el nuevo ciclo; y Camargo, el enlace para compartir un aporte. Los servicios RESTful y las páginas de enlaces siguieron a cargo de Camargo, y en el informe participaron Camargo, Flores y Solis. La cantidad de commits no muestra el alcance de cada aporte, porque un commit puede ser una pantalla completa o una corrección de una línea. La Tabla 171 muestra en cambio qué pull request implementó cada integrante en cada producto, su tamaño y quién lo revisó e integró a `develop`.
+
+<table>
+  <caption>Implementación y revisión por producto en el Sprint 2</caption>
+  <colgroup><col width="16%"><col width="50%"><col width="34%"></colgroup>
+  <thead>
+    <tr>
+      <th>Producto</th>
+      <th>Implementación</th>
+      <th>Revisión e integración</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Servicios RESTful</td>
+      <td>Camargo: los 19 pull requests del Sprint (pozzo-backend#48 a #66), con la subasta, la deserción y el reemplazo, el intercambio de turnos, la entrega con transferencia, el nuevo ciclo, el enlace para compartir un aporte, los recordatorios diarios y sus pruebas.</td>
+      <td>Sin revisión de otro integrante. Cada pull request pasó el check <code>commit-policy</code> y la suite de pruebas en GitHub Actions, y lo integró el mismo autor.</td>
+    </tr>
+    <tr>
+      <td>Aplicación móvil</td>
+      <td>Sanchez: subasta de turnos, ofertas y aporte del integrante (pozzo-mobile#27, 23 archivos, +844/−15). Solis: cierre de la subasta e intercambio de turnos (#28, 16 archivos, +499/−39). Flores: entrega del pozo con transferencia, períodos anteriores y nuevo ciclo (#25, 19 archivos, +623/−19). Tirado: retiro con deshacer, deserción y reemplazo (#26, 7 archivos, +280/−4). Camargo: enlace para compartir un aporte (#24).</td>
+      <td>Camargo, como líder de la aplicación, revisó e integró los cuatro pull requests de los demás integrantes. Los de Sanchez y Solis tuvieron además la revisión automática de GitHub Copilot.</td>
+    </tr>
+    <tr>
+      <td>Landing page y páginas de enlaces</td>
+      <td>Camargo: videos de la entrega en el landing page (pozzo-landing-page#9 y #11).</td>
+      <td>Sin revisión de otro integrante.</td>
+    </tr>
+    <tr>
+      <td>Informe</td>
+      <td>Camargo: planificación, backlog y evidencias del Sprint 2. Flores: entrevistas de validación, evaluación heurística y video About-the-Product (pozzo-doc#81, #87, #89, #91, #94, #100 y #101). Solis: evidencia de ejecución del Sprint 2 (#88). Sanchez: video About-the-Team (#105).</td>
+      <td>Camargo integró tres pull requests de Flores (#81, #89 y #94); los demás los integró su propio autor.</td>
+    </tr>
+  </tbody>
+</table>
+
+La aplicación móvil fue el único producto donde la implementación se repartió y donde cada cambio lo revisó alguien distinto de su autor. La parte de la propuesta que no se cumplió es repartir también los servicios: siguieron a cargo de un integrante y sin revisión de otro.
+
+Para el trabajo pendiente, la Tabla 172 reparte cada flujo a quien lo implementó en la aplicación durante el Sprint 2, según sus pull requests. Cada integrante lleva su flujo también a los servicios, con sus escenarios de aceptación, y la revisión se hace en parejas, para que ningún pull request lo integre su propio autor.
+
+<table>
+  <caption>Distribución de las funcionalidades y pruebas pendientes</caption>
+  <colgroup><col width="20%"><col width="32%"><col width="28%"><col width="20%"></colgroup>
+  <thead>
+    <tr>
+      <th>Integrante</th>
+      <th>Funcionalidad</th>
+      <th>Pruebas</th>
+      <th>Revisa</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Camargo Briceño, Joseph Julius</td>
+      <td>Revisión de comprobantes, planes de la junta e historial por rol; despliegue de los servicios</td>
+      <td>Escenarios de aceptación de sus historias</td>
+      <td>Los pull requests de servicios de los demás integrantes</td>
+    </tr>
+    <tr>
+      <td>Flores Pinchi, Jose Fernando</td>
+      <td>Entrega del pozo, nuevo ciclo y aporte en efectivo (US27), en la aplicación y en los servicios; segunda ronda de validación</td>
+      <td>Pruebas de la aplicación de esos flujos y de los errores de cada llamada (pozzo-mobile#40); escenarios de aceptación del efectivo (pozzo-backend#75)</td>
+      <td>Los pull requests de Tirado</td>
+    </tr>
+    <tr>
+      <td>Sanchez Benavente, Leonardo Matias</td>
+      <td>Ofertas de la subasta, en la aplicación y en los servicios</td>
+      <td>Pruebas de la aplicación y escenarios de aceptación de las ofertas</td>
+      <td>Los pull requests de Solis</td>
+    </tr>
+    <tr>
+      <td>Solis Campos, Estefano Sebastian</td>
+      <td>Cierre de la subasta e intercambio de turnos, en la aplicación y en los servicios</td>
+      <td>Pruebas de la aplicación y escenarios de aceptación del cierre y del intercambio</td>
+      <td>Los pull requests de Sanchez</td>
+    </tr>
+    <tr>
+      <td>Tirado Carrera, Gabriela Luciana</td>
+      <td>Deserción y reemplazo, en la aplicación y en los servicios; la espera al iniciar la junta (problema 9)</td>
+      <td>Pruebas de la aplicación y escenarios de aceptación de la deserción y el reemplazo</td>
+      <td>Los pull requests de Flores</td>
+    </tr>
+  </tbody>
+</table>
 
 
 
 ## 4.3. Validation Interviews
 
-Las entrevistas del Capítulo II sirvieron para descubrir el problema: cómo se administran hoy las juntas y dónde duele. Estas sirven para lo contrario, comprobar si lo construido en el Sprint 1 resuelve ese dolor. Se entrevista a los mismos dos segmentos, cabezas de junta y participantes, pero ahora con el producto delante: el landing page publicado y la aplicación móvil instalada en un celular Android. La diferencia de método es que el peso no está en lo que la persona dice, sino en lo que hace: cada entrevista incluye tareas que el entrevistado intenta completar sin ayuda mientras el entrevistador observa dónde duda, dónde se equivoca y qué entiende de lo que ve.
+Las entrevistas del Capítulo II sirvieron para descubrir el problema: cómo se administran hoy las juntas y dónde duele. Estas sirven para lo contrario, comprobar si lo construido en los Sprints 1 y 2 resuelve ese dolor. Se entrevista a los mismos dos segmentos, cabezas de junta y participantes, pero ahora con el producto delante: el landing page publicado y la aplicación móvil instalada en un celular Android. La diferencia de método es que el peso no está en lo que la persona dice, sino en lo que hace: cada entrevista incluye tareas que el entrevistado intenta completar sin ayuda mientras el entrevistador observa dónde duda, dónde se equivoca y qué entiende de lo que ve.
 
 ### 4.3.1. Diseño de Entrevistas
 
@@ -5038,7 +5349,7 @@ La entrevista dura unos treinta minutos y se realiza de forma presencial o por v
 
 La sesión se estructura en cinco momentos: saludo y consentimiento; preguntas de contexto para situar a la persona y su junta actual; las tareas guiadas, que son el centro de la entrevista; las preguntas posteriores, que recogen lo que la persona entendió y lo que le faltó; y el cierre. Durante las tareas el entrevistador no guía ni corrige: solo enuncia la tarea y pide a la persona que piense en voz alta. Si la persona se bloquea más de un minuto, se anota el bloqueo y se da la pista mínima para continuar.
 
-De cada tarea se registran cuatro datos: si la completó sin ayuda, con ayuda o no la completó; cuánto tardó; en qué pantalla dudó; y qué dijo mientras la hacía. La Tabla 169 reúne las tareas de cada segmento, la pantalla en la que ocurren, las historias de usuario que ejercitan, lo que cada una valida y el criterio con el que se considera superada. Entre las dieciséis cubren los nueve epics del Product Backlog.
+De cada tarea se registran cuatro datos: el resultado, cuánto tardó, en qué pantalla dudó y qué dijo mientras la hacía. El resultado distingue cinco casos: completada al primer intento, sin ayuda; completada con una indicación del entrevistador; completada en parte, cuando no cumple todo el criterio de éxito, con la anotación de si hubo un error antes; no completada; y no realizada, cuando la persona no llegó a intentarla o la respuesta la dio el entrevistador. El tiempo se mide sobre la grabación, desde que el entrevistador termina de enunciar la tarea hasta que la persona la da por resuelta, e incluye las esperas del sistema, como la llegada del código SMS. La Tabla 173 reúne las tareas de cada segmento, la pantalla en la que ocurren, las historias de usuario que ejercitan, lo que cada una valida y el criterio con el que se considera superada. Entre las dieciséis cubren las nueve épicas funcionales del Product Backlog (EP01 a EP09) y el landing page (EP10). Las otras dos épicas, EP11 y EP12, agrupan las Technical Stories y las Spike Stories, que no se validan con usuarios.
 
 <table>
   <caption>Tareas de validación por segmento</caption>
@@ -5171,6 +5482,8 @@ De cada tarea se registran cuatro datos: si la completó sin ayuda, con ayuda o 
   </tbody>
 </table>
 
+Las tareas cubren lo construido en el Sprint 1 y tres historias del Sprint 2: la consulta de los aportes (US28), la entrega del pozo (US36) y el cierre de la junta (US39). El resto del Sprint 2 quedó fuera de la validación de la AV2: la subasta de turnos (US19 a US21), la deserción y el reemplazo (US38), el intercambio de turnos (US18), el integrante sin la aplicación (US14), el retiro antes de iniciar (US15), el aporte en efectivo (US27) y los períodos anteriores (US32). La guía de tareas se diseñó sobre el alcance del Sprint 1 y no se amplió con estas funcionalidades antes de las sesiones del 12 de noviembre, cuando ya estaban en la aplicación. Además, varias necesitan una junta con más integrantes con cuenta, una subasta abierta o períodos ya cerrados, que no se podían preparar dentro de una sesión de veinte minutos con la cuenta de prueba de cada entrevistado. La consecuencia es que su usabilidad no tiene evidencia con usuarios: solo la sostienen los escenarios de aceptación de los servicios y la inspección del equipo de la sección 4.3.3. Una siguiente ronda de validación debe incluir al menos tres tareas para la cabeza de junta (configurar la subasta y cerrarla, registrar una deserción con su reemplazo e intercambiar dos turnos) y una para el participante (ofertar en la subasta del turno).
+
 **Preguntas de contexto (ambos segmentos)**
 
 -   ¿Cuál es su nombre completo?
@@ -5219,7 +5532,7 @@ Al cerrar se agradece la participación, se pregunta si la persona quiere añadi
 
 - **Primera entrevista**
 
-La Tabla 170 presenta la ficha de la entrevista de validación a Lionel Chávez.
+La Tabla 174 presenta la ficha de la entrevista de validación a Lionel Chávez.
 
 <table>
   <caption>Ficha de la entrevista de validación a Lionel Chávez</caption>
@@ -5265,7 +5578,7 @@ La Tabla 170 presenta la ficha de la entrevista de validación a Lionel Chávez.
     </tr>
     <tr>
       <td><b>Resultado de las tareas</b></td>
-      <td>Las ocho completadas. Siete sin ayuda: crear la junta, invitar, repartir los turnos e iniciar, resolver el comprobante que no coincidía, leer el estado del pozo, averiguar qué hace la aplicación con quien no ha aportado y cerrar el ciclo. La entrega del pozo se completó al segundo intento: el primero devolvió un error.</td>
+      <td>Tres al primer intento: crear la junta, invitar, y repartir los turnos e iniciar. Dos con una indicación del entrevistador: resolver el comprobante que no coincidía y leer el estado del pozo. La entrega del pozo, en parte y después de un error. Averiguar los recordatorios no se completó, y el cierre de la junta no se realizó (ver Tabla 175).</td>
     </tr>
     <tr>
       <td><b>Observaciones</b></td>
@@ -5278,13 +5591,95 @@ La Figura 168 muestra la captura de la entrevista a Lionel Chávez.
 
 ![Captura de la entrevista de validación a Lionel Chávez](images/chapter_4/validacion_lionel_chavez.png){width=90%}
 
-Lionel es el único entrevistado del segmento de cabezas de junta y el único que recorrió el ciclo entero, desde crear la junta hasta cerrarla. Administra la suya con una hoja a mano, que es el escenario que describió el Capítulo II, y completó las ocho tareas sin que el entrevistador interviniera. Dos observaciones suyas se recogen como problemas en la evaluación heurística: el error que devolvió el primer intento de registrar la entrega del pozo y la espera sin indicador al iniciar la junta.
+Lionel es el único entrevistado del segmento de cabezas de junta. Administra la suya con una hoja a mano, que es el escenario que describió el Capítulo II, y recorrió una junta desde su creación hasta la entrega del primer pozo. Las tareas de configuración (crear, invitar, repartir los turnos e iniciar) las resolvió al primer intento. Las que tocan el dinero necesitaron más: al comprobante que no coincidía lo identificó solo, pero decidió después de una explicación, y la entrega del pozo falló al primer intento. Dos observaciones suyas se recogen como problemas en la evaluación heurística: el error que devolvió la entrega y la espera sin indicador al iniciar la junta. La Tabla 175 detalla el resultado de cada tarea.
+
+<table>
+  <caption>Resultados por tarea de la entrevista a Lionel Chávez</caption>
+  <colgroup><col width="4%"><col width="20%"><col width="15%"><col width="9%"><col width="14%"><col width="38%"></colgroup>
+  <thead>
+    <tr>
+      <th>N.º</th>
+      <th>Tarea</th>
+      <th>Resultado</th>
+      <th>Tiempo</th>
+      <th>Pantalla de duda</th>
+      <th>Observación</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Crear una junta</td>
+      <td>Al primer intento</td>
+      <td>65 s</td>
+      <td>Nueva junta</td>
+      <td>Confirmó con el entrevistador la periodicidad, la fecha del primer aporte y el destino, sin preguntar qué significaba ningún campo. Para acortar la sesión, el entrevistador dictó otros valores que los de la tarea: dos integrantes, S/ 15.40 y corte el día 30.</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Conseguir que un integrante se una</td>
+      <td>Al primer intento</td>
+      <td>10 s</td>
+      <td>Ninguna</td>
+      <td>Al terminar de crear la junta ya había notado el código de invitación («con código de invitación lo pueden entrar directamente»), y lo envió por chat.</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Repartir los turnos e iniciar la junta</td>
+      <td>Al primer intento</td>
+      <td>61 s</td>
+      <td>Iniciar junta</td>
+      <td>Eligió el sorteo entre las tres opciones. Al iniciar, esperó sin saber si la acción avanzaba (problema 9).</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Resolver un comprobante que no coincide</td>
+      <td>Con indicación</td>
+      <td>30 s</td>
+      <td>Revisar aporte</td>
+      <td>Identificó solo, en 30 segundos, que el destinatario no coincidía, y preguntó por qué. El entrevistador le explicó la lectura del comprobante y le recordó que la decisión era suya; recién entonces lo aprobó.</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Decir cuánto falta para el pozo y quién no aportó</td>
+      <td>Con indicación</td>
+      <td>4 s</td>
+      <td>Ninguna</td>
+      <td>Respondió «faltan 15.40» y quién estaba pendiente en 4 segundos, dentro del criterio de quince segundos, pero la pregunta ya le indicó que la respuesta estaba en el estado del pozo.</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Averiguar cómo se avisa a quien no aportó</td>
+      <td>No completada</td>
+      <td>No aplica</td>
+      <td>Detalle del integrante</td>
+      <td>El entrevistador le sugirió tocar al integrante pendiente, y vio que no tenía aportes. No llegó a la pantalla de avisos ni dijo cuándo se envían los recordatorios.</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Entregar el pozo y adjuntar la transferencia</td>
+      <td>En parte, después de un error</td>
+      <td>70 s</td>
+      <td>Entregar el pozo</td>
+      <td>Encontró solo el botón para entregar el pozo. El primer intento de marcarlo como entregado devolvió un error (problema 4) y el segundo funcionó. No adjuntó el comprobante de la transferencia.</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>Cerrar la junta al entregar el último turno</td>
+      <td>No realizada</td>
+      <td>No aplica</td>
+      <td>Ninguna</td>
+      <td>La junta de prueba tenía dos turnos y solo se entregó el primero, así que la sesión terminó con el segundo período abierto.</td>
+    </tr>
+  </tbody>
+</table>
+
 
 **Segmento 2: Participantes de junta**
 
 - **Primera entrevista**
 
-La Tabla 171 presenta la ficha de la entrevista de validación a Elizabeth Díaz.
+La Tabla 176 presenta la ficha de la entrevista de validación a Elizabeth Díaz.
 
 <table>
   <caption>Ficha de la entrevista de validación a Elizabeth Díaz</caption>
@@ -5330,7 +5725,7 @@ La Tabla 171 presenta la ficha de la entrevista de validación a Elizabeth Díaz
     </tr>
     <tr>
       <td><b>Resultado de las tareas</b></td>
-      <td>Las ocho completadas sin ayuda: entrar con el código de invitación, unirse a la junta, registrar el aporte, leer el calendario de turnos, comprobar que su aporte quedó validado, explicar dónde queda su dinero, consultar su historial de cumplimiento y compartirlo.</td>
+      <td>Cuatro al primer intento: registrar el aporte, comprobar que quedó validado, explicar dónde queda su dinero y consultar su historial. Tres con una indicación del entrevistador: entrar, unirse a la junta y decir cuánto recibirá. Compartir su historial, en parte (ver Tabla 177).</td>
     </tr>
     <tr>
       <td><b>Observaciones</b></td>
@@ -5343,11 +5738,93 @@ La Figura 169 muestra la captura de la entrevista a Elizabeth Díaz.
 
 ![Captura de la entrevista de validación a Elizabeth Díaz](images/chapter_4/validacion_elizabeth_diaz.png){width=90%}
 
-Elizabeth completó las ocho tareas sin ayuda y sin preguntar una sola vez dónde tocar. Lo relevante de su sesión no está en lo que le costó, sino en lo que preguntó al final: si los campos que la aplicación lee del comprobante se pueden corregir a mano, qué impide que alguien escriba un monto que el comprobante no dice. La pregunta la planteó ella, sin que se le sugiriera, y es la que origina el problema de mayor severidad que añadió esta ronda de entrevistas.
+Elizabeth resolvió sola las tareas de su aporte y de su historial, y necesitó indicaciones al entrar y al buscar cuánto recibiría (ver Tabla 177). Lo relevante de su sesión no está en lo que le costó, sino en lo que preguntó al final: si los campos que la aplicación lee del comprobante se pueden corregir a mano, qué impide que alguien escriba un monto que el comprobante no dice. La pregunta la planteó ella, sin que se le sugiriera, y es la que origina el problema de mayor severidad que añadió esta ronda de entrevistas.
+
+<table>
+  <caption>Resultados por tarea de la entrevista a Elizabeth Díaz</caption>
+  <colgroup><col width="4%"><col width="20%"><col width="15%"><col width="9%"><col width="14%"><col width="38%"></colgroup>
+  <thead>
+    <tr>
+      <th>N.º</th>
+      <th>Tarea</th>
+      <th>Resultado</th>
+      <th>Tiempo</th>
+      <th>Pantalla de duda</th>
+      <th>Observación</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Entrar a Pozzo con su número de celular</td>
+      <td>Con indicación</td>
+      <td>61 s</td>
+      <td>Bienvenida</td>
+      <td>El entrevistador le indicó entrar con el código de invitación. La aplicación le pidió su número y el código SMS, y los completó sola. El tiempo incluye la espera del SMS.</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Unirse a una junta con el código</td>
+      <td>Con indicación</td>
+      <td>30 s</td>
+      <td>Unirme con un código</td>
+      <td>Ingresó el código que le envió el entrevistador, revisó los datos de la junta y preguntó si «Unirme a la junta» era el paso correcto antes de tocarlo.</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Registrar el aporte con su comprobante</td>
+      <td>Al primer intento</td>
+      <td>22 s</td>
+      <td>Revisa los datos</td>
+      <td>Identificó al destinatario y subió el comprobante sin ayuda. El comprobante de prueba era de otro monto, y la corrección de los datos se la indicó el entrevistador.</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Decir cuándo cobra y cuánto recibirá</td>
+      <td>Con indicación</td>
+      <td>19 s</td>
+      <td>Reglas</td>
+      <td>Encontró sola el turno y la fecha en el calendario de turnos. El monto lo ubicó en «Pozo por turno» después de que el entrevistador repitió la pregunta.</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Comprobar si su aporte quedó validado</td>
+      <td>Al primer intento</td>
+      <td>19 s</td>
+      <td>Ninguna</td>
+      <td>Entró a la junta, señaló la etiqueta de validado junto a su nombre y abrió su comprobante.</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Explicar dónde queda su dinero</td>
+      <td>Al primer intento</td>
+      <td>4 s</td>
+      <td>Ninguna</td>
+      <td>«En la cuenta del destinatario».</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Consultar su historial de cumplimiento</td>
+      <td>Al primer intento</td>
+      <td>15 s</td>
+      <td>Ninguna</td>
+      <td>Leyó que sus aportes eran puntuales al 100 % y cuántos tenía registrados.</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>Demostrar a alguien de fuera que cumple</td>
+      <td>En parte</td>
+      <td>5 s</td>
+      <td>Ninguna</td>
+      <td>Encontró «Compartir mi historial» y dijo que lo enviaría como enlace. Qué vería quien lo recibe lo explicó el entrevistador.</td>
+    </tr>
+  </tbody>
+</table>
+
 
 - **Segunda entrevista**
 
-La Tabla 172 presenta la ficha de la entrevista de validación a Mariana López.
+La Tabla 178 presenta la ficha de la entrevista de validación a Mariana López.
 
 <table>
   <caption>Ficha de la entrevista de validación a Mariana López</caption>
@@ -5393,7 +5870,7 @@ La Tabla 172 presenta la ficha de la entrevista de validación a Mariana López.
     </tr>
     <tr>
       <td><b>Resultado de las tareas</b></td>
-      <td>Las ocho completadas sin ayuda. Para el calendario de turnos abrió el menú de los tres puntos de la junta; el resto lo resolvió desde la pantalla en la que estaba.</td>
+      <td>Una al primer intento: registrar el aporte. Cuatro con una indicación del entrevistador: entrar, unirse a la junta, comprobar que su aporte quedó validado y consultar su historial. Decir cuándo cobra, en parte. Explicar dónde queda su dinero y compartir su historial no se realizaron, porque la respuesta la dio el entrevistador (ver Tabla 179).</td>
     </tr>
     <tr>
       <td><b>Observaciones</b></td>
@@ -5406,11 +5883,96 @@ La Figura 170 muestra la captura de la entrevista a Mariana López.
 
 ![Captura de la entrevista de validación a Mariana López](images/chapter_4/validacion_mariana_lopez.png){width=90%}
 
-Mariana completó las ocho tareas sin ayuda. Su sesión aporta el contraste sobre el ingreso sin contraseña: donde Elizabeth lo vio más seguro que una contraseña, Mariana esperaba un PIN o una verificación en dos pasos. Las dos reacciones son legítimas, y la diferencia sugiere que la pantalla de ingreso no explica que el código SMS ya cumple esa función. También fue quien expresó con más claridad el valor de la lectura automática del comprobante, que no esperaba.
+Mariana resolvió sola el registro de su aporte, y en el resto necesitó indicaciones o la respuesta la dio el entrevistador, que en esta sesión intervino más que en las otras (ver Tabla 179). Su sesión aporta el contraste sobre el ingreso sin contraseña: donde Elizabeth lo vio más seguro que una contraseña, Mariana esperaba un PIN o una verificación en dos pasos. Las dos reacciones son legítimas, y la diferencia sugiere que la pantalla de ingreso no explica que el código SMS ya cumple esa función. También fue quien expresó con más claridad el valor de la lectura automática del comprobante, que no esperaba.
+
+<table>
+  <caption>Resultados por tarea de la entrevista a Mariana López</caption>
+  <colgroup><col width="4%"><col width="20%"><col width="15%"><col width="9%"><col width="14%"><col width="38%"></colgroup>
+  <thead>
+    <tr>
+      <th>N.º</th>
+      <th>Tarea</th>
+      <th>Resultado</th>
+      <th>Tiempo</th>
+      <th>Pantalla de duda</th>
+      <th>Observación</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Entrar a Pozzo con su número de celular</td>
+      <td>Con indicación</td>
+      <td>53 s</td>
+      <td>Bienvenida</td>
+      <td>El entrevistador le pidió usar el código de invitación. Completó sola el número y el código SMS. El tiempo incluye la espera del SMS.</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Unirse a una junta con el código</td>
+      <td>Con indicación</td>
+      <td>33 s</td>
+      <td>Unirme con un código</td>
+      <td>Buscó la junta con el código que le envió el entrevistador, revisó sus datos y se unió.</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Registrar el aporte con su comprobante</td>
+      <td>Al primer intento</td>
+      <td>43 s</td>
+      <td>Revisa los datos</td>
+      <td>Fue del estado del pozo a registrar su aporte, identificó a quién transferir y subió el comprobante. La corrección del destinatario se la indicó el entrevistador.</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Decir cuándo cobra y cuánto recibirá</td>
+      <td>En parte</td>
+      <td>21 s</td>
+      <td>Junta</td>
+      <td>Encontró el calendario en el menú de los tres puntos de la junta y dijo la fecha de su turno. No dijo cuánto recibiría.</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Comprobar si su aporte quedó validado</td>
+      <td>Con indicación</td>
+      <td>15 s</td>
+      <td>Mis juntas</td>
+      <td>El entrevistador le indicó seleccionarse dentro de la junta, y ahí leyó que sus aportes estaban registrados y a tiempo.</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Explicar dónde queda su dinero</td>
+      <td>No realizada</td>
+      <td>No aplica</td>
+      <td>Ninguna</td>
+      <td>La pregunta y la respuesta las dijo el entrevistador.</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Consultar su historial de cumplimiento</td>
+      <td>Con indicación</td>
+      <td>15 s</td>
+      <td>Ninguna</td>
+      <td>El entrevistador le sugirió el historial; ella leyó los aportes puntuales y vio la opción de compartirlo.</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>Demostrar a alguien de fuera que cumple</td>
+      <td>No realizada</td>
+      <td>No aplica</td>
+      <td>Ninguna</td>
+      <td>Había visto la opción de compartir antes de la pregunta, pero la respuesta la dio el entrevistador y no generó el enlace.</td>
+    </tr>
+  </tbody>
+</table>
+
+Entre las tres sesiones, de las veinticuatro tareas, ocho se completaron al primer intento y sin ayuda, nueve con una indicación del entrevistador y tres en parte, una de ellas después de un error. Una no se completó y tres no se realizaron. La única tarea con un tiempo como criterio, leer el estado del pozo en menos de quince segundos, se resolvió en cuatro, aunque la pregunta ya señalaba la pantalla.
+
+El resultado muestra también un límite del método. El protocolo de la sección 4.3.1 pide que el entrevistador solo enuncie la tarea, pero en la práctica dio indicaciones en nueve tareas y respondió él mismo en dos. Las indicaciones sobre el código de invitación eran parte de la preparación, porque cada participante debía entrar a la junta de prueba, pero las demás reducen la evidencia de que la persona habría encontrado sola el camino. En la siguiente ronda conviene enunciar cada tarea como un objetivo, sin nombrar la pantalla, y esperar el minuto que fija el protocolo antes de dar una pista.
 
 ### 4.3.3. Evaluaciones según heurísticas
 
-El equipo realizó una evaluación heurística del producto construido. Es una inspección hecha por el propio equipo, sin usuarios, en la que cada integrante recorre las tareas de la Tabla 169 buscando dónde la interfaz incumple un principio de usabilidad. No sustituye a las entrevistas, porque un equipo no puede sorprenderse con su propio producto, pero encuentra antes los problemas que no hace falta un usuario para detectar. Los hallazgos se contrastaron con las diez heurísticas de Nielsen [@nielsen1994heuristics], las mismas con las que se justificaron los principios de diseño del Capítulo III. La Tabla 173 presenta la cabecera de la evaluación.
+El equipo realizó una evaluación heurística del producto construido. Es una inspección hecha por el propio equipo, sin usuarios, en la que cada integrante recorre las tareas de la Tabla 173 buscando dónde la interfaz incumple un principio de usabilidad. No sustituye a las entrevistas, porque un equipo no puede sorprenderse con su propio producto, pero encuentra antes los problemas que no hace falta un usuario para detectar. Los hallazgos se contrastaron con las diez heurísticas de Nielsen [@nielsen1994heuristics], las mismas con las que se justificaron los principios de diseño del Capítulo III. La Tabla 180 presenta la cabecera de la evaluación.
 
 <table>
   <caption>Cabecera de la evaluación heurística</caption>
@@ -5452,16 +6014,24 @@ El equipo realizó una evaluación heurística del producto construido. Es una i
     </tr>
     <tr>
       <td><b>Alcance</b></td>
-      <td>Las dieciséis tareas de la Tabla 169, que cubren el ingreso, la creación de la junta, la invitación, el reparto de turnos, el registro y la revisión del aporte, el estado del pozo, el calendario de turnos, el historial, los avisos, la entrega del pozo, el cierre del ciclo y el historial de cumplimiento. Quedan fuera la subasta del turno y la deserción de un integrante, que el Sprint 1 dejó para el siguiente por no tener endpoint en los servicios</td>
+      <td>Las dieciséis tareas de la Tabla 173, que cubren el ingreso, la creación de la junta, la invitación, el reparto de turnos, el registro y la revisión del aporte, el estado del pozo, el calendario de turnos, el historial, los avisos, la entrega del pozo, el cierre del ciclo y el historial de cumplimiento. Quedan fuera las funcionalidades del Sprint 2 que tampoco entraron en las entrevistas: la subasta de turnos, la deserción y el reemplazo, el intercambio de turnos, el integrante sin la aplicación, el aporte en efectivo y los períodos anteriores (ver la sección 4.3.1)</td>
     </tr>
     <tr>
-      <td><b>Fecha</b></td>
-      <td>10 de noviembre de 2026</td>
+      <td><b>Fecha de la inspección</b></td>
+      <td>10 de noviembre de 2026, con los nueve problemas que encontró el equipo</td>
+    </tr>
+    <tr>
+      <td><b>Actualización del registro</b></td>
+      <td>12 de noviembre de 2026, con los cuatro problemas que encontraron las entrevistas de ese día. La columna Origen indica de dónde salió cada uno</td>
+    </tr>
+    <tr>
+      <td><b>Seguimiento</b></td>
+      <td>27 de noviembre de 2026, con el estado de cada problema después de las correcciones del Sprint 3</td>
     </tr>
   </tbody>
 </table>
 
-Cada problema se puntúa con la escala de severidad de Nielsen, que combina la frecuencia con la que ocurre, el impacto que tiene cuando ocurre y la persistencia con la que vuelve a aparecer. La Tabla 174 presenta la escala y lo que significa cada grado para este producto.
+Cada problema se puntúa con la escala de severidad de Nielsen, que combina la frecuencia con la que ocurre, el impacto que tiene cuando ocurre y la persistencia con la que vuelve a aparecer. La Tabla 181 presenta la escala y lo que significa cada grado para este producto.
 
 <table>
   <caption>Escala de severidad de los problemas de usabilidad</caption>
@@ -5492,7 +6062,7 @@ Cada problema se puntúa con la escala de severidad de Nielsen, que combina la f
     <tr>
       <td>3</td>
       <td>Mayor</td>
-      <td>La persona no completa la tarea o la completa mal. Prioridad alta en el Sprint 2</td>
+      <td>La persona no completa la tarea o la completa mal. Prioridad alta en el Sprint siguiente</td>
     </tr>
     <tr>
       <td>4</td>
@@ -5502,11 +6072,11 @@ Cada problema se puntúa con la escala de severidad de Nielsen, que combina la f
   </tbody>
 </table>
 
-La inspección del equipo encontró nueve problemas y las tres entrevistas de validación añadieron cuatro más, ninguno catastrófico. La Tabla 175 recoge los trece ordenados por severidad, con la heurística que incumplen, la pantalla donde aparecen, el origen del hallazgo y la corrección propuesta. Las pantallas referidas son las de las Figuras 146, 147 y 148 para la aplicación móvil y la Figura 155 para el landing page.
+La inspección del equipo del 10 de noviembre encontró nueve problemas y las tres entrevistas del 12 de noviembre añadieron cuatro más, ninguno catastrófico. La Tabla 182 recoge los trece ordenados por severidad, con la heurística que incumplen, la pantalla donde aparecen, el origen del hallazgo, la corrección propuesta y su estado al 27 de noviembre. Las pantallas referidas son las de las Figuras 146, 147 y 148 para la aplicación móvil y la Figura 155 para el landing page.
 
 <table>
   <caption>Problemas encontrados en la evaluación heurística</caption>
-  <colgroup><col width="4%"><col width="25%"><col width="11%"><col width="16%"><col width="7%"><col width="9%"><col width="28%"></colgroup>
+  <colgroup><col width="4%"><col width="21%"><col width="9%"><col width="13%"><col width="7%"><col width="8%"><col width="20%"><col width="18%"></colgroup>
   <thead>
     <tr>
       <th>N.º</th>
@@ -5516,6 +6086,7 @@ La inspección del equipo encontró nueve problemas y las tres entrevistas de va
       <th>Severidad</th>
       <th>Origen</th>
       <th>Corrección propuesta</th>
+      <th>Estado</th>
     </tr>
   </thead>
   <tbody>
@@ -5527,6 +6098,7 @@ La inspección del equipo encontró nueve problemas y las tres entrevistas de va
       <td>3</td>
       <td>Inspección</td>
       <td>Igualar el peso de ambas acciones y pedir una confirmación corta al aprobar un aporte con diferencias</td>
+      <td>Corregido en el Sprint 3: aprobar y rechazar tienen el mismo peso y aprobar pide confirmar (pozzo-mobile#35)</td>
     </tr>
     <tr>
       <td>2</td>
@@ -5536,6 +6108,7 @@ La inspección del equipo encontró nueve problemas y las tres entrevistas de va
       <td>3</td>
       <td>Inspección</td>
       <td>Permitir revertir la decisión mientras el período siga abierto y dejar constancia del cambio en el historial</td>
+      <td>Corregido en el Sprint 3: «Volver a revisar» mientras el pozo no se entregue (pozzo-backend#71, pozzo-mobile#35)</td>
     </tr>
     <tr>
       <td>3</td>
@@ -5545,6 +6118,7 @@ La inspección del equipo encontró nueve problemas y las tres entrevistas de va
       <td>3</td>
       <td>Entrevista</td>
       <td>Dejar como solo lectura lo que la aplicación leyó y, si la persona necesita corregirlo, marcar el aporte como corregido a mano para que la cabeza lo revise</td>
+      <td>Corregido en el Sprint 3: se guarda lo leído y un campo corregido envía el aporte a revisión (pozzo-backend#71, pozzo-mobile#35)</td>
     </tr>
     <tr>
       <td>4</td>
@@ -5554,6 +6128,7 @@ La inspección del equipo encontró nueve problemas y las tres entrevistas de va
       <td>3</td>
       <td>Entrevista</td>
       <td>Decir en el mensaje qué falló y si la entrega quedó registrada, y reintentar sin que la cabeza tenga que repetir la acción a ciegas</td>
+      <td>Corregido en el Sprint 3: ante un error, la aplicación consulta si la entrega quedó registrada (pozzo-mobile#35)</td>
     </tr>
     <tr>
       <td>5</td>
@@ -5563,6 +6138,7 @@ La inspección del equipo encontró nueve problemas y las tres entrevistas de va
       <td>2</td>
       <td>Inspección</td>
       <td>Mostrar el destino de los aportes como tercer requisito de la lista, con su estado, igual que los otros dos</td>
+      <td>Corregido en el Sprint 3 (pozzo-mobile#36)</td>
     </tr>
     <tr>
       <td>6</td>
@@ -5572,6 +6148,7 @@ La inspección del equipo encontró nueve problemas y las tres entrevistas de va
       <td>2</td>
       <td>Inspección</td>
       <td>Repartir la leyenda en dos filas o permitir que se desplace, de modo que todos los estados se lean en pantallas de 360 px</td>
+      <td>Corregido en el Sprint 3: la leyenda pasa a la línea siguiente (pozzo-mobile#32)</td>
     </tr>
     <tr>
       <td>7</td>
@@ -5581,6 +6158,7 @@ La inspección del equipo encontró nueve problemas y las tres entrevistas de va
       <td>2</td>
       <td>Inspección</td>
       <td>Añadir al estado quién lo tiene que revisar y desde qué fecha, como ya se hace con la fecha de corte</td>
+      <td>Corregido en el Sprint 3: indica quién debe revisar y desde cuándo (pozzo-backend#73, pozzo-mobile#36)</td>
     </tr>
     <tr>
       <td>8</td>
@@ -5590,6 +6168,7 @@ La inspección del equipo encontró nueve problemas y las tres entrevistas de va
       <td>2</td>
       <td>Inspección</td>
       <td>Separar los avisos que piden acción, con una llamada a la acción propia, de los que solo informan</td>
+      <td>Corregido en el Sprint 3 (pozzo-mobile#36)</td>
     </tr>
     <tr>
       <td>9</td>
@@ -5599,6 +6178,7 @@ La inspección del equipo encontró nueve problemas y las tres entrevistas de va
       <td>2</td>
       <td>Entrevista</td>
       <td>Mostrar el progreso mientras se inicia la junta y bloquear el botón hasta que termine</td>
+      <td>Pendiente: el botón muestra que carga, pero la espera sigue siendo larga</td>
     </tr>
     <tr>
       <td>10</td>
@@ -5608,6 +6188,7 @@ La inspección del equipo encontró nueve problemas y las tres entrevistas de va
       <td>1</td>
       <td>Inspección</td>
       <td>Mostrar en la tarjeta el mismo conteo que el detalle</td>
+      <td>Corregido en el Sprint 3 (pozzo-mobile#36)</td>
     </tr>
     <tr>
       <td>11</td>
@@ -5617,6 +6198,7 @@ La inspección del equipo encontró nueve problemas y las tres entrevistas de va
       <td>1</td>
       <td>Inspección</td>
       <td>Indicar los nueve dígitos esperados y validar la longitud antes de habilitar «Enviar código»</td>
+      <td>Corregido en el Sprint 3 (pozzo-mobile#36)</td>
     </tr>
     <tr>
       <td>12</td>
@@ -5626,6 +6208,7 @@ La inspección del equipo encontró nueve problemas y las tres entrevistas de va
       <td>1</td>
       <td>Inspección</td>
       <td>Etiquetar el conmutador de tema igual que el de idioma, o añadirle una etiqueta accesible</td>
+      <td>Corregido en el Sprint 3 (pozzo-landing-page#13)</td>
     </tr>
     <tr>
       <td>13</td>
@@ -5635,13 +6218,14 @@ La inspección del equipo encontró nueve problemas y las tres entrevistas de va
       <td>1</td>
       <td>Entrevista</td>
       <td>Proponer por defecto el número de celular de la cuenta como destino de los aportes, y dejar cambiarlo</td>
+      <td>Corregido en el Sprint 3 (pozzo-mobile#36)</td>
     </tr>
   </tbody>
 </table>
 
-Cuatro de los trece problemas son de severidad mayor y los cuatro están en el recorrido del dinero: las dos decisiones de la pantalla de revisión, que no se pueden deshacer y cuya acción de aprobar pesa más que la de rechazar; la posibilidad de reescribir a mano lo que la aplicación leyó del comprobante; y el error que devolvió el primer intento de registrar la entrega del pozo. Los cuatro entran al Sprint Backlog del Sprint 3, porque son los puntos donde una persona podría equivocarse con consecuencias sobre el dinero del grupo. Los nueve restantes, de severidad menor y cosmética, se atienden junto a las historias del bounded context al que pertenecen.
+Cuatro de los trece problemas son de severidad mayor y los cuatro están en el recorrido del dinero: las dos decisiones de la pantalla de revisión, que no se pueden deshacer y cuya acción de aprobar pesa más que la de rechazar; la posibilidad de reescribir a mano lo que la aplicación leyó del comprobante; y el error que devolvió el primer intento de registrar la entrega del pozo. Los cuatro entraron al Sprint Backlog del Sprint 3, porque son los puntos donde una persona podría equivocarse con consecuencias sobre el dinero del grupo, y los cuatro quedaron corregidos. Al 27 de noviembre, doce de los trece problemas están corregidos; sigue pendiente la espera al iniciar la junta. Las correcciones no se volvieron a probar con usuarios: su verificación queda para la siguiente ronda de entrevistas.
 
-Las entrevistas confirmaron además tres decisiones del Capítulo III. El lenguaje de la interfaz usa los términos del Ubiquitous Language: preguntado por si aporte, pozo, turno y fecha de corte significan en la aplicación lo mismo que en su junta, el entrevistado del primer segmento respondió que son los términos que el grupo ya usa. El aviso de que Pozzo no recibe ni retiene el dinero se entendió: las tres personas respondieron sin dudar que el dinero va a la cuenta de quien cobra el turno. Y las veinticuatro tareas de las tres sesiones se completaron, veintitrés de ellas sin ayuda del entrevistador.
+Las entrevistas respaldan además dos decisiones del Capítulo III. El lenguaje de la interfaz usa los términos del Ubiquitous Language: preguntado por si aporte, pozo, turno y fecha de corte significan en la aplicación lo mismo que en su junta, el entrevistado del primer segmento respondió que son los términos que el grupo ya usa. El aviso de que Pozzo no recibe ni retiene el dinero se entendió en la sesión donde la pregunta llegó a la participante: Elizabeth respondió sin dudar que el dinero queda en la cuenta del destinatario. En la sesión de Mariana la respuesta la dio el entrevistador, de modo que esa decisión queda respaldada por una sola respuesta.
 
 Un punto quedó dividido y no se recoge como problema porque las dos reacciones fueron legítimas: el ingreso sin contraseña. Una participante lo consideró más seguro que una contraseña, porque el código llega solo a su celular; otra esperaba un PIN o una verificación en dos pasos. La diferencia sugiere que la pantalla de ingreso no explica que el código SMS ya cumple la función de segundo factor.
 
@@ -5651,7 +6235,7 @@ El video About-the-Product presenta Pozzo a las personas que podrían usarlo: el
 
 ![Cuadro del video About-the-Product de Pozzo](images/chapter_4/about_the_product_video.png){width=85%}
 
-Las escenas de la aplicación salen de las grabaciones de las entrevistas de validación de la sección 4.3.2. Lo que se ve en el celular es lo que hicieron Lionel Chávez, Elizabeth Díaz y Mariana López al usar Pozzo por primera vez, sin indicaciones del entrevistador sobre cómo funcionaba. Las tres personas aceptaron aparecer en el video con su nombre y sus palabras. De las grabaciones se dejaron fuera las partes que mostraban números de celular, la lista de contactos, la galería de fotos y datos de terceros que aparecían en un comprobante. La música de fondo es original y no usa obras de terceros. La Tabla 176 resume las partes del video.
+Las escenas de la aplicación salen de las grabaciones de las entrevistas de validación de la sección 4.3.2. Lo que se ve en el celular es lo que hicieron Lionel Chávez, Elizabeth Díaz y Mariana López al usar Pozzo por primera vez, sin indicaciones del entrevistador sobre cómo funcionaba. Las tres personas aceptaron aparecer en el video con su nombre y sus palabras. De las grabaciones se dejaron fuera las partes que mostraban números de celular, la lista de contactos, la galería de fotos y datos de terceros que aparecían en un comprobante. La música de fondo es original y no usa obras de terceros. La Tabla 183 resume las partes del video.
 
 <table>
   <caption>Contenido del video About-the-Product</caption>
@@ -5703,7 +6287,7 @@ El video About-the-Team presenta al equipo de Kerolabs: una presentación breve 
 
 ![Cuadro del video About-the-Team de Kerolabs](images/chapter_4/about_the_team_video.png){width=85%}
 
-Cada integrante grabó su testimonio por separado, ante cámara, a partir de un guion común en tres partes: las actividades que realizó en el proyecto, el conocimiento nuevo que adquirió y aplicó, que sustenta el logro del ABET – EAC – Student Outcome 7, y las competencias que desarrolló. Lo que cuenta cada uno corresponde a su fila en el cuadro de Student Outcome. La Tabla 177 resume las partes del video.
+Cada integrante grabó su testimonio por separado, ante cámara, a partir de un guion común en tres partes: las actividades que realizó en el proyecto, el conocimiento nuevo que adquirió y aplicó, que sustenta el logro del ABET – EAC – Student Outcome 7, y las competencias que desarrolló. Lo que cuenta cada uno corresponde a su fila en el cuadro de Student Outcome. La Tabla 184 resume las partes del video.
 
 <table>
   <caption>Contenido del video About-the-Team</caption>

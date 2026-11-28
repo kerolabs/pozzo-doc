@@ -59,7 +59,7 @@ La Tabla 1 presenta el registro de versiones del informe.
       <td align="center">2.4</td>
       <td align="center">12/11/2026</td>
       <td align="center">Flores Pinchi, Jose Fernando</td>
-      <td align="center">Validation Interviews: diseño de las entrevistas con tareas que cubren las nueve épicas y evaluación heurística del producto</td>
+      <td align="center">Validation Interviews: diseño de las entrevistas con tareas que cubren las nueve épicas funcionales y evaluación heurística del producto</td>
     </tr>
     <tr>
       <td align="center">2.5</td>
@@ -96,6 +96,12 @@ La Tabla 1 presenta el registro de versiones del informe.
       <td align="center">13/11/2026</td>
       <td align="center">Sanchez Benavente, Leonardo Matias</td>
       <td align="center">Video About-the-Team, con la presentación del equipo y el testimonio de cada integrante</td>
+    </tr>
+    <tr>
+      <td align="center">3.3</td>
+      <td align="center">27/11/2026</td>
+      <td align="center">Flores Pinchi, Jose Fernando</td>
+      <td align="center">Correcciones de la revisión de la AV2: conclusiones con el estado de cada Sprint; Story Points comprometidos, incorporados y completados de los Sprints 1 y 2; significado de un aporte validado; resultados por tarea de las entrevistas, alcance de la validación y estado de los problemas de la evaluación heurística; implementación y revisión por producto; fuente de las cifras del mercado; Sprint Goals en un solo idioma; épicas, glosario y anotaciones de las tablas</td>
     </tr>
   </tbody>
 </table>
@@ -254,7 +260,7 @@ El informe se elabora en el repositorio `pozzo-doc` de la organización Kerolabs
     </tr>
     <tr>
       <td>Flores Pinchi, Jose Fernando</td>
-      <td>Validation Interviews: diseño de las entrevistas con tareas que cubren las nueve épicas, registro de las tres entrevistas realizadas y evaluación heurística del producto con los hallazgos de las entrevistas; Video About-the-Product.</td>
+      <td>Validation Interviews: diseño de las entrevistas con tareas que cubren las nueve épicas funcionales, registro de las tres entrevistas realizadas y evaluación heurística del producto con los hallazgos de las entrevistas; Video About-the-Product.</td>
       <td align="center">3</td>
       <td align="center">10</td>
     </tr>
@@ -357,8 +363,9 @@ El informe se elabora en el repositorio `pozzo-doc` de la organización Kerolabs
 - [4.4. Video About-the-Product](docs/chapter_4.md#44-video-about-the-product)
 - [4.5. Video About-the-Team](docs/chapter_4.md#45-video-about-the-team)
 
-### [Conclusiones](docs/closing.md#conclusiones)
-- [Conclusiones y recomendaciones](docs/closing.md#conclusiones-y-recomendaciones)
+### [Conclusiones y recomendaciones](docs/closing.md#conclusiones-y-recomendaciones)
+- [Conclusiones](docs/closing.md#conclusiones)
+- [Recomendaciones](docs/closing.md#recomendaciones)
 
 ### [Glosario](docs/closing.md#glosario)
 
@@ -421,7 +428,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
     </tr>
     <tr>
       <td></td>
-      <td><b>Flores Pinchi, Jose Fernando</b><br><i>AV2:</i> Diseñó las entrevistas de validación con tareas que recorren las nueve épicas del producto, registró las tres entrevistas realizadas a cabezas de junta y participantes, y sumó sus hallazgos a la evaluación heurística. En la aplicación móvil integró a <code>develop</code> la entrega del pozo con su transferencia, los períodos anteriores y el nuevo ciclo.</td>
+      <td><b>Flores Pinchi, Jose Fernando</b><br><i>AV2:</i> Diseñó las entrevistas de validación con tareas que recorren las nueve épicas funcionales del producto, registró las tres entrevistas realizadas a cabezas de junta y participantes, y sumó sus hallazgos a la evaluación heurística. En la aplicación móvil integró a <code>develop</code> la entrega del pozo con su transferencia, los períodos anteriores y el nuevo ciclo.</td>
       <td></td>
     </tr>
     <tr>
