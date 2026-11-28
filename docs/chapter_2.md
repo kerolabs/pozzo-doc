@@ -3878,7 +3878,7 @@ El diagrama de contexto representa la visión de más alto nivel de Pozzo. Estab
 
 #### 2.5.3.2. Software Architecture Container Level Diagrams
 
-El diagrama de contenedores descompone el sistema Pozzo en sus unidades de software ejecutables y de almacenamiento de datos, definiendo la tecnología empleada por cada contenedor y los límites de comunicación entre ellos (ver Figura 61).
+El diagrama de contenedores descompone el sistema Pozzo en sus unidades de software ejecutables y de almacenamiento de datos, definiendo la tecnología empleada por cada contenedor y los límites de comunicación entre ellos (ver Figura 61). Las dos aplicaciones móviles, la nativa en Kotlin y la multiplataforma en Flutter, consumen los mismos servicios RESTful y guardan cada una su copia local; solo la nativa lee el comprobante con ML Kit y recibe las notificaciones push.
 
 ![Diagrama de contenedores del sistema Pozzo](images/chapter_2/c4_container.png)
 
@@ -3886,7 +3886,7 @@ El diagrama de contenedores descompone el sistema Pozzo en sus unidades de softw
 
 #### 2.5.3.3. Software Architecture Deployment Diagrams
 
-El diagrama de despliegue mapea los contenedores de software sobre los nodos de infraestructura física y en la nube en el entorno de producción, detallando los entornos de ejecución, la distribución de componentes y los mecanismos de conectividad (ver Figura 62).
+El diagrama de despliegue mapea los contenedores de software sobre los nodos de infraestructura física y en la nube en el entorno de producción, detallando los entornos de ejecución, la distribución de componentes y los mecanismos de conectividad (ver Figura 62). En el celular del integrante se instala cualquiera de las dos aplicaciones, ambas distribuidas con Firebase App Distribution.
 
 ![Diagrama de despliegue en producción del sistema Pozzo](images/chapter_2/c4_deployment.png)
 
