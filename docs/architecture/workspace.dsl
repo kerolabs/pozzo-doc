@@ -20,6 +20,10 @@ workspace "Pozzo" "Arquitectura de software de Pozzo con el C4 Model: contexto, 
 
             localStore = container "Almacenamiento local" "Copia de la sesión, la junta vigente y sus períodos para consultar la junta sin conexión." "Room (SQLite)" "Base de datos"
 
+            flutterApp = container "Aplicación Flutter" "La misma experiencia de la cabeza de junta y del participante en Flutter: crear y unirse a juntas, registrar aportes con los datos del comprobante, revisar aportes, entregar el pozo y consultar los avisos." "Flutter, Dart, http, get_it" "Móvil"
+
+            flutterStore = container "Almacenamiento local Flutter" "Copia de la sesión, las juntas y los aportes para consultarlos sin conexión." "sqflite (SQLite)" "Base de datos"
+
             api = container "Servicios RESTful" "Implementa los cinco bounded contexts como módulos: Identity & Access, Savings Groups, Contributions, Notifications y Compliance History. Expone la API documentada con OpenAPI." "Java 21, Spring Boot 4, Spring Security, springdoc-openapi" "API" {
 
                 # Bounded Context: Contributions
@@ -90,6 +94,9 @@ workspace "Pozzo" "Arquitectura de software de Pozzo con el C4 Model: contexto, 
         member -> pozzo.mobile "Se une, registra su aporte con el comprobante y consulta el pozo"
         organizer -> whatsapp "Comparte el enlace de invitación"
         whatsapp -> pozzo.mobile "Abre la aplicación en la junta invitada" "Enlace"
+        organizer -> pozzo.flutterApp "Usa la versión multiplataforma"
+        member -> pozzo.flutterApp "Usa la versión multiplataforma"
+        whatsapp -> pozzo.flutterApp "Abre la aplicación en la junta invitada" "Enlace"
         member -> wallets "Transfiere el aporte y captura el comprobante"
         wallets -> pozzo "Emite comprobante de pago digital para verificación de aportes" "Comprobante digital"
 
@@ -98,6 +105,8 @@ workspace "Pozzo" "Arquitectura de software de Pozzo con el C4 Model: contexto, 
         wallets -> pozzo.mobile "Provee captura del comprobante para extracción con ML Kit" "Captura de pantalla"
         pozzo.mobile -> pozzo.localStore "Guarda la sesión y la copia local de la junta" "Room"
         pozzo.mobile -> pozzo.api "Consume la API: autenticación, juntas, integrantes, turnos, aportes, entrega, historial y registro del dispositivo" "JSON/HTTPS"
+        pozzo.flutterApp -> pozzo.flutterStore "Guarda la sesión y la copia local de las juntas" "sqflite"
+        pozzo.flutterApp -> pozzo.api "Consume la misma API que la aplicación nativa" "JSON/HTTPS"
 
         # Contributions: componentes
         pozzo.mobile -> pozzo.api.contributionsController "Registra, revisa y consulta aportes" "JSON/HTTPS"
@@ -199,6 +208,10 @@ workspace "Pozzo" "Arquitectura de software de Pozzo con el C4 Model: contexto, 
                     containerInstance pozzo.mobile
                     containerInstance pozzo.localStore
                 }
+                deploymentNode "Pozzo Flutter (APK, Firebase App Distribution)" "" "Aplicación instalada" {
+                    containerInstance pozzo.flutterApp
+                    containerInstance pozzo.flutterStore
+                }
             }
             deploymentNode "GitHub Pages" "" "CDN estático" {
                 containerInstance pozzo.landing
@@ -232,7 +245,7 @@ workspace "Pozzo" "Arquitectura de software de Pozzo con el C4 Model: contexto, 
 
         container pozzo "ContenedoresPozzo" "Productos de Pozzo, tecnología de cada uno y cómo se comunican." {
             include *
-            autoLayout tb 300 300
+            autoLayout tb 350 500
         }
 
         component pozzo.api "ComponentesContributions" "Componentes del bounded context Contributions dentro de los servicios RESTful." {
