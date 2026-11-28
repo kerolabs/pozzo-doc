@@ -357,8 +357,9 @@ El informe se elabora en el repositorio `pozzo-doc` de la organización Kerolabs
 - [4.4. Video About-the-Product](docs/chapter_4.md#44-video-about-the-product)
 - [4.5. Video About-the-Team](docs/chapter_4.md#45-video-about-the-team)
 
-### [Conclusiones](docs/closing.md#conclusiones)
-- [Conclusiones y recomendaciones](docs/closing.md#conclusiones-y-recomendaciones)
+### [Conclusiones y recomendaciones](docs/closing.md#conclusiones-y-recomendaciones)
+- [Conclusiones](docs/closing.md#conclusiones)
+- [Recomendaciones](docs/closing.md#recomendaciones)
 
 ### [Glosario](docs/closing.md#glosario)
 
