@@ -3081,7 +3081,7 @@ El Product Backlog reúne las 46 User Stories, las 8 Technical Stories y las 3 S
 
 El orden sigue el Impact Map: primero lo que permite que una junta exista y complete un ciclo (landing page, creación e invitación, turnos, estado del pozo), luego lo que sostiene la validación automática de aportes, después los recordatorios y el historial, y al final la subasta y las historias que amplían la propuesta. Las historias del landing page van en el primer sprint porque el sitio es la puerta de entrada de las cabezas de junta y no depende de que la aplicación exista. La autenticación por SMS no encabeza el backlog: se ubica después del flujo principal de la junta, cuando ya hace falta distinguir a los usuarios.
 
-Los sprints se alinean con los hitos de entrega del proyecto: el Sprint 1 con TB1, el Sprint 2 con AV2 y el Sprint 3 con TB2 (ver Tabla 81).
+Los sprints se alinean con los hitos de entrega del proyecto: el Sprint 1 con TB1, el Sprint 2 con AV2 y el Sprint 3 con TB2 (ver Tabla 81). La columna Sprint registra el Sprint en que se trabajó cada historia. El reparto que se hizo al cierre de la AV1 asignaba 55, 67, 47 y 30 Story Points a cuatro sprints; durante el Sprint 1 se incorporaron 86 Story Points de historias asignadas a los sprints siguientes, de modo que ese Sprint completó 141 (ver la sección 4.2.1.1). Del Sprint 2 se completaron 51 de los 58 Story Points planificados: US27 y SP03 quedaron sin completar y pasan al Sprint 3 (ver la sección 4.2.2.1).
 
 <table>
   <caption>Product Backlog priorizado de Pozzo</caption>

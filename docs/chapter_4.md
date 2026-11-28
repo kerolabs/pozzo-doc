@@ -342,7 +342,9 @@ El diagrama de despliegue del C4 Model resume dónde corre cada contenedor de la
 
 #### 4.2.1.1. Sprint Planning 1
 
-El Sprint 1 cubre la entrega TB1. Reúne las historias que se implementaron en él: las del landing page, de la creación de la junta, de las invitaciones, de los turnos y del estado del pozo, junto con las del acceso con el código SMS, el registro y la validación de aportes, los recordatorios y avisos, y el historial de cumplimiento, además de las Spike Stories de lectura de comprobantes y de notificaciones push. La reunión de Sprint Planning se realizó el 1 de octubre de 2026 por Discord con los cinco integrantes: el equipo acordó el Sprint Goal, redactado con la plantilla de Scrum.org que recomienda el enunciado, y repartió el liderazgo de cada aspecto del Sprint. La Tabla 139 resume la planificación.
+El Sprint 1 cubre la entrega TB1. Al cierre de la AV1, el 18 de septiembre de 2026, el Product Backlog se repartió en cuatro sprints de 55, 67, 47 y 30 Story Points, y el Sprint 1 recibió las historias del landing page, de la creación de la junta, de las invitaciones, de los turnos y del estado del pozo, junto con la Spike Story de lectura de comprobantes. La reunión de Sprint Planning se realizó el 1 de octubre de 2026 por Discord con los cinco integrantes: el equipo confirmó ese alcance de 55 Story Points, acordó el Sprint Goal, redactado con la plantilla de Scrum.org que recomienda el enunciado, y repartió el liderazgo de cada aspecto del Sprint. La Tabla 139 resume la planificación y separa el alcance comprometido del completado.
+
+Durante el Sprint se incorporaron 24 historias que el reparto original asignaba a los Sprints 2, 3 y 4, con 86 Story Points: el acceso con el código SMS, el registro y la validación de aportes, los recordatorios y avisos, el historial de cumplimiento, la cobertura de un aporte y la Spike Story de notificaciones push. Se implementaron junto con el flujo principal de la junta, y al cierre del Sprint estaban desplegados y conectados a la aplicación. Por eso el Sprint 1 terminó con 141 Story Points completados frente a los 55 comprometidos, y el Product Backlog del Capítulo II registra cada historia en el Sprint en que se completó. La {{TAB:Historias incorporadas durante el Sprint 1}} lista las historias incorporadas y el Sprint al que estaban asignadas.
 
 <table>
   <caption>Resumen del Sprint Planning 1</caption>
@@ -396,11 +398,176 @@ El Sprint 1 cubre la entrega TB1. Reúne las historias que se implementaron en �
     </tr>
     <tr>
       <td>Sprint 1 Velocity</td>
-      <td>141 Story Points, los de las historias completadas en el Sprint 1.</td>
+      <td>Comprometidos: 55 Story Points, la capacidad que el equipo asignó al Sprint 1 al repartir el backlog y confirmó en la reunión. Completados: 141 Story Points, los 55 comprometidos y 86 de historias incorporadas durante el Sprint.</td>
     </tr>
     <tr>
       <td>Sum of Story Points</td>
-      <td>141 Story Points: 34 User Stories, 6 Technical Stories y las Spike Stories SP01 y SP02.</td>
+      <td>Comprometidos: 55 Story Points en 14 User Stories, las Technical Stories TS02 y TS03 y la Spike Story SP01. Completados: 141 Story Points en 34 User Stories, 6 Technical Stories y las Spike Stories SP01 y SP02.</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <caption>Historias incorporadas durante el Sprint 1</caption>
+  <colgroup><col width="14%"><col width="56%"><col width="14%"><col width="16%"></colgroup>
+  <thead>
+    <tr>
+      <th>Id</th>
+      <th>Historia</th>
+      <th align="center">Story Points</th>
+      <th align="center">Sprint asignado en la AV1</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>US01</td>
+      <td>Ingresar con el número de celular</td>
+      <td align="center">2</td>
+      <td align="center">Sprint 2</td>
+    </tr>
+    <tr>
+      <td>US02</td>
+      <td>Verificar el código SMS</td>
+      <td align="center">2</td>
+      <td align="center">Sprint 2</td>
+    </tr>
+    <tr>
+      <td>US03</td>
+      <td>Completar el registro</td>
+      <td align="center">2</td>
+      <td align="center">Sprint 2</td>
+    </tr>
+    <tr>
+      <td>US04</td>
+      <td>Mantener la sesión en el dispositivo</td>
+      <td align="center">2</td>
+      <td align="center">Sprint 2</td>
+    </tr>
+    <tr>
+      <td>US05</td>
+      <td>Administrar mi perfil</td>
+      <td align="center">3</td>
+      <td align="center">Sprint 3</td>
+    </tr>
+    <tr>
+      <td>US06</td>
+      <td>Elegir el tema visual</td>
+      <td align="center">1</td>
+      <td align="center">Sprint 4</td>
+    </tr>
+    <tr>
+      <td>US09</td>
+      <td>Consultar y ajustar las reglas de la junta</td>
+      <td align="center">2</td>
+      <td align="center">Sprint 3</td>
+    </tr>
+    <tr>
+      <td>US23</td>
+      <td>Registrar mi aporte con el comprobante</td>
+      <td align="center">5</td>
+      <td align="center">Sprint 2</td>
+    </tr>
+    <tr>
+      <td>US24</td>
+      <td>Revisar los datos leídos del comprobante</td>
+      <td align="center">5</td>
+      <td align="center">Sprint 2</td>
+    </tr>
+    <tr>
+      <td>US25</td>
+      <td>Validación automática del aporte</td>
+      <td align="center">8</td>
+      <td align="center">Sprint 2</td>
+    </tr>
+    <tr>
+      <td>US26</td>
+      <td>Revisar un aporte con inconsistencia</td>
+      <td align="center">3</td>
+      <td align="center">Sprint 2</td>
+    </tr>
+    <tr>
+      <td>US30</td>
+      <td>Saber si mi pozo estará completo</td>
+      <td align="center">2</td>
+      <td align="center">Sprint 2</td>
+    </tr>
+    <tr>
+      <td>US31</td>
+      <td>Consultar la junta sin conexión</td>
+      <td align="center">5</td>
+      <td align="center">Sprint 3</td>
+    </tr>
+    <tr>
+      <td>US34</td>
+      <td>Configurar los recordatorios de la junta</td>
+      <td align="center">2</td>
+      <td align="center">Sprint 3</td>
+    </tr>
+    <tr>
+      <td>US35</td>
+      <td>Recibir avisos de los hechos de la junta</td>
+      <td align="center">3</td>
+      <td align="center">Sprint 3</td>
+    </tr>
+    <tr>
+      <td>US37</td>
+      <td>Registrar la cobertura de un aporte</td>
+      <td align="center">3</td>
+      <td align="center">Sprint 4</td>
+    </tr>
+    <tr>
+      <td>US40</td>
+      <td>Consultar mi historial de cumplimiento</td>
+      <td align="center">3</td>
+      <td align="center">Sprint 3</td>
+    </tr>
+    <tr>
+      <td>US41</td>
+      <td>Compartir mi historial</td>
+      <td align="center">2</td>
+      <td align="center">Sprint 4</td>
+    </tr>
+    <tr>
+      <td>US42</td>
+      <td>Ver el historial de quien se une a mi junta</td>
+      <td align="center">2</td>
+      <td align="center">Sprint 3</td>
+    </tr>
+    <tr>
+      <td>TS01</td>
+      <td>Servicio de autenticación por SMS</td>
+      <td align="center">5</td>
+      <td align="center">Sprint 2</td>
+    </tr>
+    <tr>
+      <td>TS05</td>
+      <td>Servicio de aportes y comprobantes</td>
+      <td align="center">8</td>
+      <td align="center">Sprint 2</td>
+    </tr>
+    <tr>
+      <td>TS07</td>
+      <td>Servicio de recordatorios y notificaciones</td>
+      <td align="center">8</td>
+      <td align="center">Sprint 3</td>
+    </tr>
+    <tr>
+      <td>TS08</td>
+      <td>Servicio de historial de cumplimiento</td>
+      <td align="center">3</td>
+      <td align="center">Sprint 3</td>
+    </tr>
+    <tr>
+      <td>SP02</td>
+      <td>Investigar las notificaciones push y la programación de recordatorios</td>
+      <td align="center">5</td>
+      <td align="center">Sprint 2</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td><b>Total incorporado</b></td>
+      <td align="center"><b>86</b></td>
+      <td></td>
     </tr>
   </tbody>
 </table>
@@ -3946,11 +4113,11 @@ El Sprint 2 cubre la entrega AV2. Reúne las historias que permiten que una junt
     </tr>
     <tr>
       <td>Sprint 2 Velocity</td>
-      <td>58 Story Points planificados, los de las historias de la lista del Sprint 2.</td>
+      <td>Planificados: 58 Story Points, los de las historias de la lista del Sprint 2. Completados: 51 Story Points. US27 (2 Story Points) quedó en curso y SP03 (5 Story Points) no se inició; las dos pasan al Sprint 3.</td>
     </tr>
     <tr>
       <td>Sum of Story Points</td>
-      <td>58 Story Points: 12 User Stories, las Technical Stories TS04 y TS06 y la Spike Story SP03.</td>
+      <td>Planificados: 58 Story Points en 12 User Stories, las Technical Stories TS04 y TS06 y la Spike Story SP03. Completados: 51 Story Points en 11 User Stories y las Technical Stories TS04 y TS06.</td>
     </tr>
   </tbody>
 </table>
@@ -4026,9 +4193,9 @@ Los aspectos del Sprint 2 son los productos que entrega la AV2 y el informe que 
 
 El objetivo del Sprint 2 es que una junta complete su ciclo en Pozzo aunque cambie en el camino, con subastas, deserciones, reemplazos e integrantes que se registran después. El Sprint se organiza en la lista "Sprint 2 (AV2) - 58 SP" del tablero de Trello: <https://trello.com/b/fRocSVZA/pozzo-product-backlog>.
 
-La Tabla 160 relaciona cada historia con sus tareas, su responsable y su estado. Como en el Sprint 1, las tareas de los servicios se obtuvieron de sus pull requests y no se estimaron en horas. Dos tareas completan escenarios de historias del Sprint 1 que necesitaban un endpoint nuevo: el intercambio de turnos de US18 y la desactivación de los recordatorios ya programados de US34.
+La Tabla 160 relaciona cada historia con sus tareas, su responsable y su estado. Como en el Sprint 1, las tareas de los servicios se obtuvieron de sus pull requests y no se estimaron en horas. Dos tareas completan escenarios de historias del Sprint 1 que necesitaban un endpoint nuevo: el intercambio de turnos de US18 (T54) y la desactivación de los recordatorios ya programados de US34 (T67). Son trabajo incorporado durante el Sprint y no suman Story Points, porque sus historias ya se contaron en el Sprint 1.
 
-Las tareas de la aplicación se repartieron entre los cinco integrantes, y cada uno llevó la suya a `develop` en un pull request propio de `kerolabs/pozzo-mobile`; el intercambio de turnos en el calendario entró junto con el cierre de la subasta. Al cierre del Sprint quedan dos tareas abiertas. En el registro en efectivo (T61) falta pedir confirmación cuando el monto difiere del esperado: la aplicación propone lo que debe el integrante y los servicios rechazan un monto distinto. La investigación de Android App Links (T78) no se inició.
+Las tareas de la aplicación se repartieron entre los cinco integrantes, y cada uno llevó la suya a `develop` en un pull request propio de `kerolabs/pozzo-mobile`; el intercambio de turnos en el calendario entró junto con el cierre de la subasta. Al cierre del Sprint quedan dos tareas abiertas, y con ellas dos historias sin completar. En el registro en efectivo (T61) falta pedir confirmación cuando el monto difiere del esperado: la aplicación propone lo que debe el integrante y los servicios rechazan un monto distinto, lo que contradice el criterio de aceptación de US27. Por eso US27 se mantiene pendiente hasta que la aplicación y el servicio cumplan juntos ese criterio. La investigación de Android App Links (T78) no se inició, de modo que SP03 tampoco se completó. Las dos historias, con 7 Story Points, pasan al Sprint 3.
 
 <table>
   <caption>Sprint Backlog del Sprint 2</caption>
