@@ -5189,7 +5189,43 @@ Como en el Sprint 1, cada cambio se trabajó en su propia rama, entró a `develo
 
 ![Contribuciones al repositorio de la aplicación móvil en el Sprint 2](images/chapter_4/insights_sprint2_pozzo-mobile.png){width=65%}
 
-La aplicación móvil repartió su trabajo entre los cinco integrantes, como se propuso al cerrar el Sprint 1: Sanchez y Solis llevaron a `develop` la subasta de turnos, su cierre y el intercambio de turnos; Tirado, el retiro con deshacer, la deserción y el reemplazo; Flores, la entrega del pozo con su transferencia, los períodos anteriores y el nuevo ciclo; y Camargo, el enlace para compartir un aporte. Los servicios RESTful y las páginas de enlaces siguieron a cargo de Camargo, y en el informe participaron Camargo, Flores y Solis. La parte de la propuesta que no se cumplió es repartir también los servicios; para el Sprint 3 se propone que cada integrante implemente en los servicios las historias que lleve en la aplicación, con sus escenarios de aceptación.
+La aplicación móvil repartió su trabajo entre los cinco integrantes, como se propuso al cerrar el Sprint 1: Sanchez y Solis llevaron a `develop` la subasta de turnos, su cierre y el intercambio de turnos; Tirado, el retiro con deshacer, la deserción y el reemplazo; Flores, la entrega del pozo con su transferencia, los períodos anteriores y el nuevo ciclo; y Camargo, el enlace para compartir un aporte. Los servicios RESTful y las páginas de enlaces siguieron a cargo de Camargo, y en el informe participaron Camargo, Flores y Solis. La cantidad de commits no muestra el alcance de cada aporte, porque un commit puede ser una pantalla completa o una corrección de una línea. La {{TAB:Implementación y revisión por producto en el Sprint 2}} muestra en cambio qué pull request implementó cada integrante en cada producto, su tamaño y quién lo revisó e integró a `develop`.
+
+<table>
+  <caption>Implementación y revisión por producto en el Sprint 2</caption>
+  <colgroup><col width="16%"><col width="50%"><col width="34%"></colgroup>
+  <thead>
+    <tr>
+      <th>Producto</th>
+      <th>Implementación</th>
+      <th>Revisión e integración</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Servicios RESTful</td>
+      <td>Camargo: los 19 pull requests del Sprint (pozzo-backend#48 a #66), con la subasta, la deserción y el reemplazo, el intercambio de turnos, la entrega con transferencia, el nuevo ciclo, el enlace para compartir un aporte, los recordatorios diarios y sus pruebas.</td>
+      <td>Sin revisión de otro integrante. Cada pull request pasó el check <code>commit-policy</code> y la suite de pruebas en GitHub Actions, y lo integró el mismo autor.</td>
+    </tr>
+    <tr>
+      <td>Aplicación móvil</td>
+      <td>Sanchez: subasta de turnos, ofertas y aporte del integrante (pozzo-mobile#27, 23 archivos, +844/−15). Solis: cierre de la subasta e intercambio de turnos (#28, 16 archivos, +499/−39). Flores: entrega del pozo con transferencia, períodos anteriores y nuevo ciclo (#25, 19 archivos, +623/−19). Tirado: retiro con deshacer, deserción y reemplazo (#26, 7 archivos, +280/−4). Camargo: enlace para compartir un aporte (#24).</td>
+      <td>Camargo, como líder de la aplicación, revisó e integró los cuatro pull requests de los demás integrantes. Los de Sanchez y Solis tuvieron además la revisión automática de GitHub Copilot.</td>
+    </tr>
+    <tr>
+      <td>Landing page y páginas de enlaces</td>
+      <td>Camargo: videos de la entrega en el landing page (pozzo-landing-page#9 y #11).</td>
+      <td>Sin revisión de otro integrante.</td>
+    </tr>
+    <tr>
+      <td>Informe</td>
+      <td>Camargo: planificación, backlog y evidencias del Sprint 2. Flores: entrevistas de validación, evaluación heurística y video About-the-Product (pozzo-doc#81, #87, #89, #91, #94, #100 y #101). Solis: evidencia de ejecución del Sprint 2 (#88). Sanchez: video About-the-Team (#105).</td>
+      <td>Camargo integró tres pull requests de Flores (#81, #89 y #94); los demás los integró su propio autor.</td>
+    </tr>
+  </tbody>
+</table>
+
+La aplicación móvil fue el único producto donde la implementación se repartió y donde cada cambio lo revisó alguien distinto de su autor. La parte de la propuesta que no se cumplió es repartir también los servicios: siguieron a cargo de un integrante y sin revisión de otro.
 
 
 
