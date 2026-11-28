@@ -97,6 +97,12 @@ La Tabla 1 presenta el registro de versiones del informe.
       <td align="center">Sanchez Benavente, Leonardo Matias</td>
       <td align="center">Video About-the-Team, con la presentación del equipo y el testimonio de cada integrante</td>
     </tr>
+    <tr>
+      <td align="center">3.3</td>
+      <td align="center">27/11/2026</td>
+      <td align="center">Flores Pinchi, Jose Fernando</td>
+      <td align="center">Correcciones de la revisión de la AV2: conclusiones con el estado de cada Sprint; Story Points comprometidos, incorporados y completados de los Sprints 1 y 2; significado de un aporte validado; resultados por tarea de las entrevistas, alcance de la validación y estado de los problemas de la evaluación heurística; implementación y revisión por producto; fuente de las cifras del mercado; Sprint Goals en un solo idioma; épicas, glosario y anotaciones de las tablas</td>
+    </tr>
   </tbody>
 </table>
 
