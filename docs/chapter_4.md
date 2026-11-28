@@ -5337,6 +5337,760 @@ Para el trabajo pendiente, la Tabla 172 reparte cada flujo a quien lo implement�
 
 
 
+<!-- pdf:desde tb2 -->
+
+### 4.2.3. Sprint 3
+
+#### 4.2.3.1. Sprint Planning 3
+
+El Sprint 3 cubre la entrega final, la TB2. Reúne lo que quedó pendiente del Sprint 2, US27 y SP03, las correcciones de los problemas que encontraron las entrevistas de validación, las correcciones que pidió la revisión de la AV2, los planes de la junta y la versión de la aplicación en Flutter. La Tabla 173 resume la planificación.
+
+<table>
+  <caption>Resumen del Sprint Planning 3</caption>
+  <colgroup><col width="32%"><col width="68%"></colgroup>
+  <thead>
+    <tr>
+      <th>Sprint #</th>
+      <th>Sprint 3</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Sprint Planning Background</b></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Date</td>
+      <td>[[PENDIENTE: fecha de la reunión de Sprint Planning 3]]</td>
+    </tr>
+    <tr>
+      <td>Time</td>
+      <td>[[PENDIENTE: hora de la reunión]]</td>
+    </tr>
+    <tr>
+      <td>Location</td>
+      <td>[[PENDIENTE: lugar o medio de la reunión]]. El alcance se toma del tablero "Pozzo - Product Backlog" en Trello: <a href="https://trello.com/b/fRocSVZA/pozzo-product-backlog">https://trello.com/b/fRocSVZA/pozzo-product-backlog</a></td>
+    </tr>
+    <tr>
+      <td>Prepared By</td>
+      <td>[[PENDIENTE: integrante que prepara la planificación]]</td>
+    </tr>
+    <tr>
+      <td>Attendees (to planning meeting)</td>
+      <td>[[PENDIENTE: asistentes a la reunión]]</td>
+    </tr>
+    <tr>
+      <td>Sprint 2 Review Summary</td>
+      <td>La AV2 entregó los servicios RESTful completos, con 66 endpoints y 190 pruebas automatizadas en la versión <code>v0.2.2</code>, y la aplicación con la subasta de turnos, la deserción y el reemplazo, el intercambio de turnos, el integrante sin la aplicación, la entrega del pozo con su transferencia, los períodos anteriores, el nuevo ciclo y el enlace para compartir un aporte. Se completaron 51 de los 58 Story Points planificados: US27 quedó en curso y SP03 no se inició. Las entrevistas de validación encontraron trece problemas de usabilidad, cuatro de severidad mayor en el recorrido del dinero, y la revisión de la AV2 pidió corregir el informe, ajustar US27 y agregar pruebas de la aplicación.</td>
+    </tr>
+    <tr>
+      <td>Sprint 2 Retrospective Summary</td>
+      <td>[[PENDIENTE: lo que el equipo acordó en la retrospectiva del Sprint 2]]</td>
+    </tr>
+    <tr>
+      <td><b>Sprint Goal &amp; User Stories</b></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Sprint 3 Goal</td>
+      <td>[[PENDIENTE: Sprint Goal con la estructura Nuestro enfoque está en / Creemos que esto entrega / Lo confirmaremos cuando]]</td>
+    </tr>
+    <tr>
+      <td>Sprint 3 Velocity</td>
+      <td>[[PENDIENTE: Story Points planificados y completados]]. Pasan del Sprint 2 US27 (2 Story Points) y SP03 (5 Story Points).</td>
+    </tr>
+    <tr>
+      <td>Sum of Story Points</td>
+      <td>[[PENDIENTE: suma de Story Points de las historias del Sprint 3]]</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 4.2.3.2. Aspect Leaders and Collaborators
+
+[[PENDIENTE: Leadership-and-Collaboration Matrix del Sprint 3, con el líder y los colaboradores de los servicios RESTful, la aplicación móvil en Kotlin, la aplicación en Flutter, el landing page y las páginas públicas, los videos y el informe]]
+
+#### 4.2.3.3. Sprint Backlog 3
+
+[[PENDIENTE: captura de la lista del Sprint 3 en el tablero de Trello]]
+
+La Tabla 174 relaciona cada historia con sus tareas, su responsable y su estado. Las tareas se obtuvieron de los pull requests de cada repositorio y, como en los Sprints anteriores, no se estimaron en horas. Varias tareas no tienen una historia propia: las correcciones de la validación, las mejoras de la junta, las pruebas y el informe se agrupan por su tema, y los planes de la junta todavía no tienen una historia en el Product Backlog.
+
+<table>
+  <caption>Sprint Backlog del Sprint 3</caption>
+  <colgroup><col width="7%"><col width="12%"><col width="6%"><col width="13%"><col width="27%"><col width="10%"><col width="16%"><col width="9%"></colgroup>
+  <thead>
+    <tr>
+      <th>User Story Id</th>
+      <th>User Story Title</th>
+      <th>Task Id</th>
+      <th>Task Title</th>
+      <th>Description</th>
+      <th>Estimation (Hours)</th>
+      <th>Assigned To</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>US27</td>
+      <td>Registrar un aporte en efectivo</td>
+      <td>T79</td>
+      <td>Monto distinto en los servicios</td>
+      <td>Servicios: registrar un monto en efectivo distinto del que debe el integrante cuando la cabeza confirma la diferencia (pozzo-backend#75).</td>
+      <td>Sin estimar</td>
+      <td>Flores Pinchi, Jose Fernando</td>
+      <td>Done</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td></td>
+      <td>T80</td>
+      <td>Confirmación en la aplicación</td>
+      <td>Aplicación: pedir a la cabeza que confirme un monto distinto, nombrando los dos montos (pozzo-mobile#37), y enviar esa confirmación a los servicios (pozzo-mobile#39).</td>
+      <td>Sin estimar</td>
+      <td>Camargo Briceño, Joseph Julius; Flores Pinchi, Jose Fernando</td>
+      <td>Done</td>
+    </tr>
+    <tr>
+      <td>SP03</td>
+      <td>Investigar los enlaces de invitación que abren la aplicación</td>
+      <td>T81</td>
+      <td>Enlaces que abren la aplicación</td>
+      <td>Aplicación y páginas públicas: abrir el enlace de invitación en la aplicación instalada con Android App Links, y publicar el archivo que lo autoriza (pozzo-mobile#37, kerolabs.github.io#11).</td>
+      <td>Sin estimar</td>
+      <td>Camargo Briceño, Joseph Julius</td>
+      <td>Done</td>
+    </tr>
+    <tr>
+      <td>US26</td>
+      <td>Revisar un aporte con inconsistencia</td>
+      <td>T82</td>
+      <td>Volver a revisar</td>
+      <td>Servicios y aplicación: devolver a revisión un aporte aprobado o rechazado mientras el pozo del período no se entregue, y dar el mismo peso a aprobar y rechazar (pozzo-backend#71, pozzo-mobile#35).</td>
+      <td>Sin estimar</td>
+      <td>Camargo Briceño, Joseph Julius</td>
+      <td>Done</td>
+    </tr>
+    <tr>
+      <td>US24</td>
+      <td>Revisar los datos leídos del comprobante</td>
+      <td>T83</td>
+      <td>Datos corregidos a mano</td>
+      <td>Servicios y aplicación: guardar lo que leyó la aplicación y enviar a revisión el aporte con algún campo corregido (pozzo-backend#71, pozzo-mobile#35).</td>
+      <td>Sin estimar</td>
+      <td>Camargo Briceño, Joseph Julius</td>
+      <td>Done</td>
+    </tr>
+    <tr>
+      <td>US36</td>
+      <td>Entregar el pozo y abrir el siguiente turno</td>
+      <td>T84</td>
+      <td>Entrega que falla</td>
+      <td>Aplicación: ante un error al entregar el pozo, consultar si la entrega quedó registrada antes de informar la falla (pozzo-mobile#35).</td>
+      <td>Sin estimar</td>
+      <td>Camargo Briceño, Joseph Julius</td>
+      <td>Done</td>
+    </tr>
+    <tr>
+      <td>Validación</td>
+      <td>Problemas menores y cosméticos de la evaluación heurística</td>
+      <td>T85</td>
+      <td>Correcciones de usabilidad</td>
+      <td>Servicios, aplicación y landing page: los problemas 5 a 8 y 10 a 13 de la evaluación heurística (pozzo-backend#73, pozzo-mobile#36, pozzo-landing-page#13).</td>
+      <td>Sin estimar</td>
+      <td>Camargo Briceño, Joseph Julius</td>
+      <td>Done</td>
+    </tr>
+    <tr>
+      <td>US40</td>
+      <td>Consultar mi historial de cumplimiento</td>
+      <td>T86</td>
+      <td>Historial por rol</td>
+      <td>Aplicación: elegir en Historial las juntas que se leen como cabeza o como participante (pozzo-mobile#32).</td>
+      <td>Sin estimar</td>
+      <td>Camargo Briceño, Joseph Julius</td>
+      <td>Done</td>
+    </tr>
+    <tr>
+      <td>US41</td>
+      <td>Compartir mi historial</td>
+      <td>T87</td>
+      <td>Historial compartido por junta</td>
+      <td>Servicios y páginas públicas: mostrar el cumplimiento de cada junta en el historial compartido, sin nombres ni montos (pozzo-backend#67, kerolabs.github.io#9).</td>
+      <td>Sin estimar</td>
+      <td>Camargo Briceño, Joseph Julius</td>
+      <td>Done</td>
+    </tr>
+    <tr>
+      <td>Junta</td>
+      <td>Detalle de la junta y Mis juntas</td>
+      <td>T88</td>
+      <td>Integrantes con su turno y color por rol</td>
+      <td>Aplicación: mostrar a cada integrante con su turno en una sola pestaña y distinguir por color las juntas que el integrante organiza (pozzo-mobile#30 y #31).</td>
+      <td>Sin estimar</td>
+      <td>Camargo Briceño, Joseph Julius</td>
+      <td>Done</td>
+    </tr>
+    <tr>
+      <td>[[PENDIENTE: historia]]</td>
+      <td>Planes de la junta</td>
+      <td>T89</td>
+      <td>Plan gratuito y plan de pago</td>
+      <td>Servicios y aplicación: plan gratuito de una junta de hasta seis integrantes y plan de pago con subasta y sin límite de juntas, sin cobros reales (pozzo-backend#69, pozzo-mobile#34).</td>
+      <td>Sin estimar</td>
+      <td>Camargo Briceño, Joseph Julius</td>
+      <td>Done</td>
+    </tr>
+    <tr>
+      <td>Pruebas</td>
+      <td>Pruebas de la aplicación móvil</td>
+      <td>T90</td>
+      <td>Pruebas unitarias de los flujos principales</td>
+      <td>Aplicación: pruebas de los view models del registro y la revisión de aportes, la subasta, la entrega del pozo, el efectivo y los errores de cada llamada, con un workflow que las ejecuta en cada pull request (pozzo-mobile#40).</td>
+      <td>Sin estimar</td>
+      <td>Flores Pinchi, Jose Fernando</td>
+      <td>Done</td>
+    </tr>
+    <tr>
+      <td>Flutter</td>
+      <td>Aplicación en Flutter</td>
+      <td>T91</td>
+      <td>Aplicación multiplataforma</td>
+      <td>Aplicación en Flutter: inicialización del proyecto y de su integración continua (pozzo-mobile-flutter#1 y #2). [[PENDIENTE: pantallas y flujos implementados]]</td>
+      <td>Sin estimar</td>
+      <td>[[PENDIENTE: responsables]]</td>
+      <td>In Progress</td>
+    </tr>
+    <tr>
+      <td>Informe</td>
+      <td>Correcciones de la revisión de la AV2</td>
+      <td>T92</td>
+      <td>Informe corregido</td>
+      <td>Informe: las trece correcciones de la revisión de la AV2 (pozzo-doc#109).</td>
+      <td>Sin estimar</td>
+      <td>Flores Pinchi, Jose Fernando</td>
+      <td>Done</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td></td>
+      <td>T93</td>
+      <td>Release y despliegue</td>
+      <td>Llevar <code>develop</code> a <code>main</code> y desplegar en Oracle Cloud las versiones <code>v0.2.3</code> a <code>v0.2.6</code> de los servicios (pozzo-backend#68, #70, #72 y #74) y las versiones <code>v0.2.1</code> y <code>v0.3.0</code> de la aplicación (pozzo-mobile#33 y #38). [[PENDIENTE: release de US27 y de las pruebas (pozzo-backend#76, pozzo-mobile#41)]]</td>
+      <td>Sin estimar</td>
+      <td>Camargo Briceño, Joseph Julius; Flores Pinchi, Jose Fernando</td>
+      <td>In Progress</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 4.2.3.4. Development Evidence for Sprint Review
+
+En el Sprint 3 cada cambio se trabajó en su propia rama, entró a `develop` por pull request con los checks en verde y llegó a `main` en un pull request de release. Las tablas siguientes listan los commits de cada repositorio, sin contar los merges.
+
+**Servicios RESTful.** La Tabla 175 lista los 5 commits de `kerolabs/pozzo-backend`, con la rama en la que se hicieron.
+
+<table>
+  <caption>Commits de implementación de pozzo-backend en el Sprint 3</caption>
+  <colgroup><col width="13%"><col width="17%"><col width="11%"><col width="23%"><col width="21%"><col width="15%"></colgroup>
+  <thead>
+    <tr>
+      <th>Repository</th>
+      <th>Branch</th>
+      <th>Commit Id</th>
+      <th>Commit Message</th>
+      <th>Commit Message Body</th>
+      <th>Committed on (Date)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>kerolabs/pozzo-backend</td>
+      <td>fix/minor-validation-problems</td>
+      <td><a href="https://github.com/kerolabs/pozzo-backend/commit/d72251a">d72251a</a></td>
+      <td>feat(contributions): say since when a contribution waits for review</td>
+      <td>The validation found that "En revisión" did not tell a member who had to act or since when. Each member of a period now carries reviewSince, the moment the contribution under review was registered, so the app can say it waits for the organizer and since when.</td>
+      <td>27/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-backend</td>
+      <td>feature/review-and-receipt-safety</td>
+      <td><a href="https://github.com/kerolabs/pozzo-backend/commit/904debf">904debf</a></td>
+      <td>feat(contributions): review a contribution again and flag receipts corrected by hand</td>
+      <td>Two problems the validation interviews found in how money is recorded. The organizer could not take back an approval or a rejection, and the member could rewrite what the application read from a receipt with nothing telling the organizer.</td>
+      <td>27/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-backend</td>
+      <td>feature/group-plans</td>
+      <td><a href="https://github.com/kerolabs/pozzo-backend/commit/b0a29e6">b0a29e6</a></td>
+      <td>feat(savings-groups): add the free and paid plans of a group</td>
+      <td>The business model in the report has a free plan and a fixed fee per group, but the service let anyone create any group. Each group now has a plan. The free plan allows up to six members, one active group per organizer and the turns drawn or agreed; the paid plan lifts those limits and enables the auction.</td>
+      <td>27/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-backend</td>
+      <td>feature/shared-history-by-group</td>
+      <td><a href="https://github.com/kerolabs/pozzo-backend/commit/6731299">6731299</a></td>
+      <td>feat(compliance): show each group in a shared history</td>
+      <td>The public page of a shared history only had the summary across every group. The shared history now also lists each group in the order the member joined it, with its status and the contributions on time, late and covered. It still carries no group name, identifier or amount, since the link is opened by people outside the groups.</td>
+      <td>27/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-backend</td>
+      <td>feature/cash-confirmed-difference</td>
+      <td><a href="https://github.com/kerolabs/pozzo-backend/commit/0d794b4">0d794b4</a></td>
+      <td>feat(contributions): register a cash amount the organizer confirmed</td>
+      <td>US27 lets the organizer register cash for an amount other than what the member owes once the difference is confirmed, but the service rejected any different amount, so the confirmation the app asks for ended in an error.</td>
+      <td>28/11/2026</td>
+    </tr>
+  </tbody>
+</table>
+
+**Aplicación móvil en Kotlin.** La Tabla 176 lista los 14 commits de `kerolabs/pozzo-mobile`.
+
+<table>
+  <caption>Commits de implementación de pozzo-mobile en el Sprint 3</caption>
+  <colgroup><col width="13%"><col width="17%"><col width="11%"><col width="23%"><col width="21%"><col width="15%"></colgroup>
+  <thead>
+    <tr>
+      <th>Repository</th>
+      <th>Branch</th>
+      <th>Commit Id</th>
+      <th>Commit Message</th>
+      <th>Commit Message Body</th>
+      <th>Committed on (Date)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>kerolabs/pozzo-mobile</td>
+      <td>feature/cash-and-app-links</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile/commit/fb7caba">fb7caba</a></td>
+      <td>feat: confirm a different cash amount and open invitation links in the app</td>
+      <td>T61: registering cash for an amount other than what the member owes now asks the organizer to confirm it, naming both amounts, before it is validated.</td>
+      <td>27/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile</td>
+      <td>fix/minor-validation-problems</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile/commit/8369843">8369843</a></td>
+      <td>fix: solve the minor problems the validation found</td>
+      <td>- The checklist to start a group lists the destination of the contributions as its   third requirement, as starting already checks it. - A contribution in review says who has to act and since when: "Te toca revisarlo" for   the organizer, "Lo revisa la cabeza de junta" for everyone else. - Notices that ask for something stand out, with their own button ("Revisar   comprobante", "Registrar aporte", "Volver a registrar"). - The card of a group still to fill says how many members it has and how many are   missing, as the detail does. - The phone field says it takes the 9 digits of the phone. - Without a Yape or Plin number of its own, the profile and a new group propose the   phone of the account.</td>
+      <td>27/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile</td>
+      <td>feature/review-and-receipt-safety</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile/commit/ff7d90e">ff7d90e</a></td>
+      <td>fix(contributions): show corrections by hand and reach the reviewed contributions</td>
+      <td>Reviewing the change on the emulator showed three gaps. The result of a corrected receipt labelled the comparison as "Esperado · EDITED_AMOUNT"; it now compares what Pozzo read with what the member wrote, and the organizer's review lists each correction. The text above the data read from a receipt still invited the member to correct anything. And once nothing was left to review, the button to the reviews disappeared from the pot, so the pot menu now has "Aportes revisados" until the pot is delivered.</td>
+      <td>27/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile</td>
+      <td>feature/review-and-receipt-safety</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile/commit/664c946">664c946</a></td>
+      <td>fix(contributions): make the money steps safer, as the validation found</td>
+      <td>The validation interviews found four major problems where money is recorded.</td>
+      <td>27/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile</td>
+      <td>feature/group-plans</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile/commit/a5f10c8">a5f10c8</a></td>
+      <td>feat(savings-groups): choose the plan of a group and lock its paid features</td>
+      <td>The service now has a free and a paid plan per group. Creating or editing a group ends with the choice of plan: the free one while the group has up to six members and the organizer has no other active free group, the paid one otherwise, with a notice that activating it charges nothing. Choosing the auction for a group on the free plan asks to activate the paid plan first, and the rules of a group show its plan.</td>
+      <td>27/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile</td>
+      <td>feature/history-by-role</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile/commit/d119436">d119436</a></td>
+      <td>feat(compliance-history): choose the groups to read in History by role</td>
+      <td>History only listed the groups the member organizes, so the groups they take part in had no history of their own. The person icon now opens a menu to read the groups as organizer or as participant. A participant sees the contributions of each period of the group; the compliance of every member stays for the organizer, as the API allows.</td>
+      <td>27/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile</td>
+      <td>feature/my-groups-role-colors</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile/commit/f88201a">f88201a</a></td>
+      <td>feat(savings-groups): tell the groups the member organizes by their color</td>
+      <td>Every card in Mis juntas looked the same, so the only way to tell a group the member organizes from one they take part in was the small role chip. The cards of the groups they organize are now filled with the brand's dark orange, with light text and a light role chip, and the ones they take part in stay light.</td>
+      <td>27/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile</td>
+      <td>feature/group-detail-members-turns</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile/commit/4833ab2">4833ab2</a></td>
+      <td>feat(savings-groups): show each member with their turn in one tab</td>
+      <td>The detail of a group split its members and their turns into two tabs, each mostly empty. Once the turns are defined, the Integrantes tab now lists the members in the order they collect, with their turn, cutoff date and role; before that it lists the members as it did. A dropout still shows on their turn and opens the replacement.</td>
+      <td>27/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile</td>
+      <td>test/main-flows</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile/commit/a1d0227">a1d0227</a></td>
+      <td>ci: run the unit tests on every pull request</td>
+      <td>The services already run their suite in GitHub Actions; the app did not. The workflow runs the unit tests of the cloud debug build on every pull request and push to develop and main, and keeps the reports.</td>
+      <td>28/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile</td>
+      <td>test/main-flows</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile/commit/84429c2">84429c2</a></td>
+      <td>test: cover how a call turns errors into messages</td>
+      <td>A successful answer, an error of the backend with its code and message, an answer that is not the backend's, a validation error and a lost connection, which is what every screen shows when something fails.</td>
+      <td>28/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile</td>
+      <td>test/main-flows</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile/commit/b3585a9">b3585a9</a></td>
+      <td>test(contributions): cover the auction, the pot delivery and cash</td>
+      <td>The auction: a bid written with a comma, the message for the highest and for a lower bid, a bid below the minimum, and closing it with the highest bid or the organizer's choice. The delivery: the pot delivered, an answer lost after the delivery was recorded, the last turn closing the cycle, and a delivery not recorded that can be tried again. Cash: the amount owed after an auction, and a different amount sent with the organizer's confirmation.</td>
+      <td>28/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile</td>
+      <td>test/main-flows</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile/commit/a2b5740">a2b5740</a></td>
+      <td>test(contributions): cover registering a receipt and reviewing it</td>
+      <td>Registering: the receipt goes as the app read it, a field corrected by hand travels with what was read so the organizer reviews it, a receipt the app cannot read is completed by hand, the contribution is kept when its image fails, and a rejected receipt keeps the data to try again.</td>
+      <td>28/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile</td>
+      <td>test/main-flows</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile/commit/fedda2d">fedda2d</a></td>
+      <td>test: add the support to test the view models</td>
+      <td>The app had no way to test its view models: their coroutines run on Android's main thread and they read from the services. The tests get kotlinx-coroutines-test and Mockito, the Android classes a view model only passes along return default values on the JVM, and a test package gives repositories in memory, sample data and a rule that runs the coroutines on the test thread.</td>
+      <td>28/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile</td>
+      <td>fix/cash-confirmed-difference</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile/commit/682109a">682109a</a></td>
+      <td>fix(contributions): send the confirmed cash difference to the service</td>
+      <td>When the organizer confirms a cash amount other than what the member owes, the app showed the confirmation but sent the same request as before, so the service answered AMOUNT_MISMATCH. The request now carries differenceConfirmed, which the service needs to register that amount.</td>
+      <td>28/11/2026</td>
+    </tr>
+  </tbody>
+</table>
+
+**Landing page y páginas públicas.** Las Tabla 177 y Tabla 178 listan los commits del landing page y de las páginas que abren los enlaces que comparte Pozzo.
+
+<table>
+  <caption>Commits de implementación de pozzo-landing-page en el Sprint 3</caption>
+  <colgroup><col width="13%"><col width="17%"><col width="11%"><col width="23%"><col width="21%"><col width="15%"></colgroup>
+  <thead>
+    <tr>
+      <th>Repository</th>
+      <th>Branch</th>
+      <th>Commit Id</th>
+      <th>Commit Message</th>
+      <th>Commit Message Body</th>
+      <th>Committed on (Date)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>kerolabs/pozzo-landing-page</td>
+      <td>fix/minor-validation-problems</td>
+      <td><a href="https://github.com/kerolabs/pozzo-landing-page/commit/7759d6c">7759d6c</a></td>
+      <td>fix: show the label of the theme switch as a tooltip</td>
+      <td>The validation found the theme switch was an icon without a visible label, next to a language switch that has one. The button now repeats its accessible label ("Tema: claro" or "Tema: oscuro") as its title.</td>
+      <td>27/11/2026</td>
+    </tr>
+  </tbody>
+</table>
+
+<table>
+  <caption>Commits de implementación de kerolabs.github.io en el Sprint 3</caption>
+  <colgroup><col width="13%"><col width="17%"><col width="11%"><col width="23%"><col width="21%"><col width="15%"></colgroup>
+  <thead>
+    <tr>
+      <th>Repository</th>
+      <th>Branch</th>
+      <th>Commit Id</th>
+      <th>Commit Message</th>
+      <th>Commit Message Body</th>
+      <th>Committed on (Date)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>kerolabs/kerolabs.github.io</td>
+      <td>feature/app-links</td>
+      <td><a href="https://github.com/kerolabs/kerolabs.github.io/commit/b1a06fe">b1a06fe</a></td>
+      <td>feat: let invitation links open the installed app</td>
+      <td>Publishes .well-known/assetlinks.json with the certificate of the release of the app, so Android verifies that pozzo can open the links of kerolabs.github.io/unirme. Without the app the link keeps opening this page.</td>
+      <td>27/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/kerolabs.github.io</td>
+      <td>feature/shared-history-by-group</td>
+      <td><a href="https://github.com/kerolabs/kerolabs.github.io/commit/2210f28">2210f28</a></td>
+      <td>feat: list each group in a shared history</td>
+      <td>The page that opens a shared history now lists every group the member is in, numbered in the order they joined, with its status, the contributions on time and the late or covered ones. The backend sends no group names, so the page names them Junta 1, Junta 2 and so on, and the note under the card says so. The stylesheet carries a version so browsers fetch the new list styles.</td>
+      <td>27/11/2026</td>
+    </tr>
+  </tbody>
+</table>
+
+**Aplicación en Flutter.** La versión multiplataforma de Pozzo está en `kerolabs/pozzo-mobile-flutter`, creado en este Sprint. La Tabla 179 lista sus commits hasta ahora. [[PENDIENTE: commits de las pantallas de Flutter cuando se integren a develop]]
+
+<table>
+  <caption>Commits de implementación de pozzo-mobile-flutter en el Sprint 3</caption>
+  <colgroup><col width="13%"><col width="17%"><col width="11%"><col width="23%"><col width="21%"><col width="15%"></colgroup>
+  <thead>
+    <tr>
+      <th>Repository</th>
+      <th>Branch</th>
+      <th>Commit Id</th>
+      <th>Commit Message</th>
+      <th>Commit Message Body</th>
+      <th>Committed on (Date)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>docs/standalone-readme</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/f48ccd5">f48ccd5</a></td>
+      <td>docs: present the Flutter application on its own</td>
+      <td>The README described the application through the native Android one and the theme said it copied its colors. The Flutter application is a version of its own: the README now presents it by itself, with the services it consumes, and the theme points only to the Pozzo style guide.</td>
+      <td>27/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>ci/pin-flutter-version</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/1a7ae61">1a7ae61</a></td>
+      <td>ci: run the checks on the Flutter version of the team</td>
+      <td>The Flutter workflow took the latest stable release, 3.50.1, which deprecates package:flutter/material.dart, so flutter analyze failed on code that is clean on 3.47.7, the version the team uses. The workflow now pins 3.47.7 and the README states it.</td>
+      <td>27/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>develop</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/f0cee7e">f0cee7e</a></td>
+      <td>chore: initialize the Flutter application of Pozzo</td>
+      <td>The course asks for a cross-platform application besides the native Android one, and the professor's example sets its layout: lib/core for what every feature shares and one folder per feature in application, domain, infrastructure and presentation layers, with http, get_it and sqflite.</td>
+      <td>27/11/2026</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 4.2.3.5. Testing Suite Evidence for Sprint Review
+
+**Servicios RESTful.** La suite creció con cada pull request del Sprint. Se agregaron una clase y 13 métodos de pruebas unitarias y siete escenarios de aceptación, con lo que la suite llega a 17 clases de pruebas unitarias con 113 métodos, 3 clases de integración con 15 métodos y 82 escenarios de aceptación. La Tabla 180 indica qué cambió. El workflow `Tests` de GitHub Actions las ejecuta en cada pull request y en cada push a `develop` y `main`.
+
+<table>
+  <caption>Pruebas de los servicios agregadas en el Sprint 3</caption>
+  <colgroup><col width="30%"><col width="14%"><col width="56%"></colgroup>
+  <thead>
+    <tr>
+      <th>Clase o archivo</th>
+      <th>Agregadas</th>
+      <th>Comportamiento</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>MemberRecordTest</code></td>
+      <td>3 métodos</td>
+      <td>El cumplimiento de cada junta en el historial: aportes por tipo, juntas completadas y el orden de las juntas (clase nueva, pozzo-backend#67)</td>
+    </tr>
+    <tr>
+      <td><code>ContributionTest</code></td>
+      <td>4 métodos</td>
+      <td>Volver a revisar un aporte aprobado o rechazado, y el comprobante corregido a mano que pasa a revisión (pozzo-backend#71)</td>
+    </tr>
+    <tr>
+      <td><code>PeriodTest</code></td>
+      <td>2 métodos</td>
+      <td>Volver a revisar un aporte aprobado hace que el integrante vuelva a deber el período, y nada se deshace una vez entregado el pozo (pozzo-backend#71)</td>
+    </tr>
+    <tr>
+      <td><code>SavingsGroupTest</code></td>
+      <td>4 métodos</td>
+      <td>Los límites del plan gratuito, la subasta solo en el plan de pago y el cambio de plan antes de iniciar (pozzo-backend#69)</td>
+    </tr>
+    <tr>
+      <td><code>ts02-savings-groups.feature</code></td>
+      <td>3 escenarios</td>
+      <td>Límite de seis integrantes y una junta activa en el plan gratuito, y activación del plan de pago (pozzo-backend#69)</td>
+    </tr>
+    <tr>
+      <td><code>ts05-contributions-and-receipts.feature</code></td>
+      <td>4 escenarios</td>
+      <td>Volver a revisar una aprobación, el comprobante corregido a mano, y el monto en efectivo distinto sin y con confirmación (pozzo-backend#71 y #75)</td>
+    </tr>
+  </tbody>
+</table>
+
+**Aplicación móvil en Kotlin.** La aplicación cerró el Sprint 2 sin pruebas de sus flujos. En este Sprint se agregaron 34 pruebas unitarias de los view models del registro y la revisión de aportes, la subasta, la entrega del pozo, el efectivo y los errores de cada llamada (pozzo-mobile#40), descritas en la sección 4.2.2.5 junto con sus límites. Las 37 pruebas de la aplicación pasan, y el workflow `Tests` las ejecuta en cada pull request.
+
+**Aplicación en Flutter.** [[PENDIENTE: pruebas de la aplicación en Flutter]]
+
+#### 4.2.3.6. Execution Evidence for Sprint Review
+
+[[PENDIENTE: capturas de las pantallas del Sprint 3: volver a revisar un aporte, el comprobante corregido a mano, el efectivo con monto distinto, los planes de la junta, el historial por rol y el enlace que abre la aplicación]]
+
+[[PENDIENTE: enlace al video del flujo de navegación de la aplicación del Sprint 3]]
+
+#### 4.2.3.7. Services Documentation Evidence for Sprint Review
+
+En este Sprint se documentaron con OpenAPI tres endpoints nuevos, con lo que los servicios suman 69. Además, el endpoint del aporte en efectivo recibe el campo opcional `differenceConfirmed`, y el del historial compartido devuelve el cumplimiento de cada junta. La documentación se genera desde el código y está publicada en Swagger UI: <https://api-kerolabs.duckdns.org/swagger-ui/index.html>. La Tabla 181 lista los endpoints nuevos.
+
+<table>
+  <caption>Endpoints documentados en el Sprint 3</caption>
+  <colgroup><col width="10%"><col width="40%"><col width="50%"></colgroup>
+  <thead>
+    <tr>
+      <th>Método</th>
+      <th>Ruta</th>
+      <th>Qué hace</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>POST</td>
+      <td><code>/contributions/{contributionId}/review/reopen</code></td>
+      <td>Devuelve a revisión un aporte aprobado o rechazado mientras el pozo del período no se entregue</td>
+    </tr>
+    <tr>
+      <td>GET</td>
+      <td><code>/periods/{periodId}/contributions/reviewed</code></td>
+      <td>Lista los aportes aprobados o rechazados del período que todavía se pueden volver a revisar</td>
+    </tr>
+    <tr>
+      <td>POST</td>
+      <td><code>/groups/{groupId}/plan/paid</code></td>
+      <td>Pasa al plan de pago una junta que no ha iniciado, sin cobro real</td>
+    </tr>
+  </tbody>
+</table>
+
+[[PENDIENTE: captura de Swagger UI con los endpoints del Sprint 3]]
+
+#### 4.2.3.8. Software Deployment Evidence for Sprint Review
+
+El despliegue no cambió de infraestructura: los servicios siguen en la instancia de Oracle Cloud, y el workflow `Deploy` los publica en cada push a `main`. En este Sprint llegaron a producción las versiones `v0.2.3` (historial compartido por junta), `v0.2.4` (planes de la junta), `v0.2.5` (volver a revisar y comprobantes corregidos a mano) y `v0.2.6` (desde cuándo espera un aporte en revisión). La aplicación en Kotlin quedó marcada como `v0.2.1` y `v0.3.0`, y el landing page y las páginas públicas se publicaron en GitHub Pages con sus correcciones. [[PENDIENTE: versión de los servicios y de la aplicación con US27 y las pruebas (pozzo-backend#76, pozzo-mobile#41)]] [[PENDIENTE: distribución de la aplicación en Flutter]]
+
+#### 4.2.3.9. Team Collaboration Insights during Sprint
+
+La Tabla 182 muestra los commits de cada integrante por repositorio desde el inicio del Sprint 3, sin contar los merges. Se actualiza al cierre del Sprint, cuando se integre la aplicación en Flutter. [[PENDIENTE: capturas de la pestaña Insights de los repositorios en el Sprint 3]]
+
+<table>
+  <caption>Commits de cada integrante por repositorio en el Sprint 3</caption>
+  <colgroup><col width="25%"><col width="12%"><col width="12%"><col width="12%"><col width="13%"><col width="13%"><col width="13%"></colgroup>
+  <thead>
+    <tr>
+      <th>Integrante</th>
+      <th>Landing page</th>
+      <th>Páginas de enlaces</th>
+      <th>Servicios RESTful</th>
+      <th>Aplicación en Kotlin</th>
+      <th>Aplicación en Flutter</th>
+      <th>Informe</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Camargo Briceño, Joseph Julius</td>
+      <td>1</td>
+      <td>2</td>
+      <td>4</td>
+      <td>8</td>
+      <td>3</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>Flores Pinchi, Jose Fernando</td>
+      <td>0</td>
+      <td>0</td>
+      <td>1</td>
+      <td>6</td>
+      <td>0</td>
+      <td>12</td>
+    </tr>
+    <tr>
+      <td>Sanchez Benavente, Leonardo Matias</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>Solis Campos, Estefano Sebastian</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+    </tr>
+    <tr>
+      <td>Tirado Carrera, Gabriela Luciana</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+La Tabla 183 muestra qué implementó cada integrante en cada producto y quién lo integró.
+
+<table>
+  <caption>Implementación y revisión por producto en el Sprint 3</caption>
+  <colgroup><col width="16%"><col width="50%"><col width="34%"></colgroup>
+  <thead>
+    <tr>
+      <th>Producto</th>
+      <th>Implementación</th>
+      <th>Revisión e integración</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Servicios RESTful</td>
+      <td>Camargo: historial compartido por junta, planes de la junta, volver a revisar y comprobantes corregidos a mano, y desde cuándo espera un aporte en revisión (pozzo-backend#67, #69, #71 y #73). Flores: monto en efectivo confirmado (#75).</td>
+      <td>Los pull requests de Camargo los integró su autor. El de Flores pasó la suite completa en GitHub Actions y lo integró su autor.</td>
+    </tr>
+    <tr>
+      <td>Aplicación en Kotlin</td>
+      <td>Camargo: integrantes con su turno, color por rol, historial por rol, planes, revisión y comprobantes, problemas menores, efectivo y enlaces que abren la aplicación (pozzo-mobile#30 a #32 y #34 a #37). Flores: envío de la confirmación del efectivo y pruebas unitarias (#39 y #40).</td>
+      <td>Los pull requests los integró su propio autor; los de Flores pasaron el workflow de pruebas.</td>
+    </tr>
+    <tr>
+      <td>Aplicación en Flutter</td>
+      <td>[[PENDIENTE: integrantes que implementan la aplicación en Flutter]]</td>
+      <td>[[PENDIENTE: revisión]]</td>
+    </tr>
+    <tr>
+      <td>Landing page y páginas públicas</td>
+      <td>Camargo: etiqueta del conmutador de tema, historial compartido por junta y enlaces que abren la aplicación (pozzo-landing-page#13, kerolabs.github.io#9 y #11).</td>
+      <td>Sin revisión de otro integrante.</td>
+    </tr>
+    <tr>
+      <td>Informe</td>
+      <td>Flores: correcciones de la revisión de la AV2 y sección del Sprint 3 (pozzo-doc#109). [[PENDIENTE: aportes de los demás integrantes al informe de la TB2]]</td>
+      <td>Integrado por su autor.</td>
+    </tr>
+  </tbody>
+</table>
+
+[[PENDIENTE: cómo se cumplió en el Sprint 3 la distribución de las funcionalidades y pruebas pendientes de la sección 4.2.2.9]]
+
+<!-- pdf:desde av2 -->
+
 ## 4.3. Validation Interviews
 
 Las entrevistas del Capítulo II sirvieron para descubrir el problema: cómo se administran hoy las juntas y dónde duele. Estas sirven para lo contrario, comprobar si lo construido en los Sprints 1 y 2 resuelve ese dolor. Se entrevista a los mismos dos segmentos, cabezas de junta y participantes, pero ahora con el producto delante: el landing page publicado y la aplicación móvil instalada en un celular Android. La diferencia de método es que el peso no está en lo que la persona dice, sino en lo que hace: cada entrevista incluye tareas que el entrevistado intenta completar sin ayuda mientras el entrevistador observa dónde duda, dónde se equivoca y qué entiende de lo que ve.
@@ -5349,7 +6103,7 @@ La entrevista dura unos treinta minutos y se realiza de forma presencial o por v
 
 La sesión se estructura en cinco momentos: saludo y consentimiento; preguntas de contexto para situar a la persona y su junta actual; las tareas guiadas, que son el centro de la entrevista; las preguntas posteriores, que recogen lo que la persona entendió y lo que le faltó; y el cierre. Durante las tareas el entrevistador no guía ni corrige: solo enuncia la tarea y pide a la persona que piense en voz alta. Si la persona se bloquea más de un minuto, se anota el bloqueo y se da la pista mínima para continuar.
 
-De cada tarea se registran cuatro datos: el resultado, cuánto tardó, en qué pantalla dudó y qué dijo mientras la hacía. El resultado distingue cinco casos: completada al primer intento, sin ayuda; completada con una indicación del entrevistador; completada en parte, cuando no cumple todo el criterio de éxito, con la anotación de si hubo un error antes; no completada; y no realizada, cuando la persona no llegó a intentarla o la respuesta la dio el entrevistador. El tiempo se mide sobre la grabación, desde que el entrevistador termina de enunciar la tarea hasta que la persona la da por resuelta, e incluye las esperas del sistema, como la llegada del código SMS. La Tabla 173 reúne las tareas de cada segmento, la pantalla en la que ocurren, las historias de usuario que ejercitan, lo que cada una valida y el criterio con el que se considera superada. Entre las dieciséis cubren las nueve épicas funcionales del Product Backlog (EP01 a EP09) y el landing page (EP10). Las otras dos épicas, EP11 y EP12, agrupan las Technical Stories y las Spike Stories, que no se validan con usuarios.
+De cada tarea se registran cuatro datos: el resultado, cuánto tardó, en qué pantalla dudó y qué dijo mientras la hacía. El resultado distingue cinco casos: completada al primer intento, sin ayuda; completada con una indicación del entrevistador; completada en parte, cuando no cumple todo el criterio de éxito, con la anotación de si hubo un error antes; no completada; y no realizada, cuando la persona no llegó a intentarla o la respuesta la dio el entrevistador. El tiempo se mide sobre la grabación, desde que el entrevistador termina de enunciar la tarea hasta que la persona la da por resuelta, e incluye las esperas del sistema, como la llegada del código SMS. La Tabla 184 reúne las tareas de cada segmento, la pantalla en la que ocurren, las historias de usuario que ejercitan, lo que cada una valida y el criterio con el que se considera superada. Entre las dieciséis cubren las nueve épicas funcionales del Product Backlog (EP01 a EP09) y el landing page (EP10). Las otras dos épicas, EP11 y EP12, agrupan las Technical Stories y las Spike Stories, que no se validan con usuarios.
 
 <table>
   <caption>Tareas de validación por segmento</caption>
@@ -5532,7 +6286,7 @@ Al cerrar se agradece la participación, se pregunta si la persona quiere añadi
 
 - **Primera entrevista**
 
-La Tabla 174 presenta la ficha de la entrevista de validación a Lionel Chávez.
+La Tabla 185 presenta la ficha de la entrevista de validación a Lionel Chávez.
 
 <table>
   <caption>Ficha de la entrevista de validación a Lionel Chávez</caption>
@@ -5578,7 +6332,7 @@ La Tabla 174 presenta la ficha de la entrevista de validación a Lionel Chávez.
     </tr>
     <tr>
       <td><b>Resultado de las tareas</b></td>
-      <td>Tres al primer intento: crear la junta, invitar, y repartir los turnos e iniciar. Dos con una indicación del entrevistador: resolver el comprobante que no coincidía y leer el estado del pozo. La entrega del pozo, en parte y después de un error. Averiguar los recordatorios no se completó, y el cierre de la junta no se realizó (ver Tabla 175).</td>
+      <td>Tres al primer intento: crear la junta, invitar, y repartir los turnos e iniciar. Dos con una indicación del entrevistador: resolver el comprobante que no coincidía y leer el estado del pozo. La entrega del pozo, en parte y después de un error. Averiguar los recordatorios no se completó, y el cierre de la junta no se realizó (ver Tabla 186).</td>
     </tr>
     <tr>
       <td><b>Observaciones</b></td>
@@ -5591,7 +6345,7 @@ La Figura 168 muestra la captura de la entrevista a Lionel Chávez.
 
 ![Captura de la entrevista de validación a Lionel Chávez](images/chapter_4/validacion_lionel_chavez.png){width=90%}
 
-Lionel es el único entrevistado del segmento de cabezas de junta. Administra la suya con una hoja a mano, que es el escenario que describió el Capítulo II, y recorrió una junta desde su creación hasta la entrega del primer pozo. Las tareas de configuración (crear, invitar, repartir los turnos e iniciar) las resolvió al primer intento. Las que tocan el dinero necesitaron más: al comprobante que no coincidía lo identificó solo, pero decidió después de una explicación, y la entrega del pozo falló al primer intento. Dos observaciones suyas se recogen como problemas en la evaluación heurística: el error que devolvió la entrega y la espera sin indicador al iniciar la junta. La Tabla 175 detalla el resultado de cada tarea.
+Lionel es el único entrevistado del segmento de cabezas de junta. Administra la suya con una hoja a mano, que es el escenario que describió el Capítulo II, y recorrió una junta desde su creación hasta la entrega del primer pozo. Las tareas de configuración (crear, invitar, repartir los turnos e iniciar) las resolvió al primer intento. Las que tocan el dinero necesitaron más: al comprobante que no coincidía lo identificó solo, pero decidió después de una explicación, y la entrega del pozo falló al primer intento. Dos observaciones suyas se recogen como problemas en la evaluación heurística: el error que devolvió la entrega y la espera sin indicador al iniciar la junta. La Tabla 186 detalla el resultado de cada tarea.
 
 <table>
   <caption>Resultados por tarea de la entrevista a Lionel Chávez</caption>
@@ -5679,7 +6433,7 @@ Lionel es el único entrevistado del segmento de cabezas de junta. Administra la
 
 - **Primera entrevista**
 
-La Tabla 176 presenta la ficha de la entrevista de validación a Elizabeth Díaz.
+La Tabla 187 presenta la ficha de la entrevista de validación a Elizabeth Díaz.
 
 <table>
   <caption>Ficha de la entrevista de validación a Elizabeth Díaz</caption>
@@ -5725,7 +6479,7 @@ La Tabla 176 presenta la ficha de la entrevista de validación a Elizabeth Díaz
     </tr>
     <tr>
       <td><b>Resultado de las tareas</b></td>
-      <td>Cuatro al primer intento: registrar el aporte, comprobar que quedó validado, explicar dónde queda su dinero y consultar su historial. Tres con una indicación del entrevistador: entrar, unirse a la junta y decir cuánto recibirá. Compartir su historial, en parte (ver Tabla 177).</td>
+      <td>Cuatro al primer intento: registrar el aporte, comprobar que quedó validado, explicar dónde queda su dinero y consultar su historial. Tres con una indicación del entrevistador: entrar, unirse a la junta y decir cuánto recibirá. Compartir su historial, en parte (ver Tabla 188).</td>
     </tr>
     <tr>
       <td><b>Observaciones</b></td>
@@ -5738,7 +6492,7 @@ La Figura 169 muestra la captura de la entrevista a Elizabeth Díaz.
 
 ![Captura de la entrevista de validación a Elizabeth Díaz](images/chapter_4/validacion_elizabeth_diaz.png){width=90%}
 
-Elizabeth resolvió sola las tareas de su aporte y de su historial, y necesitó indicaciones al entrar y al buscar cuánto recibiría (ver Tabla 177). Lo relevante de su sesión no está en lo que le costó, sino en lo que preguntó al final: si los campos que la aplicación lee del comprobante se pueden corregir a mano, qué impide que alguien escriba un monto que el comprobante no dice. La pregunta la planteó ella, sin que se le sugiriera, y es la que origina el problema de mayor severidad que añadió esta ronda de entrevistas.
+Elizabeth resolvió sola las tareas de su aporte y de su historial, y necesitó indicaciones al entrar y al buscar cuánto recibiría (ver Tabla 188). Lo relevante de su sesión no está en lo que le costó, sino en lo que preguntó al final: si los campos que la aplicación lee del comprobante se pueden corregir a mano, qué impide que alguien escriba un monto que el comprobante no dice. La pregunta la planteó ella, sin que se le sugiriera, y es la que origina el problema de mayor severidad que añadió esta ronda de entrevistas.
 
 <table>
   <caption>Resultados por tarea de la entrevista a Elizabeth Díaz</caption>
@@ -5824,7 +6578,7 @@ Elizabeth resolvió sola las tareas de su aporte y de su historial, y necesitó 
 
 - **Segunda entrevista**
 
-La Tabla 178 presenta la ficha de la entrevista de validación a Mariana López.
+La Tabla 189 presenta la ficha de la entrevista de validación a Mariana López.
 
 <table>
   <caption>Ficha de la entrevista de validación a Mariana López</caption>
@@ -5870,7 +6624,7 @@ La Tabla 178 presenta la ficha de la entrevista de validación a Mariana López.
     </tr>
     <tr>
       <td><b>Resultado de las tareas</b></td>
-      <td>Una al primer intento: registrar el aporte. Cuatro con una indicación del entrevistador: entrar, unirse a la junta, comprobar que su aporte quedó validado y consultar su historial. Decir cuándo cobra, en parte. Explicar dónde queda su dinero y compartir su historial no se realizaron, porque la respuesta la dio el entrevistador (ver Tabla 179).</td>
+      <td>Una al primer intento: registrar el aporte. Cuatro con una indicación del entrevistador: entrar, unirse a la junta, comprobar que su aporte quedó validado y consultar su historial. Decir cuándo cobra, en parte. Explicar dónde queda su dinero y compartir su historial no se realizaron, porque la respuesta la dio el entrevistador (ver Tabla 190).</td>
     </tr>
     <tr>
       <td><b>Observaciones</b></td>
@@ -5883,7 +6637,7 @@ La Figura 170 muestra la captura de la entrevista a Mariana López.
 
 ![Captura de la entrevista de validación a Mariana López](images/chapter_4/validacion_mariana_lopez.png){width=90%}
 
-Mariana resolvió sola el registro de su aporte, y en el resto necesitó indicaciones o la respuesta la dio el entrevistador, que en esta sesión intervino más que en las otras (ver Tabla 179). Su sesión aporta el contraste sobre el ingreso sin contraseña: donde Elizabeth lo vio más seguro que una contraseña, Mariana esperaba un PIN o una verificación en dos pasos. Las dos reacciones son legítimas, y la diferencia sugiere que la pantalla de ingreso no explica que el código SMS ya cumple esa función. También fue quien expresó con más claridad el valor de la lectura automática del comprobante, que no esperaba.
+Mariana resolvió sola el registro de su aporte, y en el resto necesitó indicaciones o la respuesta la dio el entrevistador, que en esta sesión intervino más que en las otras (ver Tabla 190). Su sesión aporta el contraste sobre el ingreso sin contraseña: donde Elizabeth lo vio más seguro que una contraseña, Mariana esperaba un PIN o una verificación en dos pasos. Las dos reacciones son legítimas, y la diferencia sugiere que la pantalla de ingreso no explica que el código SMS ya cumple esa función. También fue quien expresó con más claridad el valor de la lectura automática del comprobante, que no esperaba.
 
 <table>
   <caption>Resultados por tarea de la entrevista a Mariana López</caption>
@@ -5972,7 +6726,7 @@ El resultado muestra también un límite del método. El protocolo de la secció
 
 ### 4.3.3. Evaluaciones según heurísticas
 
-El equipo realizó una evaluación heurística del producto construido. Es una inspección hecha por el propio equipo, sin usuarios, en la que cada integrante recorre las tareas de la Tabla 173 buscando dónde la interfaz incumple un principio de usabilidad. No sustituye a las entrevistas, porque un equipo no puede sorprenderse con su propio producto, pero encuentra antes los problemas que no hace falta un usuario para detectar. Los hallazgos se contrastaron con las diez heurísticas de Nielsen [@nielsen1994heuristics], las mismas con las que se justificaron los principios de diseño del Capítulo III. La Tabla 180 presenta la cabecera de la evaluación.
+El equipo realizó una evaluación heurística del producto construido. Es una inspección hecha por el propio equipo, sin usuarios, en la que cada integrante recorre las tareas de la Tabla 184 buscando dónde la interfaz incumple un principio de usabilidad. No sustituye a las entrevistas, porque un equipo no puede sorprenderse con su propio producto, pero encuentra antes los problemas que no hace falta un usuario para detectar. Los hallazgos se contrastaron con las diez heurísticas de Nielsen [@nielsen1994heuristics], las mismas con las que se justificaron los principios de diseño del Capítulo III. La Tabla 191 presenta la cabecera de la evaluación.
 
 <table>
   <caption>Cabecera de la evaluación heurística</caption>
@@ -6014,7 +6768,7 @@ El equipo realizó una evaluación heurística del producto construido. Es una i
     </tr>
     <tr>
       <td><b>Alcance</b></td>
-      <td>Las dieciséis tareas de la Tabla 173, que cubren el ingreso, la creación de la junta, la invitación, el reparto de turnos, el registro y la revisión del aporte, el estado del pozo, el calendario de turnos, el historial, los avisos, la entrega del pozo, el cierre del ciclo y el historial de cumplimiento. Quedan fuera las funcionalidades del Sprint 2 que tampoco entraron en las entrevistas: la subasta de turnos, la deserción y el reemplazo, el intercambio de turnos, el integrante sin la aplicación, el aporte en efectivo y los períodos anteriores (ver la sección 4.3.1)</td>
+      <td>Las dieciséis tareas de la Tabla 184, que cubren el ingreso, la creación de la junta, la invitación, el reparto de turnos, el registro y la revisión del aporte, el estado del pozo, el calendario de turnos, el historial, los avisos, la entrega del pozo, el cierre del ciclo y el historial de cumplimiento. Quedan fuera las funcionalidades del Sprint 2 que tampoco entraron en las entrevistas: la subasta de turnos, la deserción y el reemplazo, el intercambio de turnos, el integrante sin la aplicación, el aporte en efectivo y los períodos anteriores (ver la sección 4.3.1)</td>
     </tr>
     <tr>
       <td><b>Fecha de la inspección</b></td>
@@ -6031,7 +6785,7 @@ El equipo realizó una evaluación heurística del producto construido. Es una i
   </tbody>
 </table>
 
-Cada problema se puntúa con la escala de severidad de Nielsen, que combina la frecuencia con la que ocurre, el impacto que tiene cuando ocurre y la persistencia con la que vuelve a aparecer. La Tabla 181 presenta la escala y lo que significa cada grado para este producto.
+Cada problema se puntúa con la escala de severidad de Nielsen, que combina la frecuencia con la que ocurre, el impacto que tiene cuando ocurre y la persistencia con la que vuelve a aparecer. La Tabla 192 presenta la escala y lo que significa cada grado para este producto.
 
 <table>
   <caption>Escala de severidad de los problemas de usabilidad</caption>
@@ -6072,7 +6826,7 @@ Cada problema se puntúa con la escala de severidad de Nielsen, que combina la f
   </tbody>
 </table>
 
-La inspección del equipo del 10 de noviembre encontró nueve problemas y las tres entrevistas del 12 de noviembre añadieron cuatro más, ninguno catastrófico. La Tabla 182 recoge los trece ordenados por severidad, con la heurística que incumplen, la pantalla donde aparecen, el origen del hallazgo, la corrección propuesta y su estado al 27 de noviembre. Las pantallas referidas son las de las Figuras 146, 147 y 148 para la aplicación móvil y la Figura 155 para el landing page.
+La inspección del equipo del 10 de noviembre encontró nueve problemas y las tres entrevistas del 12 de noviembre añadieron cuatro más, ninguno catastrófico. La Tabla 193 recoge los trece ordenados por severidad, con la heurística que incumplen, la pantalla donde aparecen, el origen del hallazgo, la corrección propuesta y su estado al 27 de noviembre. Las pantallas referidas son las de las Figuras 146, 147 y 148 para la aplicación móvil y la Figura 155 para el landing page.
 
 <table>
   <caption>Problemas encontrados en la evaluación heurística</caption>
@@ -6235,7 +6989,7 @@ El video About-the-Product presenta Pozzo a las personas que podrían usarlo: el
 
 ![Cuadro del video About-the-Product de Pozzo](images/chapter_4/about_the_product_video.png){width=85%}
 
-Las escenas de la aplicación salen de las grabaciones de las entrevistas de validación de la sección 4.3.2. Lo que se ve en el celular es lo que hicieron Lionel Chávez, Elizabeth Díaz y Mariana López al usar Pozzo por primera vez, sin indicaciones del entrevistador sobre cómo funcionaba. Las tres personas aceptaron aparecer en el video con su nombre y sus palabras. De las grabaciones se dejaron fuera las partes que mostraban números de celular, la lista de contactos, la galería de fotos y datos de terceros que aparecían en un comprobante. La música de fondo es original y no usa obras de terceros. La Tabla 183 resume las partes del video.
+Las escenas de la aplicación salen de las grabaciones de las entrevistas de validación de la sección 4.3.2. Lo que se ve en el celular es lo que hicieron Lionel Chávez, Elizabeth Díaz y Mariana López al usar Pozzo por primera vez, sin indicaciones del entrevistador sobre cómo funcionaba. Las tres personas aceptaron aparecer en el video con su nombre y sus palabras. De las grabaciones se dejaron fuera las partes que mostraban números de celular, la lista de contactos, la galería de fotos y datos de terceros que aparecían en un comprobante. La música de fondo es original y no usa obras de terceros. La Tabla 194 resume las partes del video.
 
 <table>
   <caption>Contenido del video About-the-Product</caption>
@@ -6287,7 +7041,7 @@ El video About-the-Team presenta al equipo de Kerolabs: una presentación breve 
 
 ![Cuadro del video About-the-Team de Kerolabs](images/chapter_4/about_the_team_video.png){width=85%}
 
-Cada integrante grabó su testimonio por separado, ante cámara, a partir de un guion común en tres partes: las actividades que realizó en el proyecto, el conocimiento nuevo que adquirió y aplicó, que sustenta el logro del ABET – EAC – Student Outcome 7, y las competencias que desarrolló. Lo que cuenta cada uno corresponde a su fila en el cuadro de Student Outcome. La Tabla 184 resume las partes del video.
+Cada integrante grabó su testimonio por separado, ante cámara, a partir de un guion común en tres partes: las actividades que realizó en el proyecto, el conocimiento nuevo que adquirió y aplicó, que sustenta el logro del ABET – EAC – Student Outcome 7, y las competencias que desarrolló. Lo que cuenta cada uno corresponde a su fila en el cuadro de Student Outcome. La Tabla 195 resume las partes del video.
 
 <table>
   <caption>Contenido del video About-the-Team</caption>
