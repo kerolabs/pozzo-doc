@@ -5360,7 +5360,7 @@ Para el trabajo pendiente, la Tabla 172 reparte cada flujo a quien lo implement�
 
 #### 4.2.3.1. Sprint Planning 3
 
-El Sprint 3 cubre la entrega final, la TB2. Reúne lo que quedó pendiente del Sprint 2, US27 y SP03, las correcciones de los problemas que encontraron las entrevistas de validación, las correcciones que pidió la revisión de la AV2, los planes de la junta y la versión de la aplicación en Flutter. La Tabla 173 resume la planificación.
+El Sprint 3 cubre la entrega final, la TB2. Reúne lo que quedó pendiente del Sprint 2, US27 y SP03, las correcciones de los problemas que encontraron las entrevistas de validación, las correcciones que pidió la revisión de la AV2, los planes de la junta y la versión de la aplicación en Flutter. La reunión de Sprint Planning se realizó el 15 de noviembre de 2026 por Discord con los cinco integrantes, y la preparó Camargo. La Tabla 173 resume la planificación.
 
 <table>
   <caption>Resumen del Sprint Planning 3</caption>
@@ -5378,23 +5378,23 @@ El Sprint 3 cubre la entrega final, la TB2. Reúne lo que quedó pendiente del S
     </tr>
     <tr>
       <td>Date</td>
-      <td>[[PENDIENTE: fecha de la reunión de Sprint Planning 3]]</td>
+      <td>2026-11-15</td>
     </tr>
     <tr>
       <td>Time</td>
-      <td>[[PENDIENTE: hora de la reunión]]</td>
+      <td>8:00 PM</td>
     </tr>
     <tr>
       <td>Location</td>
-      <td>[[PENDIENTE: lugar o medio de la reunión]]. El alcance se toma del tablero "Pozzo - Product Backlog" en Trello: <a href="https://trello.com/b/fRocSVZA/pozzo-product-backlog">https://trello.com/b/fRocSVZA/pozzo-product-backlog</a></td>
+      <td>Reunión virtual por Discord. El alcance se tomó del tablero "Pozzo - Product Backlog" en Trello: <a href="https://trello.com/b/fRocSVZA/pozzo-product-backlog">https://trello.com/b/fRocSVZA/pozzo-product-backlog</a></td>
     </tr>
     <tr>
       <td>Prepared By</td>
-      <td>[[PENDIENTE: integrante que prepara la planificación]]</td>
+      <td>Camargo Briceño, Joseph Julius</td>
     </tr>
     <tr>
       <td>Attendees (to planning meeting)</td>
-      <td>[[PENDIENTE: asistentes a la reunión]]</td>
+      <td>Camargo Briceño, Joseph Julius / Flores Pinchi, Jose Fernando / Sanchez Benavente, Leonardo Matias / Solis Campos, Estefano Sebastian / Tirado Carrera, Gabriela Luciana</td>
     </tr>
     <tr>
       <td>Sprint 2 Review Summary</td>
