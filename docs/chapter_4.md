@@ -5497,7 +5497,9 @@ Los aspectos del Sprint 3 son los productos que entrega la TB2 y el informe que 
 
 #### 4.2.3.3. Sprint Backlog 3
 
-[[PENDIENTE: captura de la lista del Sprint 3 en el tablero de Trello]]
+La Figura 168 muestra el tablero "Pozzo - Product Backlog" en Trello con la lista "Sprint 3 (TB2) - 7 SP", que reúne US27 y SP03, las dos historias que pasaron del Sprint 2. Enlace público del tablero: <https://trello.com/b/fRocSVZA/pozzo-product-backlog>.
+
+![Lista del Sprint 3 en el tablero del Product Backlog en Trello](images/chapter_4/trello_sprint3.png){width=85%}
 
 La Tabla 175 relaciona cada historia con sus tareas, su responsable y su estado. Las tareas se obtuvieron de los pull requests de cada repositorio y, como en los Sprints anteriores, no se estimaron en horas. Varias tareas no tienen una historia propia: las correcciones de la validación, las mejoras de la junta, las pruebas y el informe se agrupan por su tema, y los planes de la junta todavía no tienen una historia en el Product Backlog.
 
@@ -6191,15 +6193,15 @@ En el Sprint 3 cada cambio se trabajó en su propia rama, entró a `develop` por
 
 #### 4.2.3.6. Execution Evidence for Sprint Review
 
-La Figura 168 muestra, en la aplicación en Kotlin, lo que cambió en la revisión y el registro de aportes: el aporte cuyo monto el participante corrigió a mano, con lo que leyó Pozzo y lo que escribió; los aportes ya revisados, que se pueden volver a revisar mientras el pozo no se entregue; la confirmación de un monto en efectivo distinto, que nombra lo que debe el integrante y lo que se registra; y la elección del plan al crear la junta.
+La Figura 169 muestra, en la aplicación en Kotlin, lo que cambió en la revisión y el registro de aportes: el aporte cuyo monto el participante corrigió a mano, con lo que leyó Pozzo y lo que escribió; los aportes ya revisados, que se pueden volver a revisar mientras el pozo no se entregue; la confirmación de un monto en efectivo distinto, que nombra lo que debe el integrante y lo que se registra; y la elección del plan al crear la junta.
 
 ![Aporte corregido a mano, aportes revisados, efectivo con monto distinto y planes de la junta](images/chapter_4/app_review_cash_plans.png){width=100%}
 
-La Figura 169 muestra el historial elegido por rol, como cabeza de junta y como participante, y la junta que abre en la aplicación instalada el enlace de invitación <code>kerolabs.github.io/unirme</code>.
+La Figura 170 muestra el historial elegido por rol, como cabeza de junta y como participante, y la junta que abre en la aplicación instalada el enlace de invitación <code>kerolabs.github.io/unirme</code>.
 
 ![Historial por rol y junta abierta desde el enlace de invitación](images/chapter_4/app_history_link.png){width=75%}
 
-La Figura 170 muestra la aplicación en Flutter contra los mismos servicios desplegados: Mis juntas, el estado del pozo, la revisión de un aporte e Historial.
+La Figura 171 muestra la aplicación en Flutter contra los mismos servicios desplegados: Mis juntas, el estado del pozo, la revisión de un aporte e Historial.
 
 ![Mis juntas, estado del pozo, revisión de un aporte e historial en la aplicación en Flutter](images/chapter_4/app_flutter.png){width=100%}
 
@@ -6238,7 +6240,7 @@ En este Sprint se documentaron con OpenAPI tres endpoints nuevos, con lo que los
   </tbody>
 </table>
 
-La Figura 171 muestra los recursos Savings Groups y Contributions en la documentación desplegada, con la activación del plan de pago, la lista de aportes revisados y la reapertura de una revisión.
+La Figura 172 muestra los recursos Savings Groups y Contributions en la documentación desplegada, con la activación del plan de pago, la lista de aportes revisados y la reapertura de una revisión.
 
 ![Swagger UI con los endpoints del Sprint 3](images/chapter_4/swagger_sprint3.png){width=85%}
 
@@ -6248,13 +6250,13 @@ El despliegue no cambió de infraestructura: los servicios siguen en la instanci
 
 Las dos aplicaciones se distribuyen con Firebase App Distribution, en el proyecto `kerolabs-pozzo`: Pozzo 0.3.2 (`pe.kerolabs.pozzo`) y Pozzo Flutter 1.0.1 (`pe.kerolabs.pozzo.flutter`). Las dos se firman con la misma llave, y el archivo `assetlinks.json` de las páginas públicas autoriza a ambas a abrir los enlaces de invitación (kerolabs.github.io#13). Quien prueba una aplicación recibe la invitación desde la consola de Firebase y la instala sin pasar por una tienda.
 
-La Figura 172 muestra las seis ejecuciones del workflow `Deploy` del Sprint, una por cada integración a `main` (pozzo-backend#68, #70, #72, #74, #76 y #78), todas exitosas. La última, del 28 de noviembre, dejó desplegada la versión `v0.2.8`: <https://github.com/kerolabs/pozzo-backend/actions/runs/46170826963>.
+La Figura 173 muestra las seis ejecuciones del workflow `Deploy` del Sprint, una por cada integración a `main` (pozzo-backend#68, #70, #72, #74, #76 y #78), todas exitosas. La última, del 28 de noviembre, dejó desplegada la versión `v0.2.8`: <https://github.com/kerolabs/pozzo-backend/actions/runs/46170826963>.
 
 ![Despliegues de los servicios RESTful del Sprint 3 con el workflow Deploy](images/chapter_4/deploy_runs_sprint3.png){width=90%}
 
 #### 4.2.3.9. Team Collaboration Insights during Sprint
 
-La Tabla 183 muestra los commits de cada integrante por repositorio desde el inicio del Sprint 3, sin contar los merges. La Figura 173, la Figura 174 y la Figura 175 muestran las contribuciones a `main` de los tres repositorios de código entre el 13 y el 28 de noviembre, según la pestaña Insights de GitHub.
+La Tabla 183 muestra los commits de cada integrante por repositorio desde el inicio del Sprint 3, sin contar los merges. La Figura 174, la Figura 175 y la Figura 176 muestran las contribuciones a `main` de los tres repositorios de código entre el 13 y el 28 de noviembre, según la pestaña Insights de GitHub.
 
 ![Contribuciones al repositorio de los servicios RESTful en el Sprint 3](images/chapter_4/insights_sprint3_pozzo-backend.png){width=55%}
 
@@ -6620,7 +6622,7 @@ La Tabla 186 presenta la ficha de la entrevista de validación a Lionel Chávez.
   </tbody>
 </table>
 
-La Figura 176 muestra la captura de la entrevista a Lionel Chávez.
+La Figura 177 muestra la captura de la entrevista a Lionel Chávez.
 
 ![Captura de la entrevista de validación a Lionel Chávez](images/chapter_4/validacion_lionel_chavez.png){width=90%}
 
@@ -6767,7 +6769,7 @@ La Tabla 188 presenta la ficha de la entrevista de validación a Elizabeth Díaz
   </tbody>
 </table>
 
-La Figura 177 muestra la captura de la entrevista a Elizabeth Díaz.
+La Figura 178 muestra la captura de la entrevista a Elizabeth Díaz.
 
 ![Captura de la entrevista de validación a Elizabeth Díaz](images/chapter_4/validacion_elizabeth_diaz.png){width=90%}
 
@@ -6912,7 +6914,7 @@ La Tabla 190 presenta la ficha de la entrevista de validación a Mariana López.
   </tbody>
 </table>
 
-La Figura 178 muestra la captura de la entrevista a Mariana López.
+La Figura 179 muestra la captura de la entrevista a Mariana López.
 
 ![Captura de la entrevista de validación a Mariana López](images/chapter_4/validacion_mariana_lopez.png){width=90%}
 
@@ -7264,7 +7266,7 @@ Un punto quedó dividido y no se recoge como problema porque las dos reacciones 
 
 ## 4.4. Video About-the-Product
 
-El video About-the-Product presenta Pozzo a las personas que podrían usarlo: el problema que resuelve, cómo se usa desde el rol de cabeza de junta y desde el de participante, y lo que dijeron quienes lo probaron. Dura 2 minutos y 36 segundos y está publicado en YouTube: <https://youtu.be/8h5ec2VhwuM>. La Figura 179 muestra un cuadro del video.
+El video About-the-Product presenta Pozzo a las personas que podrían usarlo: el problema que resuelve, cómo se usa desde el rol de cabeza de junta y desde el de participante, y lo que dijeron quienes lo probaron. Dura 2 minutos y 36 segundos y está publicado en YouTube: <https://youtu.be/8h5ec2VhwuM>. La Figura 180 muestra un cuadro del video.
 
 ![Cuadro del video About-the-Product de Pozzo](images/chapter_4/about_the_product_video.png){width=85%}
 
@@ -7328,7 +7330,7 @@ El video App Validation registra la prueba de Pozzo con usuarios que instalan la
 
 ## 4.6. Video About-the-Team
 
-El video About-the-Team presenta al equipo de Kerolabs: una presentación breve del equipo y del producto, y el testimonio de cada integrante sobre las actividades que realizó, cómo alcanzó el Student Outcome del curso y las competencias que desarrolló. Dura 6 minutos y 54 segundos y está publicado en YouTube: <https://youtu.be/AYqgVLGH8mo>. La Figura 180 muestra un cuadro del video.
+El video About-the-Team presenta al equipo de Kerolabs: una presentación breve del equipo y del producto, y el testimonio de cada integrante sobre las actividades que realizó, cómo alcanzó el Student Outcome del curso y las competencias que desarrolló. Dura 6 minutos y 54 segundos y está publicado en YouTube: <https://youtu.be/AYqgVLGH8mo>. La Figura 181 muestra un cuadro del video.
 
 ![Cuadro del video About-the-Team de Kerolabs](images/chapter_4/about_the_team_video.png){width=85%}
 
