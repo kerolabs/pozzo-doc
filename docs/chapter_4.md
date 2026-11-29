@@ -5580,6 +5580,16 @@ La Tabla 175 relaciona cada historia con sus tareas, su responsable y su estado.
       <td>Done</td>
     </tr>
     <tr>
+      <td></td>
+      <td></td>
+      <td>T95</td>
+      <td>Datos ingresados a mano</td>
+      <td>Servicios y aplicaciones: enviar a la revisión de la cabeza el aporte cuyo comprobante llega sin lo que leyó la aplicación, como pide el tercer escenario de US24, y nombrarlo «Datos ingresados a mano» al registrarlo, en su resultado y en la revisión (pozzo-backend#79, pozzo-mobile#44, pozzo-mobile-flutter#11).</td>
+      <td>Sin estimar</td>
+      <td>Flores Pinchi, Jose Fernando</td>
+      <td>Done</td>
+    </tr>
+    <tr>
       <td>US36</td>
       <td>Entregar el pozo y abrir el siguiente turno</td>
       <td>T84</td>
@@ -5650,6 +5660,16 @@ La Tabla 175 relaciona cada historia con sus tareas, su responsable y su estado.
       <td>Done</td>
     </tr>
     <tr>
+      <td></td>
+      <td></td>
+      <td>T96</td>
+      <td>Pruebas de los flujos del dinero en Flutter</td>
+      <td>Aplicación en Flutter: pruebas de los view models de la entrega del pozo, el efectivo y las coberturas, la revisión de aportes, la subasta, el registro del aporte y los períodos pasados, con repositorios en memoria en lugar de los servicios (pozzo-mobile-flutter#10).</td>
+      <td>Sin estimar</td>
+      <td>Flores Pinchi, Jose Fernando</td>
+      <td>Done</td>
+    </tr>
+    <tr>
       <td>Flutter</td>
       <td>Aplicación en Flutter</td>
       <td>T91</td>
@@ -5657,6 +5677,16 @@ La Tabla 175 relaciona cada historia con sus tareas, su responsable y su estado.
       <td>Aplicación en Flutter: inicialización del proyecto y de su integración continua (pozzo-mobile-flutter#1 y #2); los flujos de los cinco bounded contexts contra los servicios desplegados (#3); compartir la invitación y el aporte, y un solo pedido del código SMS (#4); el efectivo con monto distinto (#5); los enlaces de invitación que abren la aplicación, los aportes revisados y la firma del release (#6 y #8).</td>
       <td>Sin estimar</td>
       <td>Sanchez Benavente, Leonardo Matias; Tirado Carrera, Gabriela Luciana; Camargo Briceño, Joseph Julius</td>
+      <td>Done</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td></td>
+      <td>T97</td>
+      <td>Lectura del comprobante en Flutter</td>
+      <td>Aplicación en Flutter: leer el comprobante en el celular con ML Kit Text Recognition, con un lector del texto que sigue al de la aplicación en Kotlin, mostrar lo leído con la opción de corregirlo y enviarlo junto con lo que confirma el participante (pozzo-mobile-flutter#12).</td>
+      <td>Sin estimar</td>
+      <td>Flores Pinchi, Jose Fernando</td>
       <td>Done</td>
     </tr>
     <tr>
@@ -5674,7 +5704,7 @@ La Tabla 175 relaciona cada historia con sus tareas, su responsable y su estado.
       <td></td>
       <td>T93</td>
       <td>Release y despliegue</td>
-      <td>Llevar <code>develop</code> a <code>main</code> y desplegar en Oracle Cloud las versiones <code>v0.2.3</code> a <code>v0.2.8</code> de los servicios (pozzo-backend#68, #70, #72, #74, #76 y #78); marcar las versiones <code>v0.2.1</code> a <code>v0.3.2</code> de la aplicación en Kotlin (pozzo-mobile#33, #38, #41 y #43) y <code>v1.0.0</code> y <code>v1.0.1</code> de la aplicación en Flutter (pozzo-mobile-flutter#7 y #9); y distribuir las dos aplicaciones con Firebase App Distribution.</td>
+      <td>Llevar <code>develop</code> a <code>main</code> y desplegar en Oracle Cloud las versiones <code>v0.2.3</code> a <code>v0.2.8</code> de los servicios (pozzo-backend#68, #70, #72, #74, #76 y #78); marcar las versiones <code>v0.2.1</code> a <code>v0.3.2</code> de la aplicación en Kotlin (pozzo-mobile#33, #38, #41 y #43) y <code>v1.0.0</code> y <code>v1.0.1</code> de la aplicación en Flutter (pozzo-mobile-flutter#7 y #9); llevar a <code>main</code> los datos ingresados a mano y la lectura del comprobante en Flutter (pozzo-backend#80, pozzo-mobile#45 y pozzo-mobile-flutter#13); y distribuir las dos aplicaciones con Firebase App Distribution.</td>
       <td>Sin estimar</td>
       <td>Camargo Briceño, Joseph Julius; Flores Pinchi, Jose Fernando</td>
       <td>Done</td>
@@ -5686,7 +5716,7 @@ La Tabla 175 relaciona cada historia con sus tareas, su responsable y su estado.
 
 En el Sprint 3 cada cambio se trabajó en su propia rama, entró a `develop` por pull request con los checks en verde y llegó a `main` en un pull request de release. Las tablas siguientes listan los commits de cada repositorio, sin contar los merges.
 
-**Servicios RESTful.** La Tabla 176 lista los 6 commits de `kerolabs/pozzo-backend`, con la rama en la que se hicieron.
+**Servicios RESTful.** La Tabla 176 lista los 8 commits de `kerolabs/pozzo-backend`, con la rama en la que se hicieron.
 
 <table>
   <caption>Commits de implementación de pozzo-backend en el Sprint 3</caption>
@@ -5750,10 +5780,26 @@ En el Sprint 3 cada cambio se trabajó en su propia rama, entró a `develop` por
       <td>US27 lets the organizer register cash for an amount other than what the member owes once the difference is confirmed, but the service rejected any different amount, so the confirmation the app asks for ended in an error.</td>
       <td>28/11/2026</td>
     </tr>
+    <tr>
+      <td>kerolabs/pozzo-backend</td>
+      <td>feature/receipt-typed-by-hand</td>
+      <td><a href="https://github.com/kerolabs/pozzo-backend/commit/7880937">7880937</a></td>
+      <td>feat(contributions): send a receipt typed by hand to review</td>
+      <td>US24 says that when the data of a receipt is entered by hand, the contribution waits for the organizer's review. The service only sent to review the fields changed after the app read the receipt; a receipt that arrived without what the app read was validated at once when its data matched, so anyone could type the expected values and skip the review.</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-backend</td>
+      <td>feature/receipt-typed-by-hand</td>
+      <td><a href="https://github.com/kerolabs/pozzo-backend/commit/a9e0e4e">a9e0e4e</a></td>
+      <td>fix(notifications): tell the organizer a contribution needs review</td>
+      <td>The notice said the member uploaded a receipt with differences, but a receipt typed by hand now goes to review even when its data matches. It now says the member registered a contribution that needs the organizer's review.</td>
+      <td>29/11/2026</td>
+    </tr>
   </tbody>
 </table>
 
-**Aplicación móvil en Kotlin.** La Tabla 177 lista los 15 commits de `kerolabs/pozzo-mobile`.
+**Aplicación móvil en Kotlin.** La Tabla 177 lista los 17 commits de `kerolabs/pozzo-mobile`.
 
 <table>
   <caption>Commits de implementación de pozzo-mobile en el Sprint 3</caption>
@@ -5889,6 +5935,22 @@ En el Sprint 3 cada cambio se trabajó en su propia rama, entró a `develop` por
       <td>When the organizer confirms a cash amount other than what the member owes, the app showed the confirmation but sent the same request as before, so the service answered AMOUNT_MISMATCH. The request now carries differenceConfirmed, which the service needs to register that amount.</td>
       <td>28/11/2026</td>
     </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile</td>
+      <td>feature/receipt-typed-by-hand</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile/commit/7fd1132">7fd1132</a></td>
+      <td>feat(contributions): show that a receipt typed by hand goes to review</td>
+      <td>The service now sends to the organizer's review a receipt whose data the member wrote without the app reading it (US24). The app names it "Datos ingresados a mano": before registering, it tells the member that the organizer will review the contribution; the result explains that the organizer compares the data with the receipt; and the review asks the organizer to compare them with its image.</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile</td>
+      <td>feature/receipt-typed-by-hand</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile/commit/864fe29">864fe29</a></td>
+      <td>test(contributions): cover the labels of the receipt checks</td>
+      <td>Each field that does not match, each field corrected after the app read it, and the data typed by hand have their own label.</td>
+      <td>29/11/2026</td>
+    </tr>
   </tbody>
 </table>
 
@@ -5960,7 +6022,7 @@ En el Sprint 3 cada cambio se trabajó en su propia rama, entró a `develop` por
   </tbody>
 </table>
 
-**Aplicación en Flutter.** La versión multiplataforma de Pozzo está en `kerolabs/pozzo-mobile-flutter`, creado en este Sprint. Sigue la estructura del ejemplo del curso: <code>lib/core</code> con lo que comparten las funcionalidades y una carpeta por bounded context con sus cuatro capas, con http para los servicios, get_it para la inyección de dependencias y sqflite para la copia local. Consume los mismos servicios desplegados que la aplicación en Kotlin y deja fuera las notificaciones push y la lectura del comprobante en el celular: los avisos se leen en la pestaña Avisos y el integrante escribe los datos de su comprobante. La Tabla 180 lista sus 20 commits.
+**Aplicación en Flutter.** La versión multiplataforma de Pozzo está en `kerolabs/pozzo-mobile-flutter`, creado en este Sprint. Sigue la estructura del ejemplo del curso: <code>lib/core</code> con lo que comparten las funcionalidades y una carpeta por bounded context con sus cuatro capas, con http para los servicios, get_it para la inyección de dependencias y sqflite para la copia local. Consume los mismos servicios desplegados que la aplicación en Kotlin y, como ella, lee el comprobante en el celular con ML Kit Text Recognition; su lector del texto sigue al de Kotlin, para que las dos lean igual un comprobante de Yape, Plin o un banco, y la imagen no se sube para leerla (pozzo-mobile-flutter#12). Deja fuera las notificaciones push: los avisos se leen en la pestaña Avisos. La Tabla 180 lista sus 35 commits.
 
 <table>
   <caption>Commits de implementación de pozzo-mobile-flutter en el Sprint 3</caption>
@@ -6136,12 +6198,132 @@ En el Sprint 3 cada cambio se trabajó en su propia rama, entró a `develop` por
       <td>The course asks for a cross-platform application besides the native Android one, and the professor's example sets its layout: lib/core for what every feature shares and one folder per feature in application, domain, infrastructure and presentation layers, with http, get_it and sqflite.</td>
       <td>27/11/2026</td>
     </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>test/money-flows</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/57d9858">57d9858</a></td>
+      <td>test: add in-memory repositories and sample data for the contribution tests</td>
+      <td>The view models of the contributions read from the services through their repositories. The tests replace them with repositories in memory that answer what each test sets and keep what the view model sent, with sample cycles, periods, contributions and auctions, and a helper that lets the load started by each constructor finish.</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>test/money-flows</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/081f5a3">081f5a3</a></td>
+      <td>test(contributions): cover the pot delivery and its recovery</td>
+      <td>The pot delivered with the next turn, an answer lost after the delivery was recorded, the last turn closing the cycle, a delivery not recorded that can be tried again, and a failure while the history cannot be read.</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>test/money-flows</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/6437a98">6437a98</a></td>
+      <td>test(contributions): cover registering cash and a coverage</td>
+      <td>The amount owed after an auction is proposed and registered without a confirmed difference, a different amount travels with the organizer's confirmation (US27), a refused amount keeps the form, cash without an amount is not sent, and a coverage needs a member other than the one covered.</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>test/money-flows</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/dd4ece5">dd4ece5</a></td>
+      <td>test(contributions): cover the review of receipts that did not match</td>
+      <td>The pending and the reviewed contributions, a list that still opens when the reviewed ones cannot be read, approving and rejecting with their note, a decision the service refuses, and reviewing a decision again or failing to.</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>test/money-flows</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/024b8ee">024b8ee</a></td>
+      <td>test(contributions): cover bidding in the auction and closing it</td>
+      <td>Who can still win the turn, a bid written with a comma, the message for the highest and for a lower bid, a bid below the minimum, an empty bid, and closing it with the highest bid, the organizer's choice or a failure.</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>test/money-flows</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/9be3029">9be3029</a></td>
+      <td>test(contributions): cover registering a contribution with its receipt</td>
+      <td>The payee of the group proposed, a matching receipt registered with its photo, the data trimmed, what does not match what is expected, an incomplete receipt, the contribution kept when its photo fails, a rejected receipt, going back through the steps, and payee matching.</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>test/money-flows</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/700b5b2">700b5b2</a></td>
+      <td>test(contributions): cover the past periods and the payout proof</td>
+      <td>Only the delivered periods, newest first, an empty history and one that cannot be read; and the image of the transfer of the pot kept, while an empty image is refused before reaching the service.</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>feature/receipt-typed-by-hand</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/ba2ee0b">ba2ee0b</a></td>
+      <td>feat(contributions): show that a receipt typed by hand goes to review</td>
+      <td>The app does not read receipts, so the member writes their data, and the service now sends such a receipt to the organizer's review (US24). Before registering, the app tells the member the organizer will review the contribution; the result says the data was typed by hand instead of saying it does not match; and the review asks the organizer to compare the data with the image of the receipt.</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>feature/receipt-typed-by-hand</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/eea1784">eea1784</a></td>
+      <td>test(contributions): cover the labels of the receipt checks</td>
+      <td>Each field that does not match, each field corrected after the app read it, and the data typed by hand have their own label.</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>feature/receipt-reading</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/871e45b">871e45b</a></td>
+      <td>feat(contributions): read the fields of a receipt from its text</td>
+      <td>The Flutter app had no way to read a receipt, so every contribution was typed by hand. ReceiptTextParser finds the amount, date, recipient and operation number in the text of a Yape, Plin or bank receipt, following the parser of the Kotlin app so both read a receipt the same way. The domain gains what was read, the four fields that count as read by the app, and the reader the application depends on.</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>feature/receipt-reading</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/af083ac">af083ac</a></td>
+      <td>test(contributions): cover reading the fields of a receipt</td>
+      <td>The Yape, Plin and unknown receipts of the Kotlin tests, plus a bank transfer with a two digit year, the largest amount, a phone number that is not the operation, the wallet that is not the recipient and a date that does not exist.</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>feature/receipt-reading</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/2cedcc3">2cedcc3</a></td>
+      <td>feat(contributions): read receipts on the phone with ML Kit</td>
+      <td>MlKitReceiptReader runs ML Kit Text Recognition on Android and iOS, as the Kotlin app does, and gives the text to the parser; the image is never uploaded to be read. ReadReceiptUseCase turns a failure into an unread receipt, and the registration keeps what the app read.</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>feature/receipt-reading</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/656dc7e">656dc7e</a></td>
+      <td>feat(contributions): send what the app read with the receipt</td>
+      <td>The request always sent readByApp as null. It now sends the four fields the app read, so the service sends to review any field the member changed, and keeps null for a receipt typed by hand.</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>feature/receipt-reading</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/59181bd">59181bd</a></td>
+      <td>test(contributions): cover the request of a receipt</td>
+      <td>What the app read travels next to what the member confirmed, and a receipt typed by hand goes without read data.</td>
+      <td>29/11/2026</td>
+    </tr>
+    <tr>
+      <td>kerolabs/pozzo-mobile-flutter</td>
+      <td>feature/receipt-reading</td>
+      <td><a href="https://github.com/kerolabs/pozzo-mobile-flutter/commit/9db6c8e">9db6c8e</a></td>
+      <td>feat(contributions): show what the app read and let the member correct it</td>
+      <td>Choosing the photo of the receipt now reads it. When the app read every field they stay as read, with "Corregir datos" to change them; correcting or writing them by hand tells the member the organizer will review the contribution. A photo that cannot be read asks the member to complete the data.</td>
+      <td>29/11/2026</td>
+    </tr>
   </tbody>
 </table>
 
 #### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
-**Servicios RESTful.** La suite creció con cada pull request del Sprint. Se agregaron una clase y 15 métodos de pruebas unitarias y siete escenarios de aceptación, con lo que la suite llega a 17 clases de pruebas unitarias con 115 métodos, 3 clases de integración con 15 métodos y 82 escenarios de aceptación. La Tabla 181 indica qué cambió. El workflow `Tests` de GitHub Actions las ejecuta en cada pull request y en cada push a `develop` y `main`.
+**Servicios RESTful.** La suite creció con cada pull request del Sprint. Se agregaron una clase y 17 métodos de pruebas unitarias y ocho escenarios de aceptación, con lo que la suite llega a 17 clases de pruebas unitarias con 117 métodos, 3 clases de integración con 15 métodos y 83 escenarios de aceptación. La Tabla 181 indica qué cambió. El workflow `Tests` de GitHub Actions las ejecuta en cada pull request y en cada push a `develop` y `main`.
 
 <table>
   <caption>Pruebas de los servicios agregadas en el Sprint 3</caption>
@@ -6161,8 +6343,8 @@ En el Sprint 3 cada cambio se trabajó en su propia rama, entró a `develop` por
     </tr>
     <tr>
       <td><code>ContributionTest</code></td>
-      <td>4 métodos</td>
-      <td>Volver a revisar un aporte aprobado o rechazado, y el comprobante corregido a mano que pasa a revisión (pozzo-backend#71)</td>
+      <td>6 métodos</td>
+      <td>Volver a revisar un aporte aprobado o rechazado, el comprobante corregido a mano que pasa a revisión (pozzo-backend#71) y el comprobante ingresado a mano, que pasa a revisión aunque sus datos coincidan (#79)</td>
     </tr>
     <tr>
       <td><code>PeriodTest</code></td>
@@ -6181,15 +6363,15 @@ En el Sprint 3 cada cambio se trabajó en su propia rama, entró a `develop` por
     </tr>
     <tr>
       <td><code>ts05-contributions-and-receipts.feature</code></td>
-      <td>4 escenarios</td>
-      <td>Volver a revisar una aprobación, el comprobante corregido a mano, y el monto en efectivo distinto sin y con confirmación, que el pozo suma tal como se recibió (pozzo-backend#71, #75 y #77)</td>
+      <td>5 escenarios</td>
+      <td>Volver a revisar una aprobación, el comprobante corregido a mano, el comprobante ingresado a mano, y el monto en efectivo distinto sin y con confirmación, que el pozo suma tal como se recibió (pozzo-backend#71, #75, #77 y #79)</td>
     </tr>
   </tbody>
 </table>
 
-**Aplicación móvil en Kotlin.** La aplicación cerró el Sprint 2 sin pruebas de sus flujos. En este Sprint se agregaron 34 pruebas unitarias de los view models del registro y la revisión de aportes, la subasta, la entrega del pozo, el efectivo y los errores de cada llamada (pozzo-mobile#40), descritas en la sección 4.2.2.5 junto con sus límites. Las 37 pruebas de la aplicación pasan, y el workflow `Tests` las ejecuta en cada pull request.
+**Aplicación móvil en Kotlin.** La aplicación cerró el Sprint 2 sin pruebas de sus flujos. En este Sprint se agregaron 34 pruebas unitarias de los view models del registro y la revisión de aportes, la subasta, la entrega del pozo, el efectivo y los errores de cada llamada (pozzo-mobile#40), descritas en la sección 4.2.2.5 junto con sus límites, y 3 de las etiquetas que nombran cada diferencia del comprobante, entre ellas «Datos ingresados a mano» (pozzo-mobile#44). Las 40 pruebas de la aplicación pasan, y el workflow `Tests` las ejecuta en cada pull request.
 
-**Aplicación en Flutter.** Tiene 17 pruebas que se ejecutan con <code>flutter test</code>: la pantalla de bienvenida, los formatos de montos, celulares y códigos de invitación y la coincidencia del destinatario de un comprobante (5); los estados del ingreso con el celular, entre ellos que no se pida dos veces el código SMS (7); el monto en efectivo distinto, que se envía con la confirmación de la cabeza de junta (2); y el código de un enlace de invitación (3). El workflow <code>Flutter</code> ejecuta <code>flutter analyze</code> y <code>flutter test</code> en cada pull request, con la versión 3.47.7 fijada. Los flujos de la junta, del pozo y de la revisión no tienen pruebas automatizadas en esta versión; se recorrieron a mano en el emulador el 28 de noviembre, contra los servicios desplegados.
+**Aplicación en Flutter.** Tiene 76 pruebas que se ejecutan con <code>flutter test</code>. Las 17 primeras cubren la pantalla de bienvenida, los formatos de montos, celulares y códigos de invitación y la coincidencia del destinatario de un comprobante (5); los estados del ingreso con el celular, entre ellos que no se pida dos veces el código SMS (7); el monto en efectivo distinto, que se envía con la confirmación de la cabeza de junta (2); y el código de un enlace de invitación (3). Las que se agregaron al cierre del Sprint cubren los flujos del dinero con repositorios en memoria en lugar de los servicios (pozzo-mobile-flutter#10): la entrega del pozo y lo que pasa si la respuesta se pierde (6), el efectivo y las coberturas (7), la revisión de aportes (7), la subasta (8), el registro del aporte con su comprobante (14) y los períodos pasados con la imagen de la transferencia del pozo (5); la lectura del comprobante (pozzo-mobile-flutter#12): los campos que se encuentran en el texto de un comprobante de Yape, Plin o un banco (7) y lo que la aplicación envía con lo leído o sin él (2); y las etiquetas de cada diferencia, entre ellas «Datos ingresados a mano» (3, pozzo-mobile-flutter#11). El workflow <code>Flutter</code> ejecuta <code>flutter analyze</code> y <code>flutter test</code> en cada pull request, con la versión 3.47.7 fijada. Las pruebas no llaman a ML Kit, que solo corre en el celular: la lectura de una foto real queda por probar en un equipo Android.
 
 #### 4.2.3.6. Execution Evidence for Sprint Review
 
@@ -6250,7 +6432,7 @@ El despliegue no cambió de infraestructura: los servicios siguen en la instanci
 
 Las dos aplicaciones se distribuyen con Firebase App Distribution, en el proyecto `kerolabs-pozzo`: Pozzo 0.3.2 (`pe.kerolabs.pozzo`) y Pozzo Flutter 1.0.1 (`pe.kerolabs.pozzo.flutter`). Las dos se firman con la misma llave, y el archivo `assetlinks.json` de las páginas públicas autoriza a ambas a abrir los enlaces de invitación (kerolabs.github.io#13). Quien prueba una aplicación recibe la invitación desde la consola de Firebase y la instala sin pasar por una tienda.
 
-La Figura 173 muestra las seis ejecuciones del workflow `Deploy` del Sprint, una por cada integración a `main` (pozzo-backend#68, #70, #72, #74, #76 y #78), todas exitosas. La última, del 28 de noviembre, dejó desplegada la versión `v0.2.8`: <https://github.com/kerolabs/pozzo-backend/actions/runs/46170826963>.
+La Figura 173 muestra las seis ejecuciones del workflow `Deploy` del Sprint, una por cada integración a `main` (pozzo-backend#68, #70, #72, #74, #76 y #78), todas exitosas. La última, del 28 de noviembre, dejó desplegada la versión `v0.2.8`: <https://github.com/kerolabs/pozzo-backend/actions/runs/46170826963>. Después de esa captura, el 29 de noviembre, una séptima ejecución llevó a producción la regla de US24 por la que el comprobante ingresado a mano pasa a la revisión de la cabeza (pozzo-backend#80): <https://github.com/kerolabs/pozzo-backend/actions/runs/46309478752>. El mismo día pasaron a `main` las dos aplicaciones con esa regla y la lectura del comprobante en Flutter (pozzo-mobile#45 y pozzo-mobile-flutter#13); las versiones distribuidas con Firebase siguen siendo la 0.3.2 y la 1.0.1.
 
 ![Despliegues de los servicios RESTful del Sprint 3 con el workflow Deploy](images/chapter_4/deploy_runs_sprint3.png){width=90%}
 
@@ -6286,16 +6468,16 @@ La Tabla 183 muestra los commits de cada integrante por repositorio desde el ini
       <td>5</td>
       <td>9</td>
       <td>10</td>
-      <td>4</td>
+      <td>9</td>
     </tr>
     <tr>
       <td>Flores Pinchi, Jose Fernando</td>
       <td>0</td>
       <td>0</td>
-      <td>1</td>
-      <td>6</td>
-      <td>0</td>
-      <td>12</td>
+      <td>3</td>
+      <td>8</td>
+      <td>15</td>
+      <td>15</td>
     </tr>
     <tr>
       <td>Sanchez Benavente, Leonardo Matias</td>
@@ -6342,18 +6524,18 @@ La Tabla 184 muestra qué implementó cada integrante en cada producto y quién 
   <tbody>
     <tr>
       <td>Servicios RESTful</td>
-      <td>Camargo: historial compartido por junta, planes de la junta, volver a revisar y comprobantes corregidos a mano, desde cuándo espera un aporte en revisión y el pozo con el monto recibido (pozzo-backend#67, #69, #71, #73 y #77). Flores: monto en efectivo confirmado (#75).</td>
-      <td>Los pull requests de Camargo los integró su autor. El de Flores pasó la suite completa en GitHub Actions y lo integró su autor.</td>
+      <td>Camargo: historial compartido por junta, planes de la junta, volver a revisar y comprobantes corregidos a mano, desde cuándo espera un aporte en revisión y el pozo con el monto recibido (pozzo-backend#67, #69, #71, #73 y #77). Flores: monto en efectivo confirmado (#75) y el comprobante ingresado a mano que pasa a revisión (#79).</td>
+      <td>Los pull requests de Camargo los integró su autor. Los de Flores pasaron la suite completa en GitHub Actions y los integró su autor.</td>
     </tr>
     <tr>
       <td>Aplicación en Kotlin</td>
-      <td>Camargo: integrantes con su turno, color por rol, historial por rol, planes, revisión y comprobantes, problemas menores, efectivo, enlaces que abren la aplicación y la versión que se distribuye (pozzo-mobile#30 a #32, #34 a #37 y #42). Flores: envío de la confirmación del efectivo y pruebas unitarias (#39 y #40).</td>
+      <td>Camargo: integrantes con su turno, color por rol, historial por rol, planes, revisión y comprobantes, problemas menores, efectivo, enlaces que abren la aplicación y la versión que se distribuye (pozzo-mobile#30 a #32, #34 a #37 y #42). Flores: envío de la confirmación del efectivo, pruebas unitarias y el aviso del comprobante ingresado a mano (#39, #40 y #44).</td>
       <td>Los pull requests los integró su propio autor; los de Flores pasaron el workflow de pruebas.</td>
     </tr>
     <tr>
       <td>Aplicación en Flutter</td>
-      <td>Sanchez: el núcleo (cliente HTTP, base de datos local, formatos y componentes) y los flujos de los cinco bounded contexts (pozzo-mobile-flutter#3). Tirado: compartir la invitación y el aporte, un solo pedido del código SMS y las pruebas del ingreso (#4). Camargo: la estructura inicial y la integración continua (#1 y #2), el efectivo con monto distinto (#5), los enlaces de invitación, los aportes revisados y la firma del release (#6 y #8).</td>
-      <td>Tirado abrió e integró el pull request con los commits de Sanchez (#3), así que esa integración la hizo otra integrante; el suyo (#4) y los de Camargo los integró su autor, después de pasar <code>flutter analyze</code> y <code>flutter test</code> en GitHub Actions.</td>
+      <td>Sanchez: el núcleo (cliente HTTP, base de datos local, formatos y componentes) y los flujos de los cinco bounded contexts (pozzo-mobile-flutter#3). Tirado: compartir la invitación y el aporte, un solo pedido del código SMS y las pruebas del ingreso (#4). Camargo: la estructura inicial y la integración continua (#1 y #2), el efectivo con monto distinto (#5), los enlaces de invitación, los aportes revisados y la firma del release (#6 y #8). Flores: las pruebas de los flujos del dinero, el comprobante ingresado a mano y la lectura del comprobante con ML Kit (#10 a #12).</td>
+      <td>Tirado abrió e integró el pull request con los commits de Sanchez (#3), así que esa integración la hizo otra integrante; el suyo (#4) y los de Camargo y Flores los integró su autor, después de pasar <code>flutter analyze</code> y <code>flutter test</code> en GitHub Actions.</td>
     </tr>
     <tr>
       <td>Landing page y páginas públicas</td>
@@ -6362,13 +6544,13 @@ La Tabla 184 muestra qué implementó cada integrante en cada producto y quién 
     </tr>
     <tr>
       <td>Informe</td>
-      <td>Flores: correcciones de la revisión de la AV2 y sección del Sprint 3 (pozzo-doc#109 y #110). Camargo: remisiones de las tablas, la aplicación en Flutter en el informe, lo construido al cierre del Sprint 3 y la sección Video App Validation (pozzo-doc#111 y #112). [[PENDIENTE: aportes de los demás integrantes al informe de la TB2]]</td>
+      <td>Flores: correcciones de la revisión de la AV2, sección del Sprint 3 y su actualización con el comprobante ingresado a mano y la lectura en Flutter (pozzo-doc#109, #110 y #118). Camargo: remisiones de las tablas, la aplicación en Flutter en el informe y en los diagramas C4, lo construido al cierre del Sprint 3, la sección Video App Validation, la reunión de planificación, la retrospectiva del Sprint 2 y la captura de Trello (pozzo-doc#111 a #117). [[PENDIENTE: aportes de los demás integrantes al informe de la TB2]]</td>
       <td>Integrado por su autor.</td>
     </tr>
   </tbody>
 </table>
 
-La distribución de la Tabla 172 se cumplió en parte. Camargo llevó la revisión de comprobantes, los planes de la junta, el historial por rol y el despliegue de los servicios. Flores llevó el aporte en efectivo a los servicios y a la aplicación con sus escenarios de aceptación, y escribió las pruebas de la aplicación (pozzo-backend#75, pozzo-mobile#39 y #40). Sanchez y Tirado dedicaron el Sprint a la aplicación en Flutter, que no estaba en la tabla, en lugar de llevar las ofertas de la subasta y la deserción a los servicios. [[PENDIENTE: aportes de Solis en el Sprint 3]] La revisión en parejas tampoco se cumplió: los pull requests de los servicios y de la aplicación en Kotlin los integró su propio autor, y solo en Flutter el trabajo de un integrante lo integró otra.
+La distribución de la Tabla 172 se cumplió en parte. Camargo llevó la revisión de comprobantes, los planes de la junta, el historial por rol y el despliegue de los servicios. Flores llevó el aporte en efectivo a los servicios y a la aplicación con sus escenarios de aceptación y escribió las pruebas de la aplicación (pozzo-backend#75, pozzo-mobile#39 y #40); al cierre del Sprint hizo que el comprobante ingresado a mano pase a revisión en los servicios y en las dos aplicaciones, y llevó a Flutter las pruebas de los flujos del dinero y la lectura del comprobante (pozzo-backend#79, pozzo-mobile#44, pozzo-mobile-flutter#10 a #12). Sanchez y Tirado dedicaron el Sprint a la aplicación en Flutter, que no estaba en la tabla, en lugar de llevar las ofertas de la subasta y la deserción a los servicios. [[PENDIENTE: aportes de Solis en el Sprint 3]] La revisión en parejas tampoco se cumplió: los pull requests de los servicios y de la aplicación en Kotlin los integró su propio autor, y solo en Flutter el trabajo de un integrante lo integró otra.
 
 <!-- pdf:desde av2 -->
 
@@ -7153,7 +7335,7 @@ La inspección del equipo del 10 de noviembre encontró nueve problemas y las tr
       <td>3</td>
       <td>Entrevista</td>
       <td>Dejar como solo lectura lo que la aplicación leyó y, si la persona necesita corregirlo, marcar el aporte como corregido a mano para que la cabeza lo revise</td>
-      <td>Corregido en el Sprint 3: se guarda lo leído y un campo corregido envía el aporte a revisión (pozzo-backend#71, pozzo-mobile#35)</td>
+      <td>Corregido en el Sprint 3: se guarda lo leído y un campo corregido envía el aporte a revisión (pozzo-backend#71, pozzo-mobile#35); un comprobante ingresado a mano también pasa a revisión (pozzo-backend#79)</td>
     </tr>
     <tr>
       <td>4</td>
