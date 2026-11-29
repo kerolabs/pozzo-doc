@@ -5402,7 +5402,7 @@ El Sprint 3 cubre la entrega final, la TB2. Reúne lo que quedó pendiente del S
     </tr>
     <tr>
       <td>Sprint 2 Retrospective Summary</td>
-      <td>[[PENDIENTE: lo que el equipo acordó en la retrospectiva del Sprint 2]]</td>
+      <td>Funcionó repartir la aplicación: los cinco integrantes llevaron un flujo cada uno y cada pull request lo integró alguien distinto de su autor. No funcionó en los servicios, que siguieron a cargo de un integrante y sin revisión de otro, ni en el cierre de las historias: US27 se dio por terminada con la confirmación en la aplicación mientras el servicio rechazaba el monto distinto, y SP03 no se inició. Las entrevistas de validación mostraron además cuatro problemas graves en el registro y la revisión del dinero, y la aplicación no tenía pruebas de sus flujos. Para el Sprint 3 el equipo acordó cerrar primero US27 y SP03 y los problemas graves de la validación, dar por terminada una historia solo cuando la aplicación y el servicio cumplan juntos sus criterios, agregar pruebas a la aplicación, repartir el trabajo pendiente también en los servicios con revisión en parejas (ver la sección Team Collaboration Insights during Sprint del Sprint 2) y construir la versión en Flutter entre los integrantes que llevaron la aplicación.</td>
     </tr>
     <tr>
       <td><b>Sprint Goal &amp; User Stories</b></td>
