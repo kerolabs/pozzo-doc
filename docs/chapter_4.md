@@ -6205,7 +6205,7 @@ La Figura 171 muestra la aplicación en Flutter contra los mismos servicios desp
 
 ![Mis juntas, estado del pozo, revisión de un aporte e historial en la aplicación en Flutter](images/chapter_4/app_flutter.png){width=100%}
 
-[[PENDIENTE: enlace al video del flujo de navegación de la aplicación del Sprint 3]]
+Para complementar la evidencia de ejecución del Sprint 3, se presenta el video explicativo del flujo de navegación y funcionamiento de la aplicación móvil desarrollado para la Sprint Review, disponible en YouTube: <https://youtu.be/hgxr-u8WWCY>.
 
 #### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
