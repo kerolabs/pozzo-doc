@@ -494,6 +494,7 @@ El informe se elabora en el repositorio `pozzo-doc` de la organización Kerolabs
 - [Anexo A. Product Backlog en Trello](docs/closing.md#anexo-a-product-backlog-en-trello)
 - [Anexo B. Tablero de Miro del diseño estratégico](docs/closing.md#anexo-b-tablero-de-miro-del-diseño-estratégico)
 - [Anexo C. Fuentes de los diagramas de arquitectura](docs/closing.md#anexo-c-fuentes-de-los-diagramas-de-arquitectura)
+- [Anexo D. Videos de Exposiciones](docs/closing.md#anexo-d-videos-de-exposiciones)
 
 <!-- pdf:omit-end -->
 
