@@ -3928,13 +3928,13 @@ La Tabla 85 presenta las clases del Domain Layer de Contributions.
       <td><b>Period</b></td>
       <td>Aggregate Root</td>
       <td>Un turno del ciclo. Calcula lo esperado de cada integrante al abrirse, descontando el crédito que le dejó la subasta anterior, registra qué aportes ya están cubiertos y determina cuándo el pozo está completo, cuánto recibe quien cobra y cuándo se entregó.</td>
-      <td>id, cycleId, turnNumber, opensAt, cutoffDate, payoutMembershipId, expected, status, deliveredAt, deliveredBy, payoutProofPath, discount. open(cycle, turnNumber, credits, now), expectedFor(membershipId), settle(membershipId, how, contributionId, now), isPotComplete(), collected(), potAmount(), payoutAmount(), pendingMembers(), deliverPot(organizerAccountId, now), attachPayoutProof(path), reassignMember(dropped, replacement), applyAuctionResult(winner, discount).</td>
+      <td>id, cycleId, turnNumber, opensAt, cutoffDate, payoutMembershipId, expected, status, deliveredAt, deliveredBy, payoutProofPath, discount. open(cycle, turnNumber, credits, now), expectedFor(membershipId), settle(membershipId, how, contributionId, received, now), unsettle(membershipId, contributionId), requireNotDelivered(), isPotComplete(), collected(), potAmount(), payoutAmount(), pendingMembers(), deliverPot(organizerAccountId, now), attachPayoutProof(path), reassignMember(dropped, replacement), applyAuctionResult(winner, discount).</td>
     </tr>
     <tr>
       <td><b>Contribution</b></td>
       <td>Aggregate Root</td>
       <td>Aporte de un integrante en un período, con su comprobante, el resultado de la validación, las inconsistencias detectadas y la revisión de la cabeza.</td>
-      <td>id, cycleId, periodId, membershipId, accountId, amount, method, status, receipt, inconsistencies, coveredByMembershipId, registeredByAccountId, review, receiptImagePath, receivedOn, verificationToken, registeredAt. fromReceipt(...), inCash(...), asCoverage(...), isUnderReview(), isValid(), isSettled(), arrivedBy(cutoffDate, zone), approve(organizerAccountId, note, cutoffDate, now), reject(organizerAccountId, note, now), attachReceiptImage(path), shareVerifiably().</td>
+      <td>id, cycleId, periodId, membershipId, accountId, amount, method, status, receipt, inconsistencies, coveredByMembershipId, registeredByAccountId, review, receiptImagePath, receivedOn, verificationToken, registeredAt. fromReceipt(...), inCash(...), asCoverage(...), isUnderReview(), isValid(), isSettled(), arrivedBy(cutoffDate, zone), approve(organizerAccountId, note, cutoffDate, now), reject(organizerAccountId, note, now), reopenReview(organizerAccountId, now), attachReceiptImage(path), shareVerifiably().</td>
     </tr>
     <tr>
       <td><b>Auction</b></td>
@@ -3946,7 +3946,7 @@ La Tabla 85 presenta las clases del Domain Layer de Contributions.
       <td><b>ExpectedContribution</b></td>
       <td>Entity</td>
       <td>Lo que un integrante debe aportar en un período y si ya lo hizo; vive dentro de Period.</td>
-      <td>id, membershipId, amount, status, settledByContributionId. pendingFor(membershipId, amount), settle(how, contributionId), transferTo(membershipId), isPending(), isLate(today, cutoffDate).</td>
+      <td>id, membershipId, amount, status, settledByContributionId, receivedAmount. pendingFor(membershipId, amount), settle(how, contributionId, received), received(), unsettle(contributionId), transferTo(membershipId), isPending(), isLate(today, cutoffDate).</td>
     </tr>
     <tr>
       <td><b>CycleRules</b></td>
@@ -3975,7 +3975,7 @@ La Tabla 85 presenta las clases del Domain Layer de Contributions.
     <tr>
       <td><b>Inconsistency</b></td>
       <td>Value Object</td>
-      <td>Diferencia entre lo esperado y lo leído en un campo del comprobante.</td>
+      <td>Diferencia entre lo esperado y lo leído en un campo del comprobante (AMOUNT, PAYEE, DATE), un campo que el integrante cambió respecto de lo que leyó la aplicación (EDITED_AMOUNT, EDITED_PAYEE, EDITED_DATE, EDITED_OPERATION) o un comprobante cuyos datos escribió sin que la aplicación los leyera (TYPED_BY_HAND). Cualquiera de ellas envía el aporte a revisión.</td>
       <td>field, expected, found.</td>
     </tr>
     <tr>
@@ -4194,7 +4194,7 @@ La Figura 65 muestra el diagrama de base de datos de Contributions.
 
 *Nota.* Diagrama entidad-relación del esquema en PostgreSQL. PK, FK y UQ marcan la clave primaria, las claves foráneas y los valores únicos; el punto negro indica una columna obligatoria, y los extremos de las líneas, la cardinalidad de cada relación. Generado con PlantUML a partir de la definición en SQL (ver Anexo C).
 
-El esquema `contributions` tiene ocho tablas. `cycles` guarda el ciclo con sus reglas desnormalizadas (monto, periodicidad, fecha del primer aporte, destino, nombre del destinatario y, si los turnos se subastan, las reglas de la subasta), el nombre de la junta y la cuenta de la cabeza, porque son una copia congelada al iniciar y no deben cambiar si Savings Groups cambia; `cycle_turns` guarda el orden de cobro con clave compuesta por ciclo y turno, y por cada turno la membresía, la cuenta si el integrante usa la aplicación y su nombre. `periods` tiene un período por turno del ciclo con la membresía que cobra, la ruta de la imagen de la entrega y el descuento de la subasta, y `expected_contributions` una fila por membresía y período, con el estado y el aporte que la liquidó. `contributions` guarda el aporte con la membresía, la cuenta de quien lo registró, los campos del comprobante en columnas propias, la ruta de su imagen, la fecha en que la cabeza recibió el efectivo, la membresía que cubrió si es cobertura, la decisión de la cabeza y el código único con el que se comparte; la restricción de unicidad sobre (cycle_id, receipt_operation_number) implementa en la base de datos la regla de que un comprobante se usa una sola vez por junta. `contribution_inconsistencies` guarda una fila por campo que no cuadró. `auctions` tiene una subasta por período, con su cierre, la oferta mínima, el respaldo y el resultado, y `auction_bids` una oferta por integrante. Los identificadores de integrante y de junta son UUID sin clave foránea porque pertenecen a otros esquemas.
+El esquema `contributions` tiene ocho tablas. `cycles` guarda el ciclo con sus reglas desnormalizadas (monto, periodicidad, fecha del primer aporte, destino, nombre del destinatario y, si los turnos se subastan, las reglas de la subasta), el nombre de la junta y la cuenta de la cabeza, porque son una copia congelada al iniciar y no deben cambiar si Savings Groups cambia; `cycle_turns` guarda el orden de cobro con clave compuesta por ciclo y turno, y por cada turno la membresía, la cuenta si el integrante usa la aplicación y su nombre. `periods` tiene un período por turno del ciclo con la membresía que cobra, la ruta de la imagen de la entrega y el descuento de la subasta, y `expected_contributions` una fila por membresía y período, con el estado, el aporte que la liquidó y el monto que se recibió, que es lo que suma el pozo cuando la cabeza aceptó un monto distinto del que se debía. `contributions` guarda el aporte con la membresía, la cuenta de quien lo registró, los campos del comprobante en columnas propias, la ruta de su imagen, la fecha en que la cabeza recibió el efectivo, la membresía que cubrió si es cobertura, la decisión de la cabeza y el código único con el que se comparte; la restricción de unicidad sobre (cycle_id, receipt_operation_number) implementa en la base de datos la regla de que un comprobante se usa una sola vez por junta. `contribution_inconsistencies` guarda una fila por campo que no cuadró. `auctions` tiene una subasta por período, con su cierre, la oferta mínima, el respaldo y el resultado, y `auction_bids` una oferta por integrante. Los identificadores de integrante y de junta son UUID sin clave foránea porque pertenecen a otros esquemas.
 
 ### 2.6.2. Bounded Context: Savings Groups
 
@@ -4220,7 +4220,7 @@ La Tabla 89 presenta las clases del Domain Layer de Savings Groups.
       <td><b>SavingsGroup</b></td>
       <td>Aggregate Root</td>
       <td>La junta: reglas, integrantes, orden de turnos y estado. Aplica las condiciones de inicio y el bloqueo de reglas.</td>
-      <td>id, name, organizerId, rules, memberships, turns, turnMethod, drawSeed, turnsAssignedAt, auctionRules, status, createdAt, startedAt. create(organizerId, organizerName, name, rules, now), updateRules(name, rules), defineDestination(destination), join(memberId, displayName, now), addManualMember(displayName, phone, now), removeMember(membershipId, now), assignTurns(slots, method, seed, now), assignTurnsByAuction(auctionRules, now), hasFreeSeats(), canStart(), start(now), linkManualMember(phone, accountId, now), applySwappedTurns(first, firstTurn, second, secondTurn), registerDropout(membershipId, now), replaceDroppedMember(dropped, accountId, displayName, phone, now), openNewCycle(firstContributionDate, now), turnCalendar().</td>
+      <td>id, name, organizerId, rules, memberships, turns, turnMethod, drawSeed, turnsAssignedAt, auctionRules, plan, status, createdAt, startedAt. create(organizerId, organizerName, name, rules, now), updateRules(name, rules), defineDestination(destination), join(memberId, displayName, now), addManualMember(displayName, phone, now), removeMember(membershipId, now), assignTurns(slots, method, seed, now), assignTurnsByAuction(auctionRules, now), hasFreeSeats(), activatePaidPlan(), usesFreePlanSlot(), canStart(), start(now), linkManualMember(phone, accountId, now), applySwappedTurns(first, firstTurn, second, secondTurn), registerDropout(membershipId, now), replaceDroppedMember(dropped, accountId, displayName, phone, now), openNewCycle(firstContributionDate, now), turnCalendar().</td>
     </tr>
     <tr>
       <td><b>Invitation</b></td>
@@ -4453,7 +4453,7 @@ La Figura 68 muestra el diagrama de base de datos de Savings Groups.
 
 *Nota.* Diagrama entidad-relación del esquema en PostgreSQL. PK, FK y UQ marcan la clave primaria, las claves foráneas y los valores únicos; el punto negro indica una columna obligatoria, y los extremos de las líneas, la cardinalidad de cada relación. Generado con PlantUML a partir de la definición en SQL (ver Anexo C).
 
-El esquema `savings_groups` tiene cuatro tablas. `savings_groups` guarda la junta con sus reglas en columnas, la fecha del primer aporte, el destino separado en método (Yape o Plin) y celular, la semilla y fecha del sorteo de turnos y, si los turnos se subastan, las reglas de la subasta; `memberships` una fila por integrante, con `member_id` nulo para los registrados sin la aplicación, cuyo celular es opcional; `invitations` los códigos, únicos en toda la base; `turn_slots` el orden de cobro con clave compuesta por junta y turno y unicidad por integrante, de modo que nadie ocupa dos turnos. Las subastas y sus ofertas no están en este esquema sino en `contributions`.
+El esquema `savings_groups` tiene cuatro tablas. `savings_groups` guarda la junta con sus reglas en columnas, la fecha del primer aporte, el destino separado en método (Yape o Plin) y celular, la semilla y fecha del sorteo de turnos, si los turnos se subastan, las reglas de la subasta, y el plan de la junta (gratuito o de pago), nulo en las juntas creadas antes de que existieran los planes; `memberships` una fila por integrante, con `member_id` nulo para los registrados sin la aplicación, cuyo celular es opcional; `invitations` los códigos, únicos en toda la base; `turn_slots` el orden de cobro con clave compuesta por junta y turno y unicidad por integrante, de modo que nadie ocupa dos turnos. Las subastas y sus ofertas no están en este esquema sino en `contributions`.
 
 ### 2.6.3. Bounded Context: Compliance History
 
@@ -4479,7 +4479,7 @@ La Tabla 93 presenta las clases del Domain Layer de Compliance History.
       <td><b>MemberRecord</b></td>
       <td>Aggregate Root</td>
       <td>Historial de un integrante a lo largo de todas sus juntas. Su identidad es la propia cuenta del integrante.</td>
-      <td>accountId, entries, summary, updatedAt. forMember(accountId, now), record(entry, scoring, now), entriesInCycle(cycleId).</td>
+      <td>accountId, entries, summary, updatedAt. forMember(accountId, now), record(entry, scoring, now), withdraw(sourceEventIds, scoring, now), entriesInCycle(cycleId), groups().</td>
     </tr>
     <tr>
       <td><b>ShareLink</b></td>
@@ -4498,6 +4498,12 @@ La Tabla 93 presenta las clases del Domain Layer de Compliance History.
       <td>Value Object</td>
       <td>Resumen agregado: conteos por tipo, juntas completadas y nivel. Es lo que se muestra a la cabeza y en el enlace compartido; nunca los montos ni los nombres de otras juntas.</td>
       <td>onTime, late, covered, rejected, dropouts, cyclesCompleted, level. contributions(), complianceRate().</td>
+    </tr>
+    <tr>
+      <td><b>GroupCompliance</b></td>
+      <td>Value Object</td>
+      <td>Cumplimiento del integrante en una de sus juntas, para el historial por junta y el enlace compartido, que lo muestra sin el nombre de la junta.</td>
+      <td>groupId, groupName, completed, onTime, late, covered, firstActivity, lastActivity. contributions().</td>
     </tr>
     <tr>
       <td><b>ShareToken</b></td>

@@ -71,6 +71,7 @@ CREATE TABLE contributions.expected_contributions (
     currency               CHAR(3) NOT NULL DEFAULT 'PEN',
     status                 VARCHAR(10) NOT NULL DEFAULT 'PENDING',
     settled_by_contribution UUID,
+    received_amount        NUMERIC(12, 2),
     CONSTRAINT fk_expected_period FOREIGN KEY (period_id) REFERENCES contributions.periods (id),
     CONSTRAINT uq_expected_member UNIQUE (period_id, membership_id),
     CONSTRAINT ck_expected_status CHECK (status IN ('PENDING', 'PAID', 'COVERED'))

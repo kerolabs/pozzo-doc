@@ -31,6 +31,7 @@ hide empty members
     - drawSeed : String
     - turnsAssignedAt : Instant
     - auctionRules : AuctionRules
+    - plan : GroupPlan
     - status : GroupStatus
     - createdAt : Instant
     - startedAt : Instant
@@ -43,6 +44,8 @@ hide empty members
     + assignTurns(slots : List<TurnSlot>, method : TurnMethod, seed : String, now : Instant) : void
     + assignTurnsByAuction(rules : AuctionRules, now : Instant) : void
     + hasFreeSeats() : boolean
+    + activatePaidPlan() : void
+    + usesFreePlanSlot() : boolean
     + canStart() : boolean
     + start(now : Instant) : void
     + linkManualMember(phone : String, accountId : UUID, now : Instant) : Optional<Membership>
@@ -118,6 +121,11 @@ hide empty members
     - currency : String
   }
 
+  enum GroupPlan {
+    FREE
+    PAID
+  }
+
   enum GroupStatus {
     DRAFT
     READY
@@ -187,6 +195,7 @@ AuctionRules --> Money
 AuctionRules --> AuctionFallback
 GroupRules --> Money
 GroupRules --> Periodicity
+SavingsGroup --> GroupPlan
 SavingsGroup --> GroupStatus
 SavingsGroup --> TurnMethod
 Membership --> MembershipKind
