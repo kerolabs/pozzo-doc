@@ -103,6 +103,66 @@ La Tabla 1 presenta el registro de versiones del informe.
       <td align="center">Flores Pinchi, Jose Fernando</td>
       <td align="center">Correcciones de la revisión de la AV2: conclusiones con el estado de cada Sprint; Story Points comprometidos, incorporados y completados de los Sprints 1 y 2; significado de un aporte validado; resultados por tarea de las entrevistas, alcance de la validación y estado de los problemas de la evaluación heurística; implementación y revisión por producto; fuente de las cifras del mercado; Sprint Goals en un solo idioma; épicas, glosario y anotaciones de las tablas</td>
     </tr>
+    <tr>
+      <td align="center">4.0</td>
+      <td align="center">28/11/2026</td>
+      <td align="center">Flores Pinchi, Jose Fernando</td>
+      <td align="center">Inicio del Sprint 3 con lo ya construido: backlog, commits, pruebas, endpoints, despliegue y aportes por integrante</td>
+    </tr>
+    <tr>
+      <td align="center">4.1</td>
+      <td align="center">28/11/2026</td>
+      <td align="center">Camargo Briceño, Joseph Julius</td>
+      <td align="center">Remisiones a las tablas renumeradas del cierre y versiones de servicios y aplicación con US27</td>
+    </tr>
+    <tr>
+      <td align="center">4.2</td>
+      <td align="center">28/11/2026</td>
+      <td align="center">Camargo Briceño, Joseph Julius</td>
+      <td align="center">Aplicación en Flutter como versión multiplataforma en los Capítulos II y IV; Sprint 3 con el trabajo de la TB2; sección Video App Validation</td>
+    </tr>
+    <tr>
+      <td align="center">4.3</td>
+      <td align="center">28/11/2026</td>
+      <td align="center">Camargo Briceño, Joseph Julius</td>
+      <td align="center">Diagramas C4 de contenedores y despliegue con la aplicación en Flutter</td>
+    </tr>
+    <tr>
+      <td align="center">4.4</td>
+      <td align="center">28/11/2026</td>
+      <td align="center">Camargo Briceño, Joseph Julius</td>
+      <td align="center">Planificación del Sprint 3 (Story Points, Sprint Goal y matriz de líderes) y capturas de pantallas, Swagger, despliegues e Insights; US27 y SP03 en el Sprint 3 del Product Backlog</td>
+    </tr>
+    <tr>
+      <td align="center">4.5</td>
+      <td align="center">29/11/2026</td>
+      <td align="center">Camargo Briceño, Joseph Julius</td>
+      <td align="center">Reunión de Sprint Planning 3, retrospectiva del Sprint 2 y captura del tablero de Trello</td>
+    </tr>
+    <tr>
+      <td align="center">4.6</td>
+      <td align="center">01/12/2026</td>
+      <td align="center">Camargo Briceño, Joseph Julius</td>
+      <td align="center">Sprint 3 al cierre: comprobante escrito a mano, lectura del comprobante y notificaciones push en Flutter, publicación automática en Firebase App Distribution y versiones v0.2.9, v0.3.4 y v1.0.4</td>
+    </tr>
+    <tr>
+      <td align="center">4.7</td>
+      <td align="center">01/12/2026</td>
+      <td align="center">Camargo Briceño, Joseph Julius</td>
+      <td align="center">Diseño táctico y diagramas de base de datos con los cambios del dominio del Sprint 3</td>
+    </tr>
+    <tr>
+      <td align="center">4.8</td>
+      <td align="center">01/12/2026</td>
+      <td align="center">Camargo Briceño, Joseph Julius</td>
+      <td align="center">Conclusiones y recomendaciones finales</td>
+    </tr>
+    <tr>
+      <td align="center">4.9</td>
+      <td align="center">01/12/2026</td>
+      <td align="center">Camargo Briceño, Joseph Julius</td>
+      <td align="center">Registro de Versiones, Project Report Collaboration Insights y Student Outcome de la TB2</td>
+    </tr>
   </tbody>
 </table>
 
@@ -289,6 +349,63 @@ El informe se elabora en el repositorio `pozzo-doc` de la organización Kerolabs
 
 ![Commits de la rama develop del repositorio del informe, AV2](docs/images/insights_commits_av2.png){width=55%}
 
+## TB2
+
+**Organización del trabajo.** El equipo mantuvo el flujo de las entregas anteriores: GitFlow con una rama por cambio, Pull Requests hacia `develop` y el check de Conventional Commits requerido para integrar. En esta entrega Flores aplicó las correcciones que pidió la revisión de la AV2 e inició la sección del Sprint 3 con lo que ya estaba construido; Camargo llevó la aplicación en Flutter a los Capítulos II y IV, completó la planificación y la evidencia del Sprint 3, actualizó los diagramas C4 y tácticos y redactó las conclusiones finales. [[PENDIENTE: aportes de Sanchez, Solis y Tirado al informe de la TB2]]
+
+**Coordinación.** La reunión de Sprint Planning del 15 de noviembre de 2026, por Discord y con los cinco integrantes, fijó el alcance del Sprint 3. La redacción fue asíncrona, y cada cambio del informe entró por su Pull Request.
+
+**Aportes por integrante.** Entre el 14 de noviembre y el 1 de diciembre de 2026, sin contar esta actualización del registro, se integraron 16 Pull Requests y 25 commits en `develop`. El cuadro resume las secciones que cada integrante redactó o corrigió y su actividad en el repositorio del informe (ver Tabla 5).
+
+<table>
+  <caption>Participación de cada integrante en la entrega TB2</caption>
+  <colgroup><col width="26%"><col width="50%"><col width="12%"><col width="12%"></colgroup>
+  <thead>
+    <tr>
+      <th>Integrante</th>
+      <th>Secciones redactadas o corregidas en TB2</th>
+      <th align="center">Pull Requests</th>
+      <th align="center">Commits</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Camargo Briceño, Joseph Julius</td>
+      <td>Aplicación en Flutter en el Capítulo II, en la configuración del Capítulo IV y en los diagramas C4; diseño táctico y diagramas de base de datos con los cambios del Sprint 3; planificación, backlog, evidencias, capturas e insights del Sprint 3; sección Video App Validation; conclusiones y recomendaciones finales; Registro de Versiones, Collaboration Insights y Student Outcome de esta entrega.</td>
+      <td align="center">14</td>
+      <td align="center">12</td>
+    </tr>
+    <tr>
+      <td>Flores Pinchi, Jose Fernando</td>
+      <td>Correcciones de la revisión de la AV2 (conclusiones, alcance de los Sprints 1 y 2, aporte validado, pruebas de la aplicación, validación, cifras del mercado, glosario y títulos) e inicio de la sección del Sprint 3.</td>
+      <td align="center">2</td>
+      <td align="center">13</td>
+    </tr>
+    <tr>
+      <td>Sanchez Benavente, Leonardo Matias</td>
+      <td>Sin aportes al repositorio del informe en esta entrega. Su aporte se concentró en la aplicación en Flutter, que se detalla en el capítulo de implementación, en la sección Team Collaboration Insights during Sprint.</td>
+      <td align="center">0</td>
+      <td align="center">0</td>
+    </tr>
+    <tr>
+      <td>Solis Campos, Estefano Sebastian</td>
+      <td>Sin aportes al repositorio del informe en esta entrega. [[PENDIENTE: aportes de Solis en la TB2]]</td>
+      <td align="center">0</td>
+      <td align="center">0</td>
+    </tr>
+    <tr>
+      <td>Tirado Carrera, Gabriela Luciana</td>
+      <td>Sin aportes al repositorio del informe en esta entrega. Su aporte se concentró en la aplicación en Flutter, que se detalla en el capítulo de implementación, en la sección Team Collaboration Insights during Sprint.</td>
+      <td align="center">0</td>
+      <td align="center">0</td>
+    </tr>
+  </tbody>
+</table>
+
+**Evidencia.** La siguiente captura muestra los commits de la rama `develop` del repositorio entre el 14 de noviembre y el 1 de diciembre, con su autor y los merges de cada Pull Request (ver Figura 8).
+
+![Commits de la rama develop del repositorio del informe, TB2](docs/images/insights_commits_tb2.png){width=55%}
+
 <!-- pdf:omit-start -->
 
 # Contenido
@@ -390,7 +507,7 @@ El curso contribuye al cumplimiento del Student Outcome ABET:\
 ABET - EAC - Student Outcome 7\
 Criterio: La capacidad de adquirir y aplicar nuevos conocimientos según sea necesario, utilizando estrategias de aprendizaje apropiadas.
 
-En el siguiente cuadro se describe las acciones realizadas y enunciados de conclusiones por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET – EAC - Student Outcome 7 (ver Tabla 5).
+En el siguiente cuadro se describe las acciones realizadas y enunciados de conclusiones por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET – EAC - Student Outcome 7 (ver Tabla 6).
 
 <table>
   <caption>Student Outcome: criterios, acciones y conclusiones</caption>
@@ -420,6 +537,11 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
     </tr>
     <tr>
       <td></td>
+      <td><b>Camargo Briceño, Joseph Julius</b><br><i>TB2:</i> Cerró los servicios RESTful del Sprint 3 hasta la versión <code>v0.2.8</code>: el historial compartido por junta, los planes de la junta, volver a revisar un aporte, los comprobantes corregidos a mano y el pozo que suma lo que entregó cada integrante. Corrigió en la aplicación en Kotlin los problemas de la validación y abrió los enlaces de invitación con Android App Links. Creó el repositorio de la aplicación en Flutter con la estructura del curso y le llevó el efectivo de US27, los enlaces de invitación y las notificaciones push con Firebase Cloud Messaging; probó las dos aplicaciones en el emulador contra los servicios desplegados y dejó su publicación en Firebase App Distribution a cargo de un workflow que se dispara con cada release. En el informe llevó la aplicación en Flutter a los Capítulos II y IV, actualizó los diagramas C4 y tácticos, y redactó la planificación y la evidencia del Sprint 3 y las conclusiones finales.</td>
+      <td><i>TB2:</i> El Sprint 3 completó las historias pendientes y corrigió lo que encontraron la validación y la revisión de la AV2, y Pozzo quedó en dos aplicaciones con las mismas funcionalidades, distribuidas con Firebase App Distribution. Probar en el emulador contra los servicios desplegados volvió a encontrar fallas que las pruebas no cubrían: el pozo que sumaba lo debido y no lo recibido, un build de release que no compilaba y un enlace que no abría la aplicación cerrada; cada una se corrigió con su prueba o con un control nuevo en la integración continua.</td>
+    </tr>
+    <tr>
+      <td></td>
       <td><b>Flores Pinchi, Jose Fernando</b><br><i>AV1:</i> Aplicó el Lean UX Process para redactar el Problem Statement, los cinco tipos de Assumptions, los Hypothesis Statements y el Lean UX Canvas; diseñó, registró y analizó las entrevistas a cabezas de junta y participantes con sustento estadístico; y diseñó el nivel táctico de los Bounded Contexts Contributions y Savings Groups en sus cuatro capas.</td>
       <td></td>
     </tr>
@@ -431,6 +553,11 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
     <tr>
       <td></td>
       <td><b>Flores Pinchi, Jose Fernando</b><br><i>AV2:</i> Diseñó las entrevistas de validación con tareas que recorren las nueve épicas funcionales del producto, registró las tres entrevistas realizadas a cabezas de junta y participantes, y sumó sus hallazgos a la evaluación heurística. En la aplicación móvil integró a <code>develop</code> la entrega del pozo con su transferencia, los períodos anteriores y el nuevo ciclo.</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td><b>Flores Pinchi, Jose Fernando</b><br><i>TB2:</i> En los servicios registró el monto en efectivo confirmado por la cabeza (US27) y envió a revisión el comprobante escrito a mano, con sus escenarios de aceptación. En las dos aplicaciones llevó esos cambios, escribió las pruebas de los flujos del dinero y, en la de Flutter, la lectura del comprobante con ML Kit. En el informe aplicó las correcciones de la revisión de la AV2 e inició la sección del Sprint 3.</td>
       <td></td>
     </tr>
     <tr>
@@ -450,6 +577,11 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
     </tr>
     <tr>
       <td></td>
+      <td><b>Sanchez Benavente, Leonardo Matias</b><br><i>TB2:</i> En la aplicación en Flutter construyó el núcleo (cliente HTTP, base de datos local, formatos y componentes) y llevó a ella los flujos de los cinco bounded contexts contra los servicios desplegados.</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td></td>
       <td><b>Solis Campos, Estefano Sebastian</b><br><i>AV1:</i> Describió los segmentos objetivo con sustento estadístico, realizó el análisis competitivo con el landscape, el SWOT de cada competidor y las estrategias frente a ellos, y modeló la arquitectura de software con el C4 Model en Structurizr en sus niveles de contexto, contenedores y despliegue.</td>
       <td></td>
     </tr>
@@ -465,6 +597,11 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
     </tr>
     <tr>
       <td></td>
+      <td><b>Solis Campos, Estefano Sebastian</b><br><i>TB2:</i> [[PENDIENTE: actividades de Solis en la TB2]]</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td></td>
       <td><b>Tirado Carrera, Gabriela Luciana</b><br><i>AV1:</i> Redactó la descripción de la startup y los perfiles del equipo, elaboró los User Journey Maps y los Empathy Maps en UXPressia, facilitó el Big Picture EventStorming y diseñó los cinco Bounded Context Canvases y el Context Mapping con los patrones de relación entre contextos.</td>
       <td></td>
     </tr>
@@ -476,6 +613,11 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
     <tr>
       <td></td>
       <td><b>Tirado Carrera, Gabriela Luciana</b><br><i>AV2:</i> Integró a <code>develop</code> de la aplicación móvil el retiro de un integrante con la opción de deshacerlo, el registro de la deserción y la asignación de su reemplazo.</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td><b>Tirado Carrera, Gabriela Luciana</b><br><i>TB2:</i> En la aplicación en Flutter agregó compartir la invitación y el aporte, evitó pedir dos veces el código SMS con sus pruebas, e integró a <code>develop</code> el trabajo de Sanchez.</td>
       <td></td>
     </tr>
     <tr>
@@ -495,6 +637,11 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
     </tr>
     <tr>
       <td></td>
+      <td><b>Camargo Briceño, Joseph Julius</b><br><i>TB2:</i> Aprendió Flutter y Dart sobre el proyecto de ejemplo del curso, comparando cada pantalla con su par en Kotlin; las notificaciones push en Flutter con Firebase Cloud Messaging y flutter_local_notifications, y por qué los servicios necesitan el token de registro y no el identificador de instalación que propone la versión nueva de la biblioteca; Android App Links para dos aplicaciones firmadas con la misma llave; las reglas de R8 para las bibliotecas opcionales de ML Kit; y GitHub Actions con secretos para compilar, firmar y distribuir cada release.</td>
+      <td><i>TB2:</i> En la TB2 el aprendizaje llegó a más productos: Flores llevó cambios a los servicios y a las dos aplicaciones, y Sanchez y Tirado construyeron la aplicación en Flutter. Lo que no se cumplió es la revisión entre integrantes, porque casi todos los pull requests los integró su autor. La distribución con Firebase App Distribution quedó automatizada, de modo que cualquier integrante puede publicar una versión.</td>
+    </tr>
+    <tr>
+      <td></td>
       <td><b>Flores Pinchi, Jose Fernando</b><br><i>AV1:</i> Revisó el libro Lean UX de Gothelf y Seiden para distinguir los cinco tipos de assumptions y formular hipótesis comprobables, investigó buenas prácticas de diseño de entrevistas para construir arquetipos, y se familiarizó con el modelo por capas de Domain-Driven Design para diseñar el contexto core de la solución.</td>
       <td></td>
     </tr>
@@ -506,6 +653,11 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
     <tr>
       <td></td>
       <td><b>Flores Pinchi, Jose Fernando</b><br><i>AV2:</i> Estudió la evaluación heurística de Nielsen y su escala de severidad, y el diseño de entrevistas de validación con tareas observables, para medir si cada participante completa la tarea, con o sin ayuda, y en qué pantalla se detiene.</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td><b>Flores Pinchi, Jose Fernando</b><br><i>TB2:</i> [[PENDIENTE: conocimiento nuevo que Flores adquirió y aplicó en la TB2]]</td>
       <td></td>
     </tr>
     <tr>
@@ -525,6 +677,11 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
     </tr>
     <tr>
       <td></td>
+      <td><b>Sanchez Benavente, Leonardo Matias</b><br><i>TB2:</i> [[PENDIENTE: conocimiento nuevo que Sanchez adquirió y aplicó en la TB2]]</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td></td>
       <td><b>Solis Campos, Estefano Sebastian</b><br><i>AV1:</i> Aprendió el C4 Model y el DSL de Structurizr para describir la arquitectura como código versionable, e investigó las fuentes estadísticas del INEI y la SBS y la oferta de los competidores para sustentar los segmentos y el análisis competitivo.</td>
       <td></td>
     </tr>
@@ -536,6 +693,11 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
     <tr>
       <td></td>
       <td><b>Solis Campos, Estefano Sebastian</b><br><i>AV2:</i> Pasó de documentar la aplicación a trabajar sobre sus pantallas en Jetpack Compose y sus view models, y aprendió a integrar una rama que parte de la de otro integrante.</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td></td>
+      <td><b>Solis Campos, Estefano Sebastian</b><br><i>TB2:</i> [[PENDIENTE: conocimiento nuevo que Solis adquirió y aplicó en la TB2]]</td>
       <td></td>
     </tr>
     <tr>
@@ -553,12 +715,17 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
       <td><b>Tirado Carrera, Gabriela Luciana</b><br><i>AV2:</i> Se familiarizó con la organización por capas de la aplicación en Kotlin y con los mensajes que se pueden deshacer en Jetpack Compose, que llevan a la aplicación la regla de los cinco segundos para retirar a un integrante.</td>
       <td></td>
     </tr>
+    <tr>
+      <td></td>
+      <td><b>Tirado Carrera, Gabriela Luciana</b><br><i>TB2:</i> [[PENDIENTE: conocimiento nuevo que Tirado adquirió y aplicó en la TB2]]</td>
+      <td></td>
+    </tr>
   </tbody>
 </table>
 
 # Objetivos SMART
 
-Cada integrante formula dos objetivos para su desarrollo profesional una vez finalizada la carrera. Cada objetivo es específico, medible, alcanzable, relevante y con plazo definido (ver Tabla 6).
+Cada integrante formula dos objetivos para su desarrollo profesional una vez finalizada la carrera. Cada objetivo es específico, medible, alcanzable, relevante y con plazo definido (ver Tabla 7).
 
 <table>
   <caption>Objetivos SMART del proyecto</caption>
