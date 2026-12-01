@@ -340,3 +340,41 @@ Los diagramas de arquitectura del capítulo de Requirements Development and Soft
     </tr>
   </tbody>
 </table>
+
+## Anexo D. Videos de Exposiciones
+
+Para cada entrega el equipo grabó su exposición, con la presentación junto a los artefactos y a los integrantes ante la cámara. La Tabla 200 reúne el enlace privado de cada video, publicado en el OneDrive del docente, y su duración.
+
+<table>
+  <caption>Videos de exposición de cada entrega</caption>
+  <colgroup><col width="14%"><col width="66%"><col width="20%"></colgroup>
+  <thead>
+    <tr>
+      <th>Entrega</th>
+      <th>Enlace del video</th>
+      <th>Duración</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>AV1</td>
+      <td>[[PENDIENTE: enlace privado del video de exposición de la AV1]]</td>
+      <td>[[PENDIENTE: duración]]</td>
+    </tr>
+    <tr>
+      <td>TB1</td>
+      <td>[[PENDIENTE: enlace privado del video de exposición de la TB1]]</td>
+      <td>[[PENDIENTE: duración]]</td>
+    </tr>
+    <tr>
+      <td>AV2</td>
+      <td>[[PENDIENTE: enlace privado del video de exposición de la AV2]]</td>
+      <td>[[PENDIENTE: duración]]</td>
+    </tr>
+    <tr>
+      <td>TB2</td>
+      <td>[[PENDIENTE: enlace privado del video de exposición de la TB2]]</td>
+      <td>[[PENDIENTE: duración]]</td>
+    </tr>
+  </tbody>
+</table>
