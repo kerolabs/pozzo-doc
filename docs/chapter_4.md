@@ -5610,6 +5610,16 @@ La Tabla 176 relaciona cada historia con sus tareas, su responsable y su estado.
       <td>Done</td>
     </tr>
     <tr>
+      <td></td>
+      <td></td>
+      <td>T96</td>
+      <td>Imágenes subidas desde Flutter</td>
+      <td>Servicios: reconocer el tipo de una imagen por su contenido y no por el que declara la aplicación, porque la de Flutter la envía sin tipo y el comprobante, la transferencia del pozo y la foto de perfil no se guardaban; lo encontró la sesión del video App Validation (pozzo-backend#81).</td>
+      <td>Sin estimar</td>
+      <td>Flores Pinchi, Jose Fernando</td>
+      <td>Done</td>
+    </tr>
+    <tr>
       <td>US40</td>
       <td>Consultar mi historial de cumplimiento</td>
       <td>T86</td>
@@ -5684,7 +5694,7 @@ La Tabla 176 relaciona cada historia con sus tareas, su responsable y su estado.
       <td></td>
       <td>T93</td>
       <td>Release y despliegue</td>
-      <td>Llevar <code>develop</code> a <code>main</code> y desplegar en Oracle Cloud las versiones <code>v0.2.3</code> a <code>v0.2.9</code> de los servicios (pozzo-backend#68, #70, #72, #74, #76, #78 y #80); marcar las versiones <code>v0.2.1</code> a <code>v0.3.4</code> de la aplicación en Kotlin (pozzo-mobile#33, #38, #41, #43, #45 y #47) y <code>v1.0.0</code> a <code>v1.0.4</code> de la aplicación en Flutter (pozzo-mobile-flutter#7, #9, #13, #15, #17 y #19); y publicar cada release en Firebase App Distribution con el workflow <code>Release</code> de los dos repositorios (pozzo-mobile#46, pozzo-mobile-flutter#14), para el grupo de testers.</td>
+      <td>Llevar <code>develop</code> a <code>main</code> y desplegar en Oracle Cloud las versiones <code>v0.2.3</code> a <code>v0.2.10</code> de los servicios (pozzo-backend#68, #70, #72, #74, #76, #78, #80 y #82); marcar las versiones <code>v0.2.1</code> a <code>v0.3.4</code> de la aplicación en Kotlin (pozzo-mobile#33, #38, #41, #43, #45 y #47) y <code>v1.0.0</code> a <code>v1.0.4</code> de la aplicación en Flutter (pozzo-mobile-flutter#7, #9, #13, #15, #17 y #19); y publicar cada release en Firebase App Distribution con el workflow <code>Release</code> de los dos repositorios (pozzo-mobile#46, pozzo-mobile-flutter#14), para el grupo de testers.</td>
       <td>Sin estimar</td>
       <td>Camargo Briceño, Joseph Julius; Flores Pinchi, Jose Fernando</td>
       <td>Done</td>
@@ -5696,7 +5706,7 @@ La Tabla 176 relaciona cada historia con sus tareas, su responsable y su estado.
 
 En el Sprint 3 cada cambio se trabajó en su propia rama, entró a `develop` por pull request con los checks en verde y llegó a `main` en un pull request de release. Las tablas siguientes listan los commits de cada repositorio, sin contar los merges.
 
-**Servicios RESTful.** La Tabla 177 lista los 8 commits de `kerolabs/pozzo-backend`, con la rama en la que se hicieron.
+**Servicios RESTful.** La Tabla 177 lista los 9 commits de `kerolabs/pozzo-backend`, con la rama en la que se hicieron.
 
 <table>
   <caption>Commits de implementación de pozzo-backend en el Sprint 3</caption>
@@ -5712,6 +5722,14 @@ En el Sprint 3 cada cambio se trabajó en su propia rama, entró a `develop` por
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td>kerolabs/pozzo-backend</td>
+      <td>fix/detect-uploaded-image-type</td>
+      <td><a href="https://github.com/kerolabs/pozzo-backend/commit/6d8ce1f">6d8ce1f</a></td>
+      <td>fix(uploads): recognize the image type from its bytes</td>
+      <td>The Flutter app sends every image as application/octet-stream, so the receipt, the proof of the pot delivery and the profile photo were all rejected with a 400 and the receipt image was never kept. The image endpoints now take the type from the first bytes of the file (JPEG, PNG or WebP) instead of the declared media type. This also rejects a file that claims to be an image but is not one.</td>
+      <td>02/12/2026</td>
+    </tr>
     <tr>
       <td>kerolabs/pozzo-backend</td>
       <td>feature/receipt-typed-by-hand</td>
@@ -6359,7 +6377,7 @@ En el Sprint 3 cada cambio se trabajó en su propia rama, entró a `develop` por
 
 #### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
-**Servicios RESTful.** La suite creció con cada pull request del Sprint. Se agregaron una clase y 17 métodos de pruebas unitarias y ocho escenarios de aceptación, con lo que la suite llega a 17 clases de pruebas unitarias con 117 métodos, 3 clases de integración con 15 métodos y 83 escenarios de aceptación. La Tabla 182 indica qué cambió. El workflow `Tests` de GitHub Actions las ejecuta en cada pull request y en cada push a `develop` y `main`.
+**Servicios RESTful.** La suite creció con cada pull request del Sprint. Se agregaron dos clases y 19 métodos de pruebas unitarias, 2 métodos de pruebas de integración y ocho escenarios de aceptación, con lo que la suite llega a 18 clases de pruebas unitarias con 119 métodos, 3 clases de integración con 17 métodos y 83 escenarios de aceptación. La Tabla 182 indica qué cambió. El workflow `Tests` de GitHub Actions las ejecuta en cada pull request y en cada push a `develop` y `main`.
 
 <table>
   <caption>Pruebas de los servicios agregadas en el Sprint 3</caption>
@@ -6401,6 +6419,16 @@ En el Sprint 3 cada cambio se trabajó en su propia rama, entró a `develop` por
       <td><code>ts05-contributions-and-receipts.feature</code></td>
       <td>5 escenarios</td>
       <td>Volver a revisar una aprobación, el comprobante corregido a mano o escrito a mano, y el monto en efectivo distinto sin y con confirmación, que el pozo suma tal como se recibió (pozzo-backend#71, #75, #77 y #79)</td>
+    </tr>
+    <tr>
+      <td><code>UploadedImageTypesTest</code></td>
+      <td>2 métodos</td>
+      <td>El tipo de una imagen se reconoce por su contenido (JPEG, PNG y WebP) y se rechaza un archivo que no lo es (clase nueva, pozzo-backend#81)</td>
+    </tr>
+    <tr>
+      <td><code>ContributionsIntegrationTest</code></td>
+      <td>2 métodos</td>
+      <td>Una imagen enviada sin tipo se guarda, y un archivo que dice ser imagen sin serlo se rechaza (pozzo-backend#81)</td>
     </tr>
   </tbody>
 </table>
@@ -6464,11 +6492,11 @@ La Figura 173 muestra los recursos Savings Groups y Contributions en la document
 
 #### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
-El despliegue no cambió de infraestructura: los servicios siguen en la instancia de Oracle Cloud, y el workflow `Deploy` los publica en cada push a `main`. En este Sprint llegaron a producción las versiones `v0.2.3` (historial compartido por junta), `v0.2.4` (planes de la junta), `v0.2.5` (volver a revisar y comprobantes corregidos a mano), `v0.2.6` (desde cuándo espera un aporte en revisión), `v0.2.7` (efectivo con un monto distinto confirmado, US27), `v0.2.8` (el pozo suma lo que entregó cada integrante) y `v0.2.9` (el comprobante escrito a mano pasa a revisión). La aplicación en Kotlin quedó marcada como `v0.2.1`, `v0.3.0`, `v0.3.1`, con el monto distinto de US27 y las pruebas de sus flujos principales, `v0.3.2`, `v0.3.3`, con el comprobante escrito a mano, y `v0.3.4`, la que se distribuye; la aplicación en Flutter, como `v1.0.0` y `v1.0.1`, `v1.0.2` con la lectura del comprobante, `v1.0.3` y `v1.0.4` con las notificaciones push. El landing page y las páginas públicas se publicaron en GitHub Pages con sus correcciones.
+El despliegue no cambió de infraestructura: los servicios siguen en la instancia de Oracle Cloud, y el workflow `Deploy` los publica en cada push a `main`. En este Sprint llegaron a producción las versiones `v0.2.3` (historial compartido por junta), `v0.2.4` (planes de la junta), `v0.2.5` (volver a revisar y comprobantes corregidos a mano), `v0.2.6` (desde cuándo espera un aporte en revisión), `v0.2.7` (efectivo con un monto distinto confirmado, US27), `v0.2.8` (el pozo suma lo que entregó cada integrante), `v0.2.9` (el comprobante escrito a mano pasa a revisión) y `v0.2.10` (las imágenes que sube la aplicación en Flutter se guardan). La aplicación en Kotlin quedó marcada como `v0.2.1`, `v0.3.0`, `v0.3.1`, con el monto distinto de US27 y las pruebas de sus flujos principales, `v0.3.2`, `v0.3.3`, con el comprobante escrito a mano, y `v0.3.4`, la que se distribuye; la aplicación en Flutter, como `v1.0.0` y `v1.0.1`, `v1.0.2` con la lectura del comprobante, `v1.0.3` y `v1.0.4` con las notificaciones push. El landing page y las páginas públicas se publicaron en GitHub Pages con sus correcciones.
 
 Las dos aplicaciones se distribuyen con Firebase App Distribution, en el proyecto `kerolabs-pozzo`: Pozzo 0.3.4 (`pe.kerolabs.pozzo`) y Pozzo Flutter 1.0.4 (`pe.kerolabs.pozzo.flutter`). Las dos se firman con la misma llave, y el archivo `assetlinks.json` de las páginas públicas autoriza a ambas a abrir los enlaces de invitación (kerolabs.github.io#13). Quien prueba una aplicación está en el grupo de testers del proyecto, recibe la invitación por correo y la instala sin pasar por una tienda. Desde las versiones `v0.3.4` y `v1.0.4` ningún APK se sube a mano: el workflow `Release` de cada repositorio lo compila, lo firma y lo envía al grupo cuando se publica un release de GitHub, y cualquier integrante con permiso de escritura puede publicarlo.
 
-La Figura 174 muestra las siete ejecuciones del workflow `Deploy` del Sprint, una por cada integración a `main` (pozzo-backend#68, #70, #72, #74, #76, #78 y #80), todas exitosas. La última, del 29 de noviembre, dejó desplegada la versión `v0.2.9`: <https://github.com/kerolabs/pozzo-backend/actions/runs/46309478752>.
+La Figura 174 muestra las ocho ejecuciones del workflow `Deploy` del Sprint, una por cada integración a `main` (pozzo-backend#68, #70, #72, #74, #76, #78, #80 y #82), todas exitosas. La última, del 1 de diciembre, dejó desplegada la versión `v0.2.10`: <https://github.com/kerolabs/pozzo-backend/actions/runs/46787745690>.
 
 ![Despliegues de los servicios RESTful del Sprint 3 con el workflow Deploy](images/chapter_4/deploy_runs_sprint3.png){width=90%}
 
@@ -6504,16 +6532,16 @@ La Tabla 184 muestra los commits de cada integrante por repositorio desde el ini
       <td>5</td>
       <td>10</td>
       <td>16</td>
-      <td>13</td>
+      <td>16</td>
     </tr>
     <tr>
       <td>Flores Pinchi, Jose Fernando</td>
       <td>0</td>
       <td>0</td>
-      <td>3</td>
+      <td>4</td>
       <td>8</td>
       <td>15</td>
-      <td>13</td>
+      <td>14</td>
     </tr>
     <tr>
       <td>Sanchez Benavente, Leonardo Matias</td>
@@ -6560,7 +6588,7 @@ La Tabla 185 muestra qué implementó cada integrante en cada producto y quién 
   <tbody>
     <tr>
       <td>Servicios RESTful</td>
-      <td>Camargo: historial compartido por junta, planes de la junta, volver a revisar y comprobantes corregidos a mano, desde cuándo espera un aporte en revisión y el pozo con el monto recibido (pozzo-backend#67, #69, #71, #73 y #77). Flores: monto en efectivo confirmado y comprobante escrito a mano (#75 y #79).</td>
+      <td>Camargo: historial compartido por junta, planes de la junta, volver a revisar y comprobantes corregidos a mano, desde cuándo espera un aporte en revisión y el pozo con el monto recibido (pozzo-backend#67, #69, #71, #73 y #77). Flores: monto en efectivo confirmado, comprobante escrito a mano e imágenes subidas desde Flutter (#75, #79 y #81).</td>
       <td>Los pull requests de Camargo los integró su autor. El de Flores pasó la suite completa en GitHub Actions y lo integró su autor.</td>
     </tr>
     <tr>
@@ -6580,7 +6608,7 @@ La Tabla 185 muestra qué implementó cada integrante en cada producto y quién 
     </tr>
     <tr>
       <td>Informe</td>
-      <td>Flores: correcciones de la revisión de la AV2 y sección del Sprint 3 (pozzo-doc#109 y #110). Camargo: remisiones de las tablas, la aplicación en Flutter en el informe, lo construido al cierre del Sprint 3 y la sección Video App Validation (pozzo-doc#111 y #112). Solis: enlace al video del flujo de navegación del Sprint 3 (pozzo-doc#120). Sanchez y Tirado no aportaron al informe en esta entrega.</td>
+      <td>Flores: correcciones de la revisión de la AV2, sección del Sprint 3 y video App Validation (pozzo-doc#109, #110 y #127). Camargo: remisiones de las tablas, la aplicación en Flutter en el informe, lo construido al cierre del Sprint 3 y la sección Video App Validation (pozzo-doc#111 y #112). Solis: enlace al video del flujo de navegación del Sprint 3 (pozzo-doc#120). Sanchez y Tirado no aportaron al informe en esta entrega.</td>
       <td>Integrado por su autor.</td>
     </tr>
   </tbody>
