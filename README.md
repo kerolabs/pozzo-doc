@@ -187,6 +187,12 @@ La Tabla 1 presenta el registro de versiones del informe.
       <td align="center">Camargo Briceño, Joseph Julius</td>
       <td align="center">Imágenes subidas desde Flutter y versión v0.2.10 de los servicios en el Sprint 3</td>
     </tr>
+    <tr>
+      <td align="center">4.14</td>
+      <td align="center">01/12/2026</td>
+      <td align="center">Camargo Briceño, Joseph Julius</td>
+      <td align="center">Conocimiento nuevo de cada integrante en el Student Outcome de la TB2</td>
+    </tr>
   </tbody>
 </table>
 
@@ -682,7 +688,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
     </tr>
     <tr>
       <td></td>
-      <td><b>Flores Pinchi, Jose Fernando</b><br><i>TB2:</i> [[PENDIENTE: conocimiento nuevo que Flores adquirió y aplicó en la TB2]]</td>
+      <td><b>Flores Pinchi, Jose Fernando</b><br><i>TB2:</i> Aprendió a leer texto en imágenes con ML Kit desde Flutter, llevando a Dart la lectura del comprobante que ya hacía la aplicación en Kotlin; a probar los view models de las dos aplicaciones con repositorios en memoria en lugar de los servicios; a escribir escenarios de aceptación en Gherkin para las reglas nuevas de los servicios; y a reconocer el tipo de una imagen por sus primeros bytes. Además condujo una sesión de validación con la aplicación instalada desde Firebase App Distribution, y de ella salió una corrección del mismo día.</td>
       <td></td>
     </tr>
     <tr>
@@ -702,7 +708,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
     </tr>
     <tr>
       <td></td>
-      <td><b>Sanchez Benavente, Leonardo Matias</b><br><i>TB2:</i> [[PENDIENTE: conocimiento nuevo que Sanchez adquirió y aplicó en la TB2]]</td>
+      <td><b>Sanchez Benavente, Leonardo Matias</b><br><i>TB2:</i> Aprendió Flutter y Dart al llevar la aplicación de Kotlin a una versión multiplataforma con la estructura del ejemplo del curso: un núcleo compartido y una carpeta por bounded context con sus cuatro capas, http para los servicios, get_it como localizador de servicios, sqflite para la copia local y view models que publican un estado inmutable a las pantallas.</td>
       <td></td>
     </tr>
     <tr>
@@ -722,7 +728,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
     </tr>
     <tr>
       <td></td>
-      <td><b>Solis Campos, Estefano Sebastian</b><br><i>TB2:</i> [[PENDIENTE: conocimiento nuevo que Solis adquirió y aplicó en la TB2]]</td>
+      <td><b>Solis Campos, Estefano Sebastian</b><br><i>TB2:</i> Aprendió a planificar y grabar un recorrido de la aplicación que sigue el orden de los flujos de la Sprint Review, de modo que el video sirva como evidencia de ejecución del Sprint 3, y a publicarlo y enlazarlo desde el informe con una rama y un Pull Request propios.</td>
       <td></td>
     </tr>
     <tr>
@@ -742,7 +748,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
     </tr>
     <tr>
       <td></td>
-      <td><b>Tirado Carrera, Gabriela Luciana</b><br><i>TB2:</i> [[PENDIENTE: conocimiento nuevo que Tirado adquirió y aplicó en la TB2]]</td>
+      <td><b>Tirado Carrera, Gabriela Luciana</b><br><i>TB2:</i> Aprendió a usar la hoja de compartir nativa del celular desde Flutter con share_plus, a evitar que un pedido se repita mientras el anterior sigue en curso, y a probar los estados de un view model con flutter_test y repositorios simulados; también integró a develop el Pull Request con el trabajo de otro integrante.</td>
       <td></td>
     </tr>
   </tbody>
