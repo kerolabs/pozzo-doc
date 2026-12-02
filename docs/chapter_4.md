@@ -6531,7 +6531,7 @@ La Tabla 184 muestra los commits de cada integrante por repositorio desde el ini
       <td>0</td>
       <td>0</td>
       <td>0</td>
-      <td>0</td>
+      <td>1</td>
     </tr>
     <tr>
       <td>Tirado Carrera, Gabriela Luciana</td>
@@ -6580,13 +6580,13 @@ La Tabla 185 muestra qué implementó cada integrante en cada producto y quién 
     </tr>
     <tr>
       <td>Informe</td>
-      <td>Flores: correcciones de la revisión de la AV2 y sección del Sprint 3 (pozzo-doc#109 y #110). Camargo: remisiones de las tablas, la aplicación en Flutter en el informe, lo construido al cierre del Sprint 3 y la sección Video App Validation (pozzo-doc#111 y #112). [[PENDIENTE: aportes de los demás integrantes al informe de la TB2]]</td>
+      <td>Flores: correcciones de la revisión de la AV2 y sección del Sprint 3 (pozzo-doc#109 y #110). Camargo: remisiones de las tablas, la aplicación en Flutter en el informe, lo construido al cierre del Sprint 3 y la sección Video App Validation (pozzo-doc#111 y #112). Solis: enlace al video del flujo de navegación del Sprint 3 (pozzo-doc#120). Sanchez y Tirado no aportaron al informe en esta entrega.</td>
       <td>Integrado por su autor.</td>
     </tr>
   </tbody>
 </table>
 
-La distribución de la Tabla 173 se cumplió en parte. Camargo llevó la revisión de comprobantes, los planes de la junta, el historial por rol y el despliegue de los servicios. Flores llevó el aporte en efectivo y el comprobante escrito a mano a los servicios y a las aplicaciones con sus escenarios de aceptación, y escribió las pruebas de las dos aplicaciones (pozzo-backend#75 y #79, pozzo-mobile#39, #40 y #44, pozzo-mobile-flutter#10 a #12). Sanchez y Tirado dedicaron el Sprint a la aplicación en Flutter, que no estaba en la tabla, en lugar de llevar las ofertas de la subasta y la deserción a los servicios. [[PENDIENTE: aportes de Solis en el Sprint 3]] La revisión en parejas tampoco se cumplió: los pull requests de los servicios y de la aplicación en Kotlin los integró su propio autor, y solo en Flutter el trabajo de un integrante lo integró otra.
+La distribución de la Tabla 173 se cumplió en parte. Camargo llevó la revisión de comprobantes, los planes de la junta, el historial por rol y el despliegue de los servicios. Flores llevó el aporte en efectivo y el comprobante escrito a mano a los servicios y a las aplicaciones con sus escenarios de aceptación, y escribió las pruebas de las dos aplicaciones (pozzo-backend#75 y #79, pozzo-mobile#39, #40 y #44, pozzo-mobile-flutter#10 a #12). Sanchez y Tirado dedicaron el Sprint a la aplicación en Flutter, que no estaba en la tabla, en lugar de llevar las ofertas de la subasta y la deserción a los servicios. Solis no llevó código a los repositorios en el Sprint 3; su aporte fue el video del flujo de navegación de la aplicación para la Sprint Review. La revisión en parejas tampoco se cumplió: los pull requests de los servicios y de la aplicación en Kotlin los integró su propio autor, y solo en Flutter el trabajo de un integrante lo integró otra.
 
 <!-- pdf:desde av2 -->
 

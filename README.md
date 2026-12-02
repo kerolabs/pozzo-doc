@@ -351,11 +351,11 @@ El informe se elabora en el repositorio `pozzo-doc` de la organización Kerolabs
 
 ## TB2
 
-**Organización del trabajo.** El equipo mantuvo el flujo de las entregas anteriores: GitFlow con una rama por cambio, Pull Requests hacia `develop` y el check de Conventional Commits requerido para integrar. En esta entrega Flores aplicó las correcciones que pidió la revisión de la AV2 e inició la sección del Sprint 3 con lo que ya estaba construido; Camargo llevó la aplicación en Flutter a los Capítulos II y IV, completó la planificación y la evidencia del Sprint 3, actualizó los diagramas C4 y tácticos y redactó las conclusiones finales. [[PENDIENTE: aportes de Sanchez, Solis y Tirado al informe de la TB2]]
+**Organización del trabajo.** El equipo mantuvo el flujo de las entregas anteriores: GitFlow con una rama por cambio, Pull Requests hacia `develop` y el check de Conventional Commits requerido para integrar. En esta entrega Flores aplicó las correcciones que pidió la revisión de la AV2 e inició la sección del Sprint 3 con lo que ya estaba construido; Camargo llevó la aplicación en Flutter a los Capítulos II y IV, completó la planificación y la evidencia del Sprint 3, actualizó los diagramas C4 y tácticos y redactó las conclusiones finales. Solis llevó a la evidencia de ejecución del Sprint 3 el enlace al video del flujo de navegación de la aplicación. Sanchez y Tirado no aportaron al repositorio del informe en esta entrega.
 
 **Coordinación.** La reunión de Sprint Planning del 15 de noviembre de 2026, por Discord y con los cinco integrantes, fijó el alcance del Sprint 3. La redacción fue asíncrona, y cada cambio del informe entró por su Pull Request.
 
-**Aportes por integrante.** Entre el 14 de noviembre y el 1 de diciembre de 2026, sin contar esta actualización del registro, se integraron 16 Pull Requests y 25 commits en `develop`. El cuadro resume las secciones que cada integrante redactó o corrigió y su actividad en el repositorio del informe (ver Tabla 5).
+**Aportes por integrante.** Entre el 14 de noviembre y el 1 de diciembre de 2026, sin contar esta actualización del registro, se integraron 17 Pull Requests y 26 commits en `develop`. El cuadro resume las secciones que cada integrante redactó o corrigió y su actividad en el repositorio del informe (ver Tabla 5).
 
 <table>
   <caption>Participación de cada integrante en la entrega TB2</caption>
@@ -389,9 +389,9 @@ El informe se elabora en el repositorio `pozzo-doc` de la organización Kerolabs
     </tr>
     <tr>
       <td>Solis Campos, Estefano Sebastian</td>
-      <td>Sin aportes al repositorio del informe en esta entrega. [[PENDIENTE: aportes de Solis en la TB2]]</td>
-      <td align="center">0</td>
-      <td align="center">0</td>
+      <td>Execution Evidence for Sprint Review del Sprint 3, con el enlace al video del flujo de navegación de la aplicación.</td>
+      <td align="center">1</td>
+      <td align="center">1</td>
     </tr>
     <tr>
       <td>Tirado Carrera, Gabriela Luciana</td>
@@ -598,7 +598,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
     </tr>
     <tr>
       <td></td>
-      <td><b>Solis Campos, Estefano Sebastian</b><br><i>TB2:</i> [[PENDIENTE: actividades de Solis en la TB2]]</td>
+      <td><b>Solis Campos, Estefano Sebastian</b><br><i>TB2:</i> Grabó y publicó el video del flujo de navegación de la aplicación del Sprint 3, que recorre sus pantallas para la Sprint Review, y llevó su enlace a la evidencia de ejecución del informe.</td>
       <td></td>
     </tr>
     <tr>
