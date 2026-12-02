@@ -167,7 +167,7 @@ La Tabla 1 presenta el registro de versiones del informe.
       <td align="center">4.10</td>
       <td align="center">01/12/2026</td>
       <td align="center">Camargo Briceño, Joseph Julius</td>
-      <td align="center">Anexo D, Videos de Exposiciones</td>
+      <td align="center">Anexo D, Videos de Exposiciones, retirado el mismo día porque el docente indicó que no revisará los videos de exposición</td>
     </tr>
     <tr>
       <td align="center">4.11</td>
@@ -401,7 +401,7 @@ El informe se elabora en el repositorio `pozzo-doc` de la organización Kerolabs
   <tbody>
     <tr>
       <td>Camargo Briceño, Joseph Julius</td>
-      <td>Aplicación en Flutter en el Capítulo II, en la configuración del Capítulo IV y en los diagramas C4; diseño táctico y diagramas de base de datos con los cambios del Sprint 3; planificación, backlog, evidencias, capturas e insights del Sprint 3; sección Video App Validation; conclusiones y recomendaciones finales; Registro de Versiones, Collaboration Insights y Student Outcome de esta entrega; anexo de los videos de exposición.</td>
+      <td>Aplicación en Flutter en el Capítulo II, en la configuración del Capítulo IV y en los diagramas C4; diseño táctico y diagramas de base de datos con los cambios del Sprint 3; planificación, backlog, evidencias, capturas e insights del Sprint 3; sección Video App Validation; conclusiones y recomendaciones finales; Registro de Versiones, Collaboration Insights y Student Outcome de esta entrega.</td>
       <td align="center">17</td>
       <td align="center">15</td>
     </tr>
@@ -524,7 +524,6 @@ El informe se elabora en el repositorio `pozzo-doc` de la organización Kerolabs
 - [Anexo A. Product Backlog en Trello](docs/closing.md#anexo-a-product-backlog-en-trello)
 - [Anexo B. Tablero de Miro del diseño estratégico](docs/closing.md#anexo-b-tablero-de-miro-del-diseño-estratégico)
 - [Anexo C. Fuentes de los diagramas de arquitectura](docs/closing.md#anexo-c-fuentes-de-los-diagramas-de-arquitectura)
-- [Anexo D. Videos de Exposiciones](docs/closing.md#anexo-d-videos-de-exposiciones)
 
 <!-- pdf:omit-end -->
 
