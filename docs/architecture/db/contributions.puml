@@ -72,6 +72,7 @@ entity "expected_contributions" as expected {
   * currency : CHAR(3)
   * status : VARCHAR(10)
   settled_by_contribution : UUID <<FK>>
+  received_amount : NUMERIC(12,2)
 }
 
 entity "contributions" as contributions {

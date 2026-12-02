@@ -22,6 +22,7 @@ CREATE TABLE savings_groups.savings_groups (
     auction_closes_days_before SMALLINT,
     auction_minimum_bid NUMERIC(12, 2),
     auction_fallback    VARCHAR(10),
+    plan                VARCHAR(10),
     status              VARCHAR(10) NOT NULL DEFAULT 'DRAFT',
     created_at          TIMESTAMP NOT NULL,
     started_at          TIMESTAMP,
@@ -29,6 +30,7 @@ CREATE TABLE savings_groups.savings_groups (
     CONSTRAINT ck_groups_destination CHECK (destination_method IN ('YAPE', 'PLIN')),
     CONSTRAINT ck_groups_turn_method CHECK (turn_method IN ('DRAW', 'AGREED', 'AUCTION')),
     CONSTRAINT ck_groups_auction_fallback CHECK (auction_fallback IN ('DRAW', 'ORGANIZER')),
+    CONSTRAINT ck_groups_plan CHECK (plan IN ('FREE', 'PAID')),
     CONSTRAINT ck_groups_status CHECK (status IN ('DRAFT', 'READY', 'STARTED', 'CLOSED')),
     CONSTRAINT ck_groups_seats CHECK (seats BETWEEN 2 AND 50)
 );

@@ -10,7 +10,7 @@ Kerolabs es una startup peruana de tecnología financiera comunitaria enfocada e
 
 Pozzo permite centralizar la gestión de la junta sin intervenir directamente en el movimiento del dinero. La cabeza de junta puede configurar el monto, número de participantes, periodicidad y asignación de turnos, mientras que los participantes pueden consultar su calendario, registrar sus aportes mediante vouchers y conocer en tiempo real el estado del pozo. De esta manera, la aplicación busca reducir errores de conteo, facilitar la verificación de pagos y disminuir la carga de seguimiento que actualmente recae sobre el organizador.
 
-La propuesta de Kerolabs está orientada principalmente a grupos de familiares, amigos, vecinos o compañeros de trabajo que ya utilizan juntas como mecanismo de ahorro y desean mantener su dinámica habitual, pero con una administración más ordenada, transparente y verificable. A través de Pozzo, la startup busca combinar la confianza social propia de las juntas con herramientas digitales que simplifiquen su operación (ver Tabla 7).
+La propuesta de Kerolabs está orientada principalmente a grupos de familiares, amigos, vecinos o compañeros de trabajo que ya utilizan juntas como mecanismo de ahorro y desean mantener su dinámica habitual, pero con una administración más ordenada, transparente y verificable. A través de Pozzo, la startup busca combinar la confianza social propia de las juntas con herramientas digitales que simplifiquen su operación (ver Tabla 8).
 
 <table>
   <caption>Misión y visión de Kero</caption>
@@ -30,7 +30,7 @@ La propuesta de Kerolabs está orientada principalmente a grupos de familiares, 
 
 ### 1.1.2. Perfiles de integrantes del equipo
 
-La Tabla 8 presenta los perfiles de los integrantes del equipo.
+La Tabla 9 presenta los perfiles de los integrantes del equipo.
 
 <table>
   <caption>Perfiles de los integrantes del equipo</caption>
@@ -93,7 +93,7 @@ Al analizar esta situación mediante la técnica de las **5 W's y 2 H's** se ide
 
 * **How Much (Cuánto):** El problema se dimensiona con tres magnitudes:
     * Las juntas y panderos representan el **7 %** de las formas de ahorro de la población peruana [@sbs2020ahorro].
-    * El mercado global de aplicaciones para la digitalización de ROSCAs fue valorizado en **USD 0,92 mil millones** en 2025, con una tasa de crecimiento anual compuesta proyectada de 14,5 % hacia 2034.
+    * El mercado global de aplicaciones para digitalizar las ROSCAs, los grupos de ahorro y crédito rotativo a los que pertenecen las juntas, fue valorizado en **USD 0,92 mil millones** en 2025 y se proyecta en USD 3,12 mil millones hacia 2034, con una tasa de crecimiento anual compuesta de 14,5 % entre 2026 y 2034, según el informe de mercado de Intel Market Research publicado en mayo de 2026 [@intelmarket2026rosca]. El informe mide aplicaciones de todo el mundo, de gestión del ahorro grupal, distribución del crédito rotativo y préstamos entre pares, y no desagrega el Perú ni Latinoamérica; además, es la estimación de un solo proveedor, cuya metodología no es pública. Por eso la cifra muestra que digitalizar estos grupos es un mercado en crecimiento, pero no mide el segmento al que se dirige Pozzo: las juntas urbanas peruanas que ya mueven sus aportes por Yape o Plin, cuya escala en el país da la cifra anterior.
     * El costo del problema para quien organiza, según las entrevistas registradas: en una junta de diez personas la cabeza revisa entre **15 y 20 comprobantes** por ciclo, uno por uno, y escribe a dos o tres integrantes hasta tres o cinco veces cada uno para cobrar. El **100 %** de las cabezas entrevistadas ha enfrentado al menos un reclamo de pago imposible de comprobar y el **67 %** ha tenido que cubrir con su propio dinero el atraso de un integrante.
 
 De este análisis se desprende que el problema no es la carencia de un medio de pago ni la ausencia de confianza entre los integrantes de una junta, sino la **falta de un registro compartido y verificable sobre un dinero que ya circula de forma digital**. Dicho vacío produce tres consecuencias concretas: una carga administrativa no remunerada que recae íntegramente sobre el organizador, quien además debe ejercer de cobrador frente a personas de su entorno cercano; la imposibilidad de dirimir una discrepancia cuando un participante sostiene haber depositado y el registro indica lo contrario; y la opacidad para quien va a cobrar, que no puede anticipar si el fondo de su turno estará completo hasta que la fecha llega y ya no hay margen de reacción. En conjunto, estas consecuencias erosionan la confianza entre conocidos, que es el activo sobre el cual una junta se sostiene, y explican tanto la disolución de numerosos grupos tras un único ciclo como la abstención de personas que valoran el mecanismo pero desconfían de su administración.
@@ -322,7 +322,7 @@ y la funcionalidad que lo habilita.
 
 #### 1.2.2.4. Lean UX Canvas
 
-El Lean UX Canvas recoge, en una sola lámina, los ocho recuadros del proceso: el problema de negocio, los resultados comerciales esperados, los usuarios y sus beneficios, las soluciones propuestas, las hipótesis que de ellas se desprenden, el aprendizaje más urgente y el experimento mínimo para obtenerlo (ver Figura 8).
+El Lean UX Canvas recoge, en una sola lámina, los ocho recuadros del proceso: el problema de negocio, los resultados comerciales esperados, los usuarios y sus beneficios, las soluciones propuestas, las hipótesis que de ellas se desprenden, el aprendizaje más urgente y el experimento mínimo para obtenerlo (ver Figura 9).
 
 ![Lean UX Canvas de Pozzo](images/chapter_1/lean_ux_canvas.png){width=100%}
 

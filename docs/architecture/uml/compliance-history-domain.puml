@@ -28,6 +28,20 @@ hide empty members
     + forMember(accountId : UUID, now : Instant) : MemberRecord {static}
     + record(entry : ComplianceEntry, scoring : ComplianceScoringService, now : Instant) : void
     + entriesInCycle(cycleId : UUID) : List<ComplianceEntry>
+    + withdraw(sourceEventIds : Collection<String>, scoring : ComplianceScoringService, now : Instant) : boolean
+    + groups() : List<GroupCompliance>
+  }
+
+  class GroupCompliance <<Value Object>> {
+    - groupId : UUID
+    - groupName : String
+    - completed : boolean
+    - onTime : int
+    - late : int
+    - covered : int
+    - firstActivity : Instant
+    - lastActivity : Instant
+    + contributions() : int
   }
 
   class ShareLink <<Aggregate Root>> {
@@ -110,4 +124,5 @@ ComplianceSummary --> ComplianceLevel
 ComplianceScoringService ..> ComplianceSummary : computes
 MemberRecordRepository ..> MemberRecord : persists
 ShareLinkRepository ..> ShareLink : persists
+MemberRecord ..> GroupCompliance : groups()
 @enduml

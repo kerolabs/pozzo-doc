@@ -63,7 +63,9 @@ hide empty members
     - discount : Money
     + open(cycle : Cycle, turnNumber : int, credits : Map<UUID, Money>, now : Instant) : Period {static}
     + expectedFor(membershipId : UUID) : Optional<ExpectedContribution>
-    + settle(membershipId : UUID, how : ExpectedStatus, contributionId : UUID, now : Instant) : void
+    + settle(membershipId : UUID, how : ExpectedStatus, contributionId : UUID, received : Money, now : Instant) : void
+    + unsettle(membershipId : UUID, contributionId : UUID) : void
+    + requireNotDelivered() : void
     + isPotComplete() : boolean
     + collected() : Money
     + potAmount() : Money
@@ -93,13 +95,14 @@ hide empty members
     - receivedOn : LocalDate
     - verificationToken : VerificationToken
     - registeredAt : Instant
-    + fromReceipt(cycleId, periodId, membershipId, accountId, receipt, expectedAmount, cutoffDate, payeeName, now) : Contribution {static}
+    + fromReceipt(cycleId, periodId, membershipId, accountId, receipt, expectedAmount, cutoffDate, payeeName, readByApp, now) : Contribution {static}
     + inCash(cycleId, periodId, membershipId, accountId, amount, receivedOn, cutoffDate, organizerAccountId, now) : Contribution {static}
     + asCoverage(cycleId, periodId, membershipId, accountId, coveredByMembershipId, amount, organizerAccountId, now) : Contribution {static}
     + isUnderReview() : boolean
     + isValid() : boolean
     + approve(organizerAccountId : UUID, note : String, cutoffDate : LocalDate, now : Instant) : void
     + reject(organizerAccountId : UUID, note : String, now : Instant) : void
+    + reopenReview(organizerAccountId : UUID, now : Instant) : ReviewDecision
     + attachReceiptImage(path : String) : void
     + isSettled() : boolean
     + arrivedBy(cutoffDate : LocalDate, zone : ZoneId) : boolean
@@ -136,8 +139,11 @@ hide empty members
     - amount : Money
     - status : ExpectedStatus
     - settledByContributionId : UUID
+    - receivedAmount : Money
     + pendingFor(membershipId : UUID, amount : Money) : ExpectedContribution {static}
-    + settle(how : ExpectedStatus, contributionId : UUID) : void
+    + settle(how : ExpectedStatus, contributionId : UUID, received : Money) : void
+    + received() : Money
+    + unsettle(contributionId : UUID) : void
     + transferTo(membershipId : UUID) : void
     + isPending() : boolean
     + isLate(today : LocalDate, cutoffDate : LocalDate) : boolean
@@ -189,6 +195,12 @@ hide empty members
     - expected : String
     - found : String
   }
+  note bottom of Inconsistency
+    field: AMOUNT, PAYEE, DATE;
+    EDITED_AMOUNT, EDITED_PAYEE, EDITED_DATE,
+    EDITED_OPERATION when the member changed what the app read;
+    TYPED_BY_HAND when the app read nothing
+  end note
   class Review <<Value Object>> {
     - reviewerAccountId : UUID
     - decision : ReviewDecision
