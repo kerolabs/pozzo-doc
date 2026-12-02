@@ -7538,21 +7538,172 @@ Las escenas de la aplicación salen de las grabaciones de las entrevistas de val
 
 El video App Validation registra la prueba de Pozzo con usuarios que instalan la aplicación desde Firebase App Distribution, sin pasar por una tienda. Las dos aplicaciones están publicadas en el proyecto `kerolabs-pozzo`: Pozzo 0.3.4, la aplicación nativa en Kotlin, y Pozzo Flutter 1.0.4, la versión multiplataforma. Cada participante recibe la invitación por correo desde la consola de Firebase, instala la aplicación en su propio celular y realiza con su cuenta las tareas de la guía de Diseño de Entrevistas. Lo que encuentra se registra con el formato de evaluación de User Experience según heurísticas que propone el curso, el mismo de la sección Evaluaciones según heurísticas.
 
-[[PENDIENTE: participantes, fecha, celular y aplicación que usó cada uno]]
+La sesión se realizó el 1 de diciembre de 2026 por videollamada, con las dos pantallas de los celulares y las dos cámaras grabadas a la vez. Fernando Flores, integrante del equipo, hizo de cabeza de junta con la aplicación en Kotlin en un Redmi Note 12 Pro. Elizabeth Díaz hizo de participante con Pozzo Flutter, instalada desde Firebase App Distribution en un celular Honor. Elizabeth ya había participado en la primera ronda de entrevistas del 12 de noviembre, y fue ella quien preguntó entonces qué impedía corregir a mano lo que la aplicación lee del comprobante. En esta sesión usó la regla que nació de esa pregunta. Como la cabeza de junta fue un integrante del equipo, la sesión valida sobre todo la experiencia de la participante, y la parte de la cabeza sirve como demostración del recorrido completo.
 
-[[PENDIENTE: duración del video, URL en el OneDrive del docente y cuadro del video]]
+En una sola sesión se recorrió un ciclo completo de una junta de dos integrantes con un aporte de S/ 1 y pagos reales por Yape: crear la junta, unirse con el código, definir los turnos, aportar con comprobante, revisar el aporte, entregar el pozo, aportar con los datos escritos a mano y cerrar el ciclo. Al final, Elizabeth respondió las preguntas de cierre: lo único que la confundió fue no saber si su comprobante se había guardado cuando la aplicación no logró leerlo; dijo que usaría Pozzo en una junta real porque deja un registro de los aportes que no depende de que la cabeza los anote, y calificó la facilidad de uso con 5 de 5.
 
-[[PENDIENTE: tabla con las partes del video y su tiempo, como la del video About-the-Product]]
+El video dura 19 minutos y 48 segundos y está publicado en YouTube: <https://youtu.be/V-WqvCOHzIY>. La Figura 182 muestra un cuadro del video.
 
-[[PENDIENTE: problemas encontrados, con su heurística y su severidad, y cómo se atendieron]]
+![Cuadro del video App Validation de Pozzo](images/chapter_4/app_validation_video.png){width=85%}
+
+La grabación original duraba 24 minutos. En la edición se aceleraron las esperas y las pausas sin diálogo, se difuminaron los números de celular que aparecían en pantalla y se silenciaron los momentos en que se dictaban en voz alta. Elizabeth aceptó al inicio que la sesión se grabara y aparece con su nombre. La Tabla 197 resume las partes del video.
+
+<table>
+  <caption>Contenido del video App Validation</caption>
+  <colgroup><col width="14%"><col width="26%"><col width="60%"></colgroup>
+  <thead>
+    <tr>
+      <th>Tiempo</th>
+      <th>Parte</th>
+      <th>Qué se muestra</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0:00 – 0:48</td>
+      <td>Presentación y consentimiento</td>
+      <td>El objetivo de la sesión, el permiso para grabar y cómo controlaba Elizabeth sus pagos en las juntas en que participó</td>
+    </tr>
+    <tr>
+      <td>0:48 – 1:39</td>
+      <td>Ingreso</td>
+      <td>Los dos entran con su número de celular y el código que llega por SMS</td>
+    </tr>
+    <tr>
+      <td>1:39 – 2:43</td>
+      <td>Crear la junta</td>
+      <td>La cabeza define el nombre, el aporte, la periodicidad, los integrantes, la fecha del primer aporte, el destino de los aportes y el plan</td>
+    </tr>
+    <tr>
+      <td>2:43 – 3:14</td>
+      <td>Unirse a la junta</td>
+      <td>La cabeza comparte el código por WhatsApp y Elizabeth se une con él</td>
+    </tr>
+    <tr>
+      <td>3:14 – 4:30</td>
+      <td>Turnos e inicio</td>
+      <td>La cabeza asigna los turnos por orden acordado, con Elizabeth en el primero, e inicia la junta</td>
+    </tr>
+    <tr>
+      <td>4:30 – 5:20</td>
+      <td>Reglas de la junta</td>
+      <td>Elizabeth explica, mirando la pantalla, cuánto aporta, cuánto es el pozo, cuándo es el corte y a qué número debe pagar</td>
+    </tr>
+    <tr>
+      <td>5:20 – 6:58</td>
+      <td>Primer aporte</td>
+      <td>Elizabeth paga por Yape y sube la captura; la cabeza registra su propio aporte en efectivo</td>
+    </tr>
+    <tr>
+      <td>6:58 – 10:33</td>
+      <td>Aporte en revisión</td>
+      <td>La aplicación no lee el monto de la captura y el destinatario del comprobante no coincide con el nombre de la cabeza; la cabeza revisa el aporte y lo aprueba</td>
+    </tr>
+    <tr>
+      <td>10:33 – 12:25</td>
+      <td>Entrega del pozo</td>
+      <td>La cabeza transfiere los S/ 2 a Elizabeth, marca el pozo como entregado y adjunta la captura de la transferencia</td>
+    </tr>
+    <tr>
+      <td>12:25 – 14:17</td>
+      <td>Aporte escrito a mano</td>
+      <td>En el segundo período, Elizabeth escribe los datos del comprobante a mano y el aporte pasa a revisión</td>
+    </tr>
+    <tr>
+      <td>14:17 – 15:02</td>
+      <td>Comprobante repetido</td>
+      <td>Al escribir un número de operación ya usado, la aplicación indica que ese comprobante ya se registró en la junta</td>
+    </tr>
+    <tr>
+      <td>15:02 – 16:46</td>
+      <td>Cierre del ciclo</td>
+      <td>La cabeza aprueba los aportes, entrega el último pozo y la junta queda cerrada</td>
+    </tr>
+    <tr>
+      <td>16:46 – 17:44</td>
+      <td>Historial de cumplimiento</td>
+      <td>El historial de cada integrante y cómo se comparte con otra cabeza de junta</td>
+    </tr>
+    <tr>
+      <td>17:44 – 19:48</td>
+      <td>Preguntas finales</td>
+      <td>Lo más confuso, lo que cambiaría, si usaría Pozzo en una junta real y la calificación de 1 a 5</td>
+    </tr>
+  </tbody>
+</table>
+
+La sesión encontró cinco problemas, que se registran con la misma escala de severidad de la Tabla 194. La Tabla 198 los ordena por severidad, con la heurística que incumplen, la corrección propuesta y su estado al 1 de diciembre. También confirmó que dos reglas del Sprint 3 funcionan con usuarios: un aporte escrito a mano pasa a la revisión de la cabeza, y un comprobante ya usado en la junta no se puede registrar otra vez.
+
+<table>
+  <caption>Problemas encontrados en el video App Validation</caption>
+  <colgroup><col width="4%"><col width="28%"><col width="11%"><col width="14%"><col width="8%"><col width="18%"><col width="17%"></colgroup>
+  <thead>
+    <tr>
+      <th>N.º</th>
+      <th>Problema</th>
+      <th>Pantalla</th>
+      <th>Heurística incumplida</th>
+      <th>Severidad</th>
+      <th>Corrección propuesta</th>
+      <th>Estado</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>La imagen del comprobante que Elizabeth subió desde la aplicación en Flutter no se guardó. La aplicación lo avisó en una línea, Elizabeth no supo si su comprobante había quedado registrado y la cabeza vio «Este aporte no tiene la imagen del comprobante guardada». La causa fue que la aplicación en Flutter envía la imagen sin indicar su tipo, y el servicio la rechazaba</td>
+      <td>Aportar al pozo y Revisar aporte</td>
+      <td>Help users recognize, diagnose, and recover from errors</td>
+      <td>3</td>
+      <td>Reconocer el tipo de la imagen por su contenido y no por lo que declara la aplicación</td>
+      <td>Corregido el 1 de diciembre: el servicio reconoce JPEG, PNG y WebP por su contenido (pozzo-backend#81 y #82)</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>El nombre con el que la cabeza se registró en Pozzo, «Fernando», es el que se compara con el destinatario del comprobante, que Yape muestra como «Jose Flo*». Como no coinciden, un aporte bien hecho pasa a revisión. La cabeza no sabe al crear la junta que su nombre se usa para esa comparación</td>
+      <td>Crear junta y Revisar aporte</td>
+      <td>Match between system and the real world</td>
+      <td>3</td>
+      <td>Al definir el destino de los aportes, pedir el nombre del destinatario tal como lo muestra la billetera y explicar para qué se usa</td>
+      <td>Pendiente</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Con una captura larga del comprobante, la lectura solo tomó una parte de la imagen y no encontró el monto, así que Elizabeth tuvo que completar los datos</td>
+      <td>Aportar al pozo</td>
+      <td>Error prevention</td>
+      <td>2</td>
+      <td>Pedir una captura donde se vea solo el comprobante y leer la imagen completa aunque sea alta</td>
+      <td>Pendiente</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Al escribir los datos a mano, Elizabeth no supo qué poner en «N.º de operación» y tuvo que preguntar a la cabeza</td>
+      <td>Aportar al pozo</td>
+      <td>Help and documentation</td>
+      <td>2</td>
+      <td>Indicar bajo el campo dónde aparece ese número en el comprobante de Yape o Plin</td>
+      <td>Pendiente</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Marcar el pozo como entregado tardó cerca de 25 segundos, con un indicador de carga y sin otra explicación</td>
+      <td>Entregar pozo</td>
+      <td>Visibility of system status</td>
+      <td>2</td>
+      <td>Revisar por qué tarda la confirmación y decir en pantalla qué se está registrando</td>
+      <td>Pendiente</td>
+    </tr>
+  </tbody>
+</table>
 
 ## 4.6. Video About-the-Team
 
-El video About-the-Team presenta al equipo de Kerolabs: una presentación breve del equipo y del producto, y el testimonio de cada integrante sobre las actividades que realizó, cómo alcanzó el Student Outcome del curso y las competencias que desarrolló. Dura 6 minutos y 54 segundos y está publicado en YouTube: <https://youtu.be/AYqgVLGH8mo>. La Figura 182 muestra un cuadro del video.
+El video About-the-Team presenta al equipo de Kerolabs: una presentación breve del equipo y del producto, y el testimonio de cada integrante sobre las actividades que realizó, cómo alcanzó el Student Outcome del curso y las competencias que desarrolló. Dura 6 minutos y 54 segundos y está publicado en YouTube: <https://youtu.be/AYqgVLGH8mo>. La Figura 183 muestra un cuadro del video.
 
 ![Cuadro del video About-the-Team de Kerolabs](images/chapter_4/about_the_team_video.png){width=85%}
 
-Cada integrante grabó su testimonio por separado, ante cámara, a partir de un guion común en tres partes: las actividades que realizó en el proyecto, el conocimiento nuevo que adquirió y aplicó, que sustenta el logro del ABET – EAC – Student Outcome 7, y las competencias que desarrolló. Lo que cuenta cada uno corresponde a su fila en el cuadro de Student Outcome. La Tabla 197 resume las partes del video.
+Cada integrante grabó su testimonio por separado, ante cámara, a partir de un guion común en tres partes: las actividades que realizó en el proyecto, el conocimiento nuevo que adquirió y aplicó, que sustenta el logro del ABET – EAC – Student Outcome 7, y las competencias que desarrolló. Lo que cuenta cada uno corresponde a su fila en el cuadro de Student Outcome. La Tabla 199 resume las partes del video.
 
 <table>
   <caption>Contenido del video About-the-Team</caption>
