@@ -163,6 +163,30 @@ La Tabla 1 presenta el registro de versiones del informe.
       <td align="center">Camargo Briceño, Joseph Julius</td>
       <td align="center">Registro de Versiones, Project Report Collaboration Insights y Student Outcome de la TB2</td>
     </tr>
+    <tr>
+      <td align="center">4.10</td>
+      <td align="center">01/12/2026</td>
+      <td align="center">Camargo Briceño, Joseph Julius</td>
+      <td align="center">Anexo D, Videos de Exposiciones</td>
+    </tr>
+    <tr>
+      <td align="center">4.11</td>
+      <td align="center">01/12/2026</td>
+      <td align="center">Camargo Briceño, Joseph Julius</td>
+      <td align="center">Comprobante ingresado a mano en el Capítulo II y en las conclusiones; aporte de Solis al Sprint 3 y al informe</td>
+    </tr>
+    <tr>
+      <td align="center">4.12</td>
+      <td align="center">01/12/2026</td>
+      <td align="center">Flores Pinchi, Jose Fernando</td>
+      <td align="center">Video App Validation: segunda ronda de validación, partes del video y problemas encontrados</td>
+    </tr>
+    <tr>
+      <td align="center">4.13</td>
+      <td align="center">01/12/2026</td>
+      <td align="center">Camargo Briceño, Joseph Julius</td>
+      <td align="center">Imágenes subidas desde Flutter y versión v0.2.10 de los servicios en el Sprint 3</td>
+    </tr>
   </tbody>
 </table>
 
@@ -351,11 +375,11 @@ El informe se elabora en el repositorio `pozzo-doc` de la organización Kerolabs
 
 ## TB2
 
-**Organización del trabajo.** El equipo mantuvo el flujo de las entregas anteriores: GitFlow con una rama por cambio, Pull Requests hacia `develop` y el check de Conventional Commits requerido para integrar. En esta entrega Flores aplicó las correcciones que pidió la revisión de la AV2 e inició la sección del Sprint 3 con lo que ya estaba construido; Camargo llevó la aplicación en Flutter a los Capítulos II y IV, completó la planificación y la evidencia del Sprint 3, actualizó los diagramas C4 y tácticos y redactó las conclusiones finales. Solis llevó a la evidencia de ejecución del Sprint 3 el enlace al video del flujo de navegación de la aplicación. Sanchez y Tirado no aportaron al repositorio del informe en esta entrega.
+**Organización del trabajo.** El equipo mantuvo el flujo de las entregas anteriores: GitFlow con una rama por cambio, Pull Requests hacia `develop` y el check de Conventional Commits requerido para integrar. En esta entrega Flores aplicó las correcciones que pidió la revisión de la AV2, inició la sección del Sprint 3 con lo que ya estaba construido y documentó la segunda ronda de validación en la sección Video App Validation; Camargo llevó la aplicación en Flutter a los Capítulos II y IV, completó la planificación y la evidencia del Sprint 3, actualizó los diagramas C4 y tácticos y redactó las conclusiones finales. Solis llevó a la evidencia de ejecución del Sprint 3 el enlace al video del flujo de navegación de la aplicación. Sanchez y Tirado no aportaron al repositorio del informe en esta entrega.
 
 **Coordinación.** La reunión de Sprint Planning del 15 de noviembre de 2026, por Discord y con los cinco integrantes, fijó el alcance del Sprint 3. La redacción fue asíncrona, y cada cambio del informe entró por su Pull Request.
 
-**Aportes por integrante.** Entre el 14 de noviembre y el 1 de diciembre de 2026, sin contar esta actualización del registro, se integraron 17 Pull Requests y 26 commits en `develop`. El cuadro resume las secciones que cada integrante redactó o corrigió y su actividad en el repositorio del informe (ver Tabla 5).
+**Aportes por integrante.** Entre el 14 de noviembre y el 1 de diciembre de 2026, sin contar esta actualización del registro, se integraron 21 Pull Requests y 30 commits en `develop`. El cuadro resume las secciones que cada integrante redactó o corrigió y su actividad en el repositorio del informe (ver Tabla 5).
 
 <table>
   <caption>Participación de cada integrante en la entrega TB2</caption>
@@ -371,15 +395,15 @@ El informe se elabora en el repositorio `pozzo-doc` de la organización Kerolabs
   <tbody>
     <tr>
       <td>Camargo Briceño, Joseph Julius</td>
-      <td>Aplicación en Flutter en el Capítulo II, en la configuración del Capítulo IV y en los diagramas C4; diseño táctico y diagramas de base de datos con los cambios del Sprint 3; planificación, backlog, evidencias, capturas e insights del Sprint 3; sección Video App Validation; conclusiones y recomendaciones finales; Registro de Versiones, Collaboration Insights y Student Outcome de esta entrega.</td>
-      <td align="center">14</td>
-      <td align="center">12</td>
+      <td>Aplicación en Flutter en el Capítulo II, en la configuración del Capítulo IV y en los diagramas C4; diseño táctico y diagramas de base de datos con los cambios del Sprint 3; planificación, backlog, evidencias, capturas e insights del Sprint 3; sección Video App Validation; conclusiones y recomendaciones finales; Registro de Versiones, Collaboration Insights y Student Outcome de esta entrega; anexo de los videos de exposición.</td>
+      <td align="center">17</td>
+      <td align="center">15</td>
     </tr>
     <tr>
       <td>Flores Pinchi, Jose Fernando</td>
-      <td>Correcciones de la revisión de la AV2 (conclusiones, alcance de los Sprints 1 y 2, aporte validado, pruebas de la aplicación, validación, cifras del mercado, glosario y títulos) e inicio de la sección del Sprint 3.</td>
-      <td align="center">2</td>
-      <td align="center">13</td>
+      <td>Correcciones de la revisión de la AV2 (conclusiones, alcance de los Sprints 1 y 2, aporte validado, pruebas de la aplicación, validación, cifras del mercado, glosario y títulos) e inicio de la sección del Sprint 3; Video App Validation, con la sesión de la segunda ronda, las partes del video y los problemas encontrados, y su resultado en las conclusiones.</td>
+      <td align="center">3</td>
+      <td align="center">14</td>
     </tr>
     <tr>
       <td>Sanchez Benavente, Leonardo Matias</td>
