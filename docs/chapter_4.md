@@ -244,12 +244,12 @@ El flujo de trabajo sigue GitFlow [@driessen2010gitflow]. Además de la rama pri
     <tr>
       <td><code>release/&lt;versión&gt;</code></td>
       <td><code>develop</code></td>
-      <td>Prepara una entrega: solo admite el número de versión y correcciones de último momento. Se mergea a <code>main</code>, se etiqueta con su versión y se mergea de vuelta a <code>develop</code>. Ejemplo: <code>release/0.1.0</code>.</td>
+      <td>Prepara una entrega: solo admite el número de versión y correcciones de último momento. Se integra a <code>main</code>, se etiqueta con su versión y se integra de vuelta a <code>develop</code>. Ejemplo: <code>release/0.1.0</code>.</td>
     </tr>
     <tr>
       <td><code>hotfix/&lt;versión&gt;</code></td>
       <td><code>main</code></td>
-      <td>Corrige un error en producción sin esperar la siguiente entrega. Sube el número de parche, se mergea a <code>main</code> y a <code>develop</code> y se etiqueta. Ejemplo: <code>hotfix/0.1.1</code>.</td>
+      <td>Corrige un error en producción sin esperar la siguiente entrega. Sube el número de parche, se integra a <code>main</code> y a <code>develop</code> y se etiqueta. Ejemplo: <code>hotfix/0.1.1</code>.</td>
     </tr>
   </tbody>
 </table>
@@ -268,7 +268,7 @@ Tres mecanismos hacen que estas reglas se cumplan y no dependan de la memoria de
 
 - **Workflow `commit-policy`.** Corre en GitHub Actions con cada push y cada Pull Request de todos los repositorios, y rechaza los commits que no siguen el formato. También rechaza los pies que algunas herramientas añaden solas al mensaje, porque cada commit debe atribuirse a un integrante del equipo.
 - **Hook `commit-msg`.** Aplica las mismas reglas en el computador del integrante, al momento de hacer el commit, para que el error se corrija antes de subirlo.
-- **Protección de ramas.** `main` y `develop` rechazan los pushes directos en todos los repositorios, también los de los administradores. Todo cambio entra por Pull Request y solo se puede mergear con el check `commit-policy` en verde. Al terminar, la rama de trabajo se borra.
+- **Protección de ramas.** `main` y `develop` rechazan los pushes directos en todos los repositorios, también los de los administradores. Todo cambio entra por Pull Request y solo se puede integrar con el check `commit-policy` en verde. Al terminar, la rama de trabajo se borra.
 
 ### 4.1.3. Source Code Style Guide & Conventions
 
@@ -322,9 +322,9 @@ Los comentarios explican por qué el código hace algo y no qué hace, que ya se
 
 ### 4.1.4. Software Deployment Configuration
 
-Cada producto se despliega a partir de la rama `main` de su repositorio. Para los servicios RESTful y las páginas web el despliegue es automático: basta con mergear la Pull Request de la entrega. La aplicación móvil se compila y firma en el computador de un integrante y se distribuye como APK.
+Cada producto se despliega a partir de la rama `main` de su repositorio. Para los servicios RESTful y las páginas web el despliegue es automático: basta con integrar la Pull Request de la entrega. La aplicación móvil se compila y firma en el computador de un integrante y se distribuye como APK.
 
-**Landing Page.** GitHub Pages publica el contenido de la rama `main` de `pozzo-landing-page` en <https://kerolabs.github.io/pozzo-landing-page/>. El sitio no tiene compilación: al mergear a `main`, el workflow `pages-build-deployment` de GitHub publica los archivos tal como están, en uno o dos minutos.
+**Landing Page.** GitHub Pages publica el contenido de la rama `main` de `pozzo-landing-page` en <https://kerolabs.github.io/pozzo-landing-page/>. El sitio no tiene compilación: al integrar a `main`, el workflow `pages-build-deployment` de GitHub publica los archivos tal como están, en uno o dos minutos.
 
 **Páginas públicas de enlaces.** El repositorio `kerolabs.github.io` se publica igual, en la raíz del dominio <https://kerolabs.github.io>. Sirve dos páginas: `unirme`, que muestra el código de una invitación y cómo unirse desde la aplicación, e `historial`, que lee de los servicios el resumen de cumplimiento que un integrante compartió. El archivo `.nojekyll` evita que GitHub Pages ignore las carpetas que empiezan con punto, donde irán los archivos de verificación de Android App Links.
 
@@ -6763,7 +6763,7 @@ De cada tarea se registran cuatro datos: el resultado, cuánto tardó, en qué p
   </tbody>
 </table>
 
-Las tareas cubren lo construido en el Sprint 1 y tres historias del Sprint 2: la consulta de los aportes (US28), la entrega del pozo (US36) y el cierre de la junta (US39). El resto del Sprint 2 quedó fuera de la validación de la AV2: la subasta de turnos (US19 a US21), la deserción y el reemplazo (US38), el intercambio de turnos (US18), el integrante sin la aplicación (US14), el retiro antes de iniciar (US15), el aporte en efectivo (US27) y los períodos anteriores (US32). La guía de tareas se diseñó sobre el alcance del Sprint 1 y no se amplió con estas funcionalidades antes de las sesiones del 12 de noviembre, cuando ya estaban en la aplicación. Además, varias necesitan una junta con más integrantes con cuenta, una subasta abierta o períodos ya cerrados, que no se podían preparar dentro de una sesión de veinte minutos con la cuenta de prueba de cada entrevistado. La consecuencia es que su usabilidad no tiene evidencia con usuarios: solo la sostienen los escenarios de aceptación de los servicios y la inspección del equipo de la sección 4.3.3. Una siguiente ronda de validación debe incluir al menos tres tareas para la cabeza de junta (configurar la subasta y cerrarla, registrar una deserción con su reemplazo e intercambiar dos turnos) y una para el participante (ofertar en la subasta del turno).
+Las tareas cubren lo construido en el Sprint 1 y tres historias del Sprint 2: la consulta de los aportes (US28), la entrega del pozo (US36) y el cierre de la junta (US39). El resto del Sprint 2 quedó fuera de la validación de la AV2: la subasta de turnos (US19 a US21), la deserción y el reemplazo (US38), el intercambio de turnos (US18), el integrante sin la aplicación (US14), el retiro antes de iniciar (US15), el aporte en efectivo (US27) y los períodos anteriores (US32). La guía de tareas se diseñó sobre el alcance del Sprint 1 y no se amplió con estas funcionalidades antes de las sesiones del 12 de noviembre, cuando ya estaban en la aplicación. Además, varias necesitan una junta con más integrantes con cuenta, una subasta abierta o períodos ya cerrados, que no se podían preparar dentro de una sesión de veinte minutos con la cuenta de prueba de cada entrevistado. La consecuencia es que su usabilidad no tiene evidencia con usuarios: solo la sostienen los escenarios de aceptación de los servicios y la inspección del equipo de la sección Evaluaciones según heurísticas. Una siguiente ronda de validación debe incluir al menos tres tareas para la cabeza de junta (configurar la subasta y cerrarla, registrar una deserción con su reemplazo e intercambiar dos turnos) y una para el participante (ofertar en la subasta del turno).
 
 **Preguntas de contexto (ambos segmentos)**
 

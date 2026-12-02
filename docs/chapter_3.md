@@ -2237,8 +2237,6 @@ El mapa de flujos resume los tres caminos: las pantallas con interacción tienen
 
 El prototipo recorre solo el camino feliz: los campos de texto, el teclado numérico y los demás elementos no responden, y un botón avanza aunque el campo esté vacío. Los errores, las alternativas y las decisiones están en los wireflows (3.1.4.2) y en los user flows (3.1.4.4). Hay una diferencia entre el prototipo y el wireflow 10 (Participante): en el prototipo, "Aportar ahora" de B2 lleva a F1 (el estado del pozo), mientras que en el wireflow ese botón es un atajo directo a F2 y a F1 se llega tocando la tarjeta de la junta.
 
-Enlace al [Figma](https://www.figma.com/design/8KoGtoEQuWzHgtOih3hTgF/Pozzo---UI-UX-Design--TB1-?node-id=2-5&t=dYJd3mx1D7cuoisU-1)
-
-[Video del prototipo](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202419592_upc_edu_pe/IQCKQ93AN4UkSb_cQemCCdnAAZD40-WVLJ2bjxIGyebPg5s?e=tlbtXK&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+Enlace al [Figma](https://www.figma.com/design/8KoGtoEQuWzHgtOih3hTgF/Pozzo---UI-UX-Design--TB1-?node-id=2-5&t=dYJd3mx1D7cuoisU-1) y al [video del prototipo](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202419592_upc_edu_pe/IQCKQ93AN4UkSb_cQemCCdnAAZD40-WVLJ2bjxIGyebPg5s?e=tlbtXK&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D).
 
 

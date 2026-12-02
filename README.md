@@ -193,6 +193,12 @@ La Tabla 1 presenta el registro de versiones del informe.
       <td align="center">Camargo Briceño, Joseph Julius</td>
       <td align="center">Conocimiento nuevo de cada integrante en el Student Outcome de la TB2</td>
     </tr>
+    <tr>
+      <td align="center">4.15</td>
+      <td align="center">02/12/2026</td>
+      <td align="center">Camargo Briceño, Joseph Julius</td>
+      <td align="center">Revisión final: términos del Anexo F, remisión por nombre de sección y enlaces del prototipo</td>
+    </tr>
   </tbody>
 </table>
 
@@ -202,7 +208,7 @@ El informe se elabora en el repositorio `pozzo-doc` de la organización Kerolabs
 
 ## AV1
 
-**Organización del trabajo.** El equipo repartió las secciones de los capítulos I y II entre los cinco integrantes y aplicó GitFlow: `main` guarda solo los estados entregados, `develop` integra el trabajo del equipo y cada sección se escribe en una rama `feature/*` nombrada con el número de la sección (por ejemplo `feature/2-3-needfinding` o `feature/2-5-2-Context-Mapping`). Cada rama se sube como Pull Request hacia `develop`, otro integrante la revisa y, al mergear, la rama se elimina. Los mensajes de commit siguen Conventional Commits en inglés, y un workflow de GitHub Actions, requerido para mergear en `develop` y en `main`, verifica el formato de cada commit de la Pull Request; un hook local aplica la misma regla antes de crear el commit. Las reglas de escritura del informe (tablas en HTML, rutas de imágenes, citas con `references.bib`) están documentadas en el archivo `CONTRIBUTING.md` del repositorio, que todos los integrantes siguieron.
+**Organización del trabajo.** El equipo repartió las secciones de los capítulos I y II entre los cinco integrantes y aplicó GitFlow: `main` guarda solo los estados entregados, `develop` integra el trabajo del equipo y cada sección se escribe en una rama `feature/*` nombrada con el número de la sección (por ejemplo `feature/2-3-needfinding` o `feature/2-5-2-Context-Mapping`). Cada rama se sube como Pull Request hacia `develop`, otro integrante la revisa y, al integrarla, la rama se elimina. Los mensajes de commit siguen Conventional Commits en inglés, y un workflow de GitHub Actions, requerido para integrar en `develop` y en `main`, verifica el formato de cada commit de la Pull Request; un hook local aplica la misma regla antes de crear el commit. Las reglas de escritura del informe (tablas en HTML, rutas de imágenes, citas con `references.bib`) están documentadas en el archivo `CONTRIBUTING.md` del repositorio, que todos los integrantes siguieron.
 
 **Coordinación.** El equipo trabajó con sesiones síncronas para las actividades colaborativas (entrevistas, EventStorming, Candidate Context Discovery, Bounded Context Canvases y Context Mapping, en Miro) y de forma asíncrona para la redacción de cada sección. Las revisiones se hicieron en las Pull Requests, donde se corrigieron errores de formato, terminología y coherencia entre secciones antes de integrar.
 
