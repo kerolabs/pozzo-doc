@@ -16,7 +16,7 @@ La AV1 cubrió el descubrimiento del problema, la especificación de requisitos 
 
 **Sobre el Sprint 3.** El equipo planificó 7 Story Points, los de US27 y SP03, y los completó. US27 se dio por terminada cuando el servicio, la aplicación en Kotlin y la de Flutter registraron juntos un monto en efectivo distinto confirmado por la cabeza, y el pozo pasó a sumar lo que entregó cada integrante y no lo que debía; SP03 terminó en enlaces de invitación que abren las dos aplicaciones. El resto del Sprint no sumó Story Points, pero fue la mayor parte del trabajo: las correcciones de la validación, las de la revisión de la AV2, los planes de la junta, el comprobante escrito a mano que pasa a revisión, las pruebas de las dos aplicaciones y la aplicación en Flutter, que llegó a las mismas pantallas, la lectura del comprobante con ML Kit y las notificaciones push. Los servicios quedaron en la versión `v0.2.9`, con 69 endpoints, 117 métodos de pruebas unitarias y 83 escenarios de aceptación; la aplicación en Kotlin en la `v0.3.4`, con 41 pruebas, y la de Flutter en la `v1.0.4`, con 82. Desde esas versiones, publicar un release en GitHub compila, firma y envía la aplicación a los testers sin pasos manuales.
 
-**Sobre la validación.** Se entrevistó a una cabeza de junta y a dos participantes el 12 de noviembre. De las veinticuatro tareas, ocho se completaron al primer intento y sin ayuda, nueve con una indicación del entrevistador y tres en parte; una no se completó y tres no se realizaron. Las tareas de configuración de la junta se resolvieron solas, y las que tocan el dinero necesitaron más: decidir sobre un comprobante que no coincide, entregar el pozo y saber cuándo y cuánto se cobra. La evaluación heurística reunió trece problemas, cuatro de severidad mayor y todos ellos en el recorrido del dinero. Dos límites reducen el alcance de estos resultados: las funcionalidades del Sprint 2, como la subasta y la deserción, no entraron en las tareas, y el entrevistador dio más indicaciones de las que el método permite. [[PENDIENTE: resultados de la segunda ronda de validación, con las aplicaciones instaladas desde Firebase App Distribution]]
+**Sobre la validación.** Se entrevistó a una cabeza de junta y a dos participantes el 12 de noviembre. De las veinticuatro tareas, ocho se completaron al primer intento y sin ayuda, nueve con una indicación del entrevistador y tres en parte; una no se completó y tres no se realizaron. Las tareas de configuración de la junta se resolvieron solas, y las que tocan el dinero necesitaron más: decidir sobre un comprobante que no coincide, entregar el pozo y saber cuándo y cuánto se cobra. La evaluación heurística reunió trece problemas, cuatro de severidad mayor y todos ellos en el recorrido del dinero. Dos límites reducen el alcance de estos resultados: las funcionalidades del Sprint 2, como la subasta y la deserción, no entraron en las tareas, y el entrevistador dio más indicaciones de las que el método permite. En la segunda ronda, del 1 de diciembre, Elizabeth Díaz recorrió como participante un ciclo completo de una junta con pagos reales por Yape, con Pozzo Flutter instalada desde Firebase App Distribution, y calificó la facilidad de uso con 5 de 5. La sesión confirmó que un aporte escrito a mano pasa a la revisión de la cabeza y que un comprobante repetido no se puede registrar, y encontró cinco problemas: la imagen del comprobante enviada desde Flutter no se guardaba, lo que se corrigió ese mismo día, y otros cuatro que siguen pendientes, el más importante que el nombre de la cabeza en Pozzo no coincidía con el que muestra Yape.
 
 **Sobre las correcciones posteriores a la validación.** En el Sprint 3 se corrigieron doce de los trece problemas, entre ellos los cuatro de severidad mayor: la cabeza puede volver a revisar una decisión mientras el pozo no se entregue, aprobar y rechazar tienen el mismo peso, el aporte con datos corregidos o ingresados a mano pasa a revisión y una entrega que falla ya no deja a la cabeza sin saber si quedó registrada. Sigue pendiente la espera al iniciar la junta. Ninguna de estas correcciones se probó todavía con usuarios.
 
@@ -40,7 +40,7 @@ Pozzo cierra el ciclo del curso como un producto completo pero sin uso real, y l
 
 # Glosario
 
-Este glosario reúne los términos de metodología, diseño y desarrollo de software que se usan a lo largo del informe. Los términos propios del dominio de las juntas de ahorro (junta, pozo, turno, cabeza de junta, cobertura, historial de cumplimiento y los demás) se definen en la sección Ubiquitous Language y no se repiten aquí (ver Tabla 198).
+Este glosario reúne los términos de metodología, diseño y desarrollo de software que se usan a lo largo del informe. Los términos propios del dominio de las juntas de ahorro (junta, pozo, turno, cabeza de junta, cobertura, historial de cumplimiento y los demás) se definen en la sección Ubiquitous Language y no se repiten aquí (ver Tabla 200).
 
 <table>
   <caption>Glosario de términos de metodología, diseño y desarrollo de software</caption>
@@ -248,7 +248,7 @@ Este glosario reúne los términos de metodología, diseño y desarrollo de soft
 
 El Product Backlog se administra en Trello, en el tablero público "Pozzo - Product Backlog". El tablero tiene una lista por sprint y una tarjeta por historia, en el mismo orden de la tabla del Product Backlog: las 46 User Stories, las 8 Technical Stories y las 3 Spike Stories. El título de cada tarjeta lleva el código, el título y los Story Points de la historia; la descripción reproduce la posición en el backlog, la épica, el rol, la historia en el formato "Como... deseo... para..." y los criterios de aceptación en Gherkin. El nombre de cada lista indica el sprint, la entrega del curso a la que corresponde y la suma de Story Points planificados.
 
-Enlace público del tablero: <https://trello.com/b/fRocSVZA/pozzo-product-backlog> (ver Figura 183)
+Enlace público del tablero: <https://trello.com/b/fRocSVZA/pozzo-product-backlog> (ver Figura 184)
 
 ![Product Backlog de Pozzo en Trello](images/closing/product_backlog_trello.png)
 
@@ -260,7 +260,7 @@ Enlace público del tablero: <https://trello.com/b/fRocSVZA/pozzo-product-backlo
 
 Los artefactos del Strategic-Level Domain-Driven Design se elaboraron en un único tablero de Miro, organizado en filas de frames que siguen el orden del proceso: el EventStorming de nivel de diseño en cuatro tramos (acceso, configuración de la junta, registro y validación de aportes, entrega y cierre), los tres pasos del Candidate Context Discovery, las tres historias de Domain Storytelling, los cinco Bounded Context Canvases y el Context Map con sus alternativas. Las capturas que ilustran el capítulo de Requirements Development and Software Solution Design provienen de ese tablero.
 
-Enlace del tablero: <https://miro.com/app/board/uXjVHm8In_g=/?share_link_id=3138613697> (ver Figura 184)
+Enlace del tablero: <https://miro.com/app/board/uXjVHm8In_g=/?share_link_id=3138613697> (ver Figura 185)
 
 ![Tablero de Miro del diseño estratégico de Pozzo](images/closing/miro_eventstorming.png)
 
@@ -270,7 +270,7 @@ Enlace del tablero: <https://miro.com/app/board/uXjVHm8In_g=/?share_link_id=3138
 
 ## Anexo C. Fuentes de los diagramas de arquitectura
 
-Los diagramas de arquitectura del capítulo de Requirements Development and Software Solution Design no se dibujaron a mano: se generan a partir de archivos de texto que viven en la carpeta `docs/architecture/` del repositorio del informe (<https://github.com/kerolabs/pozzo-doc/tree/develop/docs/architecture>) y se versionan junto con el texto. Los diagramas del C4 Model (contexto, contenedores, componentes y despliegue) se describen en el lenguaje de Structurizr y se renderizan con Structurizr; los diagramas de clases del Domain Layer y los de base de datos se describen en PlantUML, y cada esquema de base de datos lleva además su definición en SQL para PostgreSQL. Las imágenes resultantes son las que aparecen en el capítulo. Mantener los diagramas como texto permite revisarlos en las Pull Requests igual que cualquier otro cambio, ver quién modificó qué y regenerarlos cuando el diseño cambia sin volver a dibujarlos (ver Tabla 199).
+Los diagramas de arquitectura del capítulo de Requirements Development and Software Solution Design no se dibujaron a mano: se generan a partir de archivos de texto que viven en la carpeta `docs/architecture/` del repositorio del informe (<https://github.com/kerolabs/pozzo-doc/tree/develop/docs/architecture>) y se versionan junto con el texto. Los diagramas del C4 Model (contexto, contenedores, componentes y despliegue) se describen en el lenguaje de Structurizr y se renderizan con Structurizr; los diagramas de clases del Domain Layer y los de base de datos se describen en PlantUML, y cada esquema de base de datos lleva además su definición en SQL para PostgreSQL. Las imágenes resultantes son las que aparecen en el capítulo. Mantener los diagramas como texto permite revisarlos en las Pull Requests igual que cualquier otro cambio, ver quién modificó qué y regenerarlos cuando el diseño cambia sin volver a dibujarlos (ver Tabla 201).
 
 <table>
   <caption>Fuentes de los diagramas de arquitectura y su archivo en el repositorio</caption>
@@ -343,7 +343,7 @@ Los diagramas de arquitectura del capítulo de Requirements Development and Soft
 
 ## Anexo D. Videos de Exposiciones
 
-Para cada entrega el equipo grabó su exposición, con la presentación junto a los artefactos y a los integrantes ante la cámara. La Tabla 200 reúne el enlace privado de cada video, publicado en el OneDrive del docente, y su duración.
+Para cada entrega el equipo grabó su exposición, con la presentación junto a los artefactos y a los integrantes ante la cámara. La Tabla 202 reúne el enlace privado de cada video, publicado en el OneDrive del docente, y su duración.
 
 <table>
   <caption>Videos de exposición de cada entrega</caption>
